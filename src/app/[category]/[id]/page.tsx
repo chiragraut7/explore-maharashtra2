@@ -11,7 +11,7 @@ type Props = {
 async function getData(category: string, id: string) {
   try {
     const listRes = await fetch(
-      `http://localhost:3000/api/${category}`,
+      `https://goexploremaharashtra.in/api/${category}`,
       { cache: "no-store" }
     );
 
@@ -25,7 +25,7 @@ async function getData(category: string, id: string) {
     if (!item) return null;
 
     const detailRes = await fetch(
-      `http://localhost:3000/api/${category}/${item.id}`,
+      `https://goexploremaharashtra.in/api/${category}/${item.id}`,
       { cache: "no-store" }
     );
 
