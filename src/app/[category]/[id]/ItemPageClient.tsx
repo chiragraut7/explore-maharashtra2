@@ -207,14 +207,14 @@ export default function ItemPageClient({ params }: Props) {
 
       <div className="container py-5">
 
-        <div id="overview">
+        <div id="overview" className='mb-5'>
           <Overview
             content={data.overview}
             color={data.color}
           />
         </div>
 
-        <div id="highlights">
+        <div id="highlights" className='mb-5'>
           <Highlights
             highlights={data.highlights}
             color={data.color}
