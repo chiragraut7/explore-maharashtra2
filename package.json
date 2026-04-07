@@ -16,6 +16,7 @@
     "@popperjs/core": "^2.11.8",
     "@studio-freight/lenis": "^1.0.42",
     "@vercel/analytics": "^1.6.1",
+    "@vercel/speed-insights": "^2.0.0",
     "ai": "^6.0.23",
     "aos": "^2.3.4",
     "axios": "^1.13.2",

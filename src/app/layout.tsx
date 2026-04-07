@@ -1,6 +1,7 @@
 import { ReactNode } from "react";
 import { Quicksand } from "next/font/google";
 import { Analytics } from '@vercel/analytics/react';
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import { GoogleTagManager, GoogleAnalytics } from '@next/third-parties/google';
 
 import "@fortawesome/fontawesome-free/css/all.min.css";
@@ -52,6 +53,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           </LanguageProvider>
         </SmoothScroll>
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
