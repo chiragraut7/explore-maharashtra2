@@ -40,13 +40,16 @@ export default function ContactPage() {
               <Translator text="Get in Touch" targetLang={language} />
             </h1>
             <p className="lead fs-5 opacity-75">
-              <Translator text="Have a question or want to collaborate? Reach out directly." targetLang={language} />
+              <Translator 
+                text="Have a question or want to collaborate? Reach out directly." 
+                targetLang={language} 
+              />
             </p>
           </div>
         </div>
       </div>
 
-      {/* --- ACTION CARDS --- */}
+      {/* --- EMAIL CARD --- */}
       <div className="container position-relative z-2" style={{ marginTop: '-100px' }}>
         <div className="row g-4 justify-content-center">
           {actions.map((action, idx) => (
@@ -58,8 +61,10 @@ export default function ContactPage() {
                 >
                   <i className={`fas ${action.icon} fa-2x`}></i>
                 </div>
+
                 <h4 className="fw-bold text-dark mb-2">{action.title}</h4>
                 <p className="text-muted mb-4">{action.value}</p>
+
                 <a 
                   href={action.href}
                   className="btn btn-lg rounded-pill px-5 fw-bold w-100"
@@ -73,84 +78,43 @@ export default function ContactPage() {
         </div>
       </div>
 
-      {/* --- CONTACT FORM --- */}
+      {/* --- INFORMATIONAL CONTACT SECTION --- */}
       <div className="container mt-5">
         <div className="row justify-content-center">
           <div className="col-lg-10">
-            <div className="bg-white p-5 rounded-5 shadow-lg">
-              
-              <h3 className="fw-bold mb-4 text-center">
-                <Translator text="Send us a Message" targetLang={language} />
+            <div className="bg-white p-5 rounded-5 shadow-lg text-center">
+
+              <h3 className="fw-bold mb-3">
+                <Translator text="About Contacting Us" targetLang={language} />
               </h3>
 
-              <form>
-                <div className="row g-3">
-                  
-                  <div className="col-md-6">
-                    <input
-                      type="text"
-                      className="form-control form-control-lg rounded-4"
-                      placeholder="Your Name"
-                      required
-                    />
-                  </div>
+              <p className="text-muted mb-3">
+                <Translator 
+                  text="Go Explore Maharashtra is an informational tourism website created to help travelers discover the best destinations across Maharashtra including beaches, forts, hill stations, religious places, and cultural attractions." 
+                  targetLang={language} 
+                />
+              </p>
 
-                  <div className="col-md-6">
-                    <input
-                      type="email"
-                      className="form-control form-control-lg rounded-4"
-                      placeholder="Your Email"
-                      required
-                    />
-                  </div>
+              <p className="text-muted mb-3">
+                <Translator 
+                  text="If you have suggestions, corrections, or want to feature your destination, feel free to contact us via email. We aim to keep the information accurate and helpful for travelers." 
+                  targetLang={language} 
+                />
+              </p>
 
-                  <div className="col-12">
-                    <textarea
-                      className="form-control rounded-4"
-                      rows={5}
-                      placeholder="Your Message"
-                      required
-                    ></textarea>
-                  </div>
+              <div className="mt-4">
+                <p className="mb-1 fw-semibold">Email</p>
+                <p className="text-muted">info@goexploremaharashtra.in</p>
 
-                  <div className="col-12 text-center">
-                    <button
-                      type="submit"
-                      className="btn btn-lg rounded-pill px-5 fw-bold"
-                      style={{ backgroundColor: "#3b82f6", color: "#fff" }}
-                    >
-                      <Translator text="Send Message" targetLang={language} />
-                    </button>
-                  </div>
+                <p className="mb-1 fw-semibold mt-3">Location</p>
+                <p className="text-muted">Maharashtra, India</p>
 
-                </div>
-              </form>
+                <p className="mb-1 fw-semibold mt-3">Response Time</p>
+                <p className="text-muted">Within 24–48 hours</p>
+              </div>
 
             </div>
           </div>
-        </div>
-      </div>
-
-      {/* --- CONTACT INFO --- */}
-      <div className="container mt-4">
-        <div className="bg-dark text-white p-5 rounded-5 text-center shadow-lg">
-          
-          <h4 className="fw-bold mb-3">
-            <Translator text="Contact Information" targetLang={language} />
-          </h4>
-
-          <p className="mb-2">
-            Email: info@goexploremaharashtra.in
-          </p>
-
-          <p className="mb-2">
-            Location: Maharashtra, India
-          </p>
-
-          <p className="mb-0">
-            Response Time: Within 24 hours
-          </p>
-
         </div>
       </div>
 
@@ -160,15 +124,21 @@ export default function ContactPage() {
           height: 80px;
           border-radius: 24px;
         }
-        .tracking-tight { letter-spacing: -3px; }
+
+        .tracking-tight { 
+          letter-spacing: -3px; 
+        }
+
         .transition-hover {
           transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
+
         .transition-hover:hover {
           transform: translateY(-10px);
           box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.1) !important;
         }
       `}</style>
+
     </div>
   );
 }
