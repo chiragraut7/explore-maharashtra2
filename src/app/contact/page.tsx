@@ -16,14 +16,6 @@ export default function ContactPage() {
       btnText: "Send an Email",
       href: "mailto:info@goexploremaharashtra.in",
       color: "#3b82f6"
-    // },
-    // {
-    //   title: "WhatsApp",
-    //   value: "Connect for Quick Inquiries",
-    //   icon: "fa-whatsapp",
-    //   btnText: "Open WhatsApp",
-    //   href: "https://wa.me/your-number-here", // Add your number
-    //   color: "#25D366"
     }
   ];
 
@@ -64,7 +56,7 @@ export default function ContactPage() {
                   className="icon-box mb-4 mx-auto d-flex align-items-center justify-content-center"
                   style={{ backgroundColor: `${action.color}15`, color: action.color }}
                 >
-                  <i className={`fab ${action.icon} fa-2x`}></i>
+                  <i className={`fas ${action.icon} fa-2x`}></i>
                 </div>
                 <h4 className="fw-bold text-dark mb-2">{action.title}</h4>
                 <p className="text-muted mb-4">{action.value}</p>
@@ -78,21 +70,87 @@ export default function ContactPage() {
               </div>
             </div>
           ))}
+        </div>
+      </div>
 
-          {/* Location / Office Section */}
-          {/* <div className="col-lg-10 mt-4">
-            <div className="bg-dark p-5 rounded-5 text-white d-flex flex-column flex-md-row align-items-center justify-content-between shadow-xl">
-              <div className="text-center text-md-start mb-4 mb-md-0">
-                <h5 className="fw-bold mb-1 ls-1 text-uppercase text-primary">Headquarters</h5>
-                <p className="h4 fw-light mb-0">Mumbai, Maharashtra, India</p>
-              </div>
-              <div className="vr d-none d-md-block mx-4 opacity-25" style={{ height: '60px' }}></div>
-              <div className="text-center text-md-end">
-                <h5 className="fw-bold mb-1 ls-1 text-uppercase text-primary">Working Hours</h5>
-                <p className="h4 fw-light mb-0">Mon — Sat, 10am — 6pm</p>
-              </div>
+      {/* --- CONTACT FORM --- */}
+      <div className="container mt-5">
+        <div className="row justify-content-center">
+          <div className="col-lg-10">
+            <div className="bg-white p-5 rounded-5 shadow-lg">
+              
+              <h3 className="fw-bold mb-4 text-center">
+                <Translator text="Send us a Message" targetLang={language} />
+              </h3>
+
+              <form>
+                <div className="row g-3">
+                  
+                  <div className="col-md-6">
+                    <input
+                      type="text"
+                      className="form-control form-control-lg rounded-4"
+                      placeholder="Your Name"
+                      required
+                    />
+                  </div>
+
+                  <div className="col-md-6">
+                    <input
+                      type="email"
+                      className="form-control form-control-lg rounded-4"
+                      placeholder="Your Email"
+                      required
+                    />
+                  </div>
+
+                  <div className="col-12">
+                    <textarea
+                      className="form-control rounded-4"
+                      rows={5}
+                      placeholder="Your Message"
+                      required
+                    ></textarea>
+                  </div>
+
+                  <div className="col-12 text-center">
+                    <button
+                      type="submit"
+                      className="btn btn-lg rounded-pill px-5 fw-bold"
+                      style={{ backgroundColor: "#3b82f6", color: "#fff" }}
+                    >
+                      <Translator text="Send Message" targetLang={language} />
+                    </button>
+                  </div>
+
+                </div>
+              </form>
+
             </div>
-          </div> */}
+          </div>
+        </div>
+      </div>
+
+      {/* --- CONTACT INFO --- */}
+      <div className="container mt-4">
+        <div className="bg-dark text-white p-5 rounded-5 text-center shadow-lg">
+          
+          <h4 className="fw-bold mb-3">
+            <Translator text="Contact Information" targetLang={language} />
+          </h4>
+
+          <p className="mb-2">
+            Email: info@goexploremaharashtra.in
+          </p>
+
+          <p className="mb-2">
+            Location: Maharashtra, India
+          </p>
+
+          <p className="mb-0">
+            Response Time: Within 24 hours
+          </p>
+
         </div>
       </div>
 
@@ -102,7 +160,6 @@ export default function ContactPage() {
           height: 80px;
           border-radius: 24px;
         }
-        .ls-1 { letter-spacing: 1px; }
         .tracking-tight { letter-spacing: -3px; }
         .transition-hover {
           transition: transform 0.3s ease, box-shadow 0.3s ease;
