@@ -1,258 +1,211 @@
-'use client'
+'use client';
 
-import React, { useEffect, useState } from 'react'
-// ❌ REMOVE useParams (now params come from server)
-// import { useParams } from 'next/navigation'
-
-import Image from 'next/image'
-import dynamic from 'next/dynamic'
-import { motion, AnimatePresence, useScroll, useSpring } from 'framer-motion'
+import React, { useEffect, useState } from 'react';
+import dynamic from 'next/dynamic';
+import { motion, useScroll, useSpring } from 'framer-motion';
 
 // Components
-import Banner from '../../components/commonComponents/Banner'
-import Overview from '../../components/commonComponents/Overview'
-import Highlights from '../../components/commonComponents/Highlights'
-import Activities from '../../components/commonComponents/Activities'
-import Attractions from '../../components/commonComponents/Attractions'
-import MarineLife from '../../components/commonComponents/UniversalContent'
-import HowToReach from '../../components/commonComponents/HowToReach'
-import Gallery from '../../components/commonComponents/Gallery'
-import ComingSoon from '../../components/commonComponents/ComingSoon'
-import { useLanguage } from '../../components/context/LanguageContext'
+import Banner from '../../components/commonComponents/Banner';
+import Overview from '../../components/commonComponents/Overview';
+import Highlights from '../../components/commonComponents/Highlights';
+import Activities from '../../components/commonComponents/Activities';
+import Attractions from '../../components/commonComponents/Attractions';
+import MarineLife from '../../components/commonComponents/UniversalContent';
+import HowToReach from '../../components/commonComponents/HowToReach';
 
-// Map dynamic import
-const Geography = dynamic(
-  () => import('../../components/commonComponents/Geography'),
-  { ssr: false }
-)
+// Map (SAFE)
+const MapContainer = dynamic(() => import('react-leaflet').then(m => m.MapContainer), { ssr: false });
+const TileLayer = dynamic(() => import('react-leaflet').then(m => m.TileLayer), { ssr: false });
+const Marker = dynamic(() => import('react-leaflet').then(m => m.Marker), { ssr: false });
+const Popup = dynamic(() => import('react-leaflet').then(m => m.Popup), { ssr: false });
 
-// -------------------- TYPES --------------------
 type Props = {
   params: {
-    category: string
-    id: string
-  }
-}
+    category: string;
+    id: string;
+  };
+  data: any;
+};
 
-type Destination = any
+export default function ItemPage({ params, data }: Props) {
 
-// -------------------- COMPONENT --------------------
-export default function ItemPageClient({ params }: Props) {
+  const category = params.category;
+  const urlParamId = params.id;
 
-  const { language } = useLanguage()
+  const [favorites, setFavorites] = useState<string[]>([]);
+  const storageKey = `favs_${category}`;
+  const isSaved = favorites.includes(urlParamId);
 
-  // ✅ params now from server
-  const category = params.category
-  const urlParamId = params.id
+  const { scrollYProgress } = useScroll();
+  const scaleX = useSpring(scrollYProgress);
 
-  const [data, setData] = useState<Destination | null>(null)
-  const [loading, setLoading] = useState(true)
-  const [view, setView] = useState<'info' | 'hotels'>('info')
-  const [activeSection, setActiveSection] = useState('overview')
-  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
+  const [mounted, setMounted] = useState(false);
 
-  // favorites
-  const [favorites, setFavorites] = useState<string[]>([])
-  const storageKey = `favs_${category}`
-  const isCurrentItemSaved = favorites.includes(urlParamId)
-
-  const { scrollYProgress } = useScroll()
-  const scaleX = useSpring(scrollYProgress, { stiffness: 100, damping: 30 })
-
-  // -------------------- FETCH DATA --------------------
   useEffect(() => {
-    if (!category || !urlParamId) return
-    setLoading(true)
+    setMounted(true);
+    const saved = localStorage.getItem(storageKey);
+    if (saved) setFavorites(JSON.parse(saved));
+  }, []);
 
-    const fetchDestinationData = async () => {
-      try {
+  const toggleFav = () => {
+    let updated = [...favorites];
+    if (isSaved) updated = updated.filter(i => i !== urlParamId);
+    else updated.push(urlParamId);
 
-        const listRes = await fetch(`/api/${category}`)
-        const listJson = await listRes.json()
-        const itemsList = listJson.success ? listJson.data : listJson
+    setFavorites(updated);
+    localStorage.setItem(storageKey, JSON.stringify(updated));
+  };
 
-        const matchedItem = itemsList.find(
-          (item: any) =>
-            item.urlId === urlParamId ||
-            item.id === urlParamId
-        )
-
-        if (matchedItem?.id) {
-          const detailRes = await fetch(
-            `/api/${category}/${matchedItem.id}`
-          )
-
-          const detailJson = await detailRes.json()
-          setData(detailJson)
-        } else {
-          setData(null)
-        }
-
-      } catch (err) {
-        setData(null)
-      } finally {
-        setLoading(false)
-      }
-    }
-
-    fetchDestinationData()
-
-    const savedFavs = localStorage.getItem(storageKey)
-    if (savedFavs) setFavorites(JSON.parse(savedFavs))
-
-  }, [category, urlParamId])
-
-  // -------------------- SCROLL SPY --------------------
-  useEffect(() => {
-
-    if (loading || view !== 'info') return
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting)
-            setActiveSection(entry.target.id)
-        })
-      },
-      { rootMargin: '-20% 0px -70% 0px' }
-    )
-
-    const sections = [
-      'overview',
-      'highlights',
-      'geography',
-      'activities',
-      'attractions',
-      'gallery',
-      'reach',
-    ]
-
-    sections.forEach((sid) => {
-      const el = document.getElementById(sid)
-      if (el) observer.observe(el)
-    })
-
-    return () => observer.disconnect()
-
-  }, [loading, view])
-
-  // -------------------- FAVORITES --------------------
-  const toggleCurrentItem = () => {
-
-    let updatedFavs = [...favorites]
-
-    if (isCurrentItemSaved) {
-      updatedFavs = updatedFavs.filter(
-        favId => favId !== urlParamId
-      )
-    } else {
-      updatedFavs.push(urlParamId)
-    }
-
-    setFavorites(updatedFavs)
-
-    localStorage.setItem(
-      storageKey,
-      JSON.stringify(updatedFavs)
-    )
-
-    window.dispatchEvent(new Event('favoritesUpdated'))
+  if (!data) {
+    return <div className="text-center py-5">Data not found</div>;
   }
 
-  // -------------------- LOADER --------------------
-  if (loading)
-    return (
-      <div className="page-loader d-flex align-items-center justify-content-center min-vh-100">
-        <Image
-          src="/assets/images/logo_icon.png"
-          alt="Logo"
-          width={100}
-          height={100}
-        />
-      </div>
-    )
+  const position = [
+    data?.coordinates?.lat || 16.059,
+    data?.coordinates?.lng || 73.462,
+  ];
 
-  if (!data)
-    return (
-      <div className="text-center py-5">
-        Data not found
-      </div>
-    )
-
-  // -------------------- NAV LINKS --------------------
-  const navLinks = [
-    { id: 'overview', label: 'Overview' },
-    { id: 'highlights', label: 'Highlights' },
-    { id: 'geography', label: 'Geography' },
-    { id: 'activities', label: 'Activities' },
-    { id: 'attractions', label: 'Attractions' },
-    { id: 'reach', label: 'How to Reach' },
-  ]
-
-  // -------------------- UI --------------------
   return (
     <>
+      {/* Progress */}
+      <motion.div style={{
+        scaleX,
+        height: '4px',
+        background: data.color || '#ff5722',
+        position: 'fixed',
+        top: 0,
+        left: 0,
+        right: 0,
+        zIndex: 9999
+      }} />
+
+      {/* ❤️ Favorite */}
+      <div className="fav-single-btn">
+        <button
+          onClick={toggleFav}
+          className={`glass-heart-btn ${isSaved ? 'active' : ''}`}
+        >
+          {isSaved ? '❤️' : '🤍'}
+        </button>
+      </div>
+
+      {/* Banner */}
       <Banner
         title={data.title}
         subtitle={data.subtitle}
         category={category}
-        image={
-          data.insideBannerImage ??
-          data.bannerImage
-        }
+        image={data.insideBannerImage ?? data.bannerImage}
         color={data.color}
-        view={view}
-        setView={setView}
       />
 
-      <div className="container py-5">
+      <div className="container-fluid py-5">
+        <div className="row">
 
-        <div id="overview" className='mb-5'>
-          <Overview
-            content={data.overview}
-            color={data.color}
-          />
+          {/* Sidebar */}
+          <aside className="col-lg-2 d-none d-lg-block">
+            <div className="sticky-top" style={{ top: '100px' }}>
+              <nav className="bg-white p-3 rounded-4 shadow-sm border">
+                {['overview','highlights','geography','activities','attractions','reach'].map((id) => (
+                  <a key={id} href={`#${id}`} className="nav-link-item mb-2">
+                    {id}
+                  </a>
+                ))}
+              </nav>
+            </div>
+          </aside>
+
+          {/* Content */}
+          <div className="col-lg-9">
+
+            <div id="overview"><Overview content={data.overview} color={data.color} /></div>
+            <div id="highlights"><Highlights highlights={data.highlights} color={data.color} /></div>
+
+            {/* 🌍 MAP SECTION */}
+            <div id="geography" className="mb-5">
+              <div style={{ height: 350 }}>
+                {mounted && (
+                  <MapContainer
+                    key={position.join('-')}
+                    center={position as any}
+                    zoom={13}
+                    style={{ height: "100%", width: "100%" }}
+                  >
+                    <TileLayer
+                      url="https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png"
+                    />
+                    <Marker position={position as any}>
+                      <Popup>Location</Popup>
+                    </Marker>
+                  </MapContainer>
+                )}
+              </div>
+            </div>
+
+            <div id="activities"><Activities activities={data.activities} color={data.color} category={category} /></div>
+            <div id="attractions">
+              <Attractions items={data.attractions} color={data.color} category={category} />
+              {data.marineLife && <MarineLife content={data.marineLife} color={data.color} />}
+            </div>
+
+            <div id="reach"><HowToReach transport={data.howToReach} color={data.color} /></div>
+
+          </div>
         </div>
-
-        <div id="highlights" className='mb-5'>
-          <Highlights
-            highlights={data.highlights}
-            color={data.color}
-          />
-        </div>
-
-        <div id="geography">
-          <Geography
-            content={data.geography}
-            coordinates={data.coordinates}
-            color={data.color}
-          />
-        </div>
-
-        <div id="activities">
-          <Activities
-            activities={data.activities}
-            color={data.color}
-            category={category}
-          />
-        </div>
-
-        <div id="attractions">
-          <Attractions
-            items={data.attractions}
-            color={data.color}
-            category={category}
-          />
-        </div>
-
-        <div id="reach">
-          <HowToReach
-            transport={data.howToReach}
-            color={data.color}
-          />
-        </div>
-
       </div>
+
+      {/* ✅ FULL CSS INSIDE PAGE */}
+      <style jsx global>{`
+        div[id] {
+          scroll-margin-top: 100px;
+        }
+
+        .leaflet-container {
+          width: 100%;
+          height: 100%;
+        }
+
+        .nav-link-item {
+          display: block;
+          padding: 10px;
+          border-radius: 8px;
+          text-decoration: none;
+          transition: 0.3s;
+        }
+
+        .nav-link-item:hover {
+          background: #f8f9fa;
+        }
+
+        .fav-single-btn {
+          position: fixed;
+          top: 100px;
+          right: 30px;
+          z-index: 10000;
+        }
+
+        .glass-heart-btn {
+          width: 50px;
+          height: 50px;
+          border-radius: 50%;
+          background: rgba(255,255,255,0.2);
+          backdrop-filter: blur(10px);
+          border: 1px solid #ddd;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+
+        .glass-heart-btn.active {
+          background: #fff;
+        }
+
+        @media (max-width: 768px) {
+          .fav-single-btn {
+            top: 80px;
+            right: 20px;
+          }
+        }
+      `}</style>
     </>
-  )
+  );
 }

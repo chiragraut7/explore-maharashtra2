@@ -8,11 +8,12 @@ type Props = {
   }>;
 };
 
+// ✅ SAFE API (mapping urlId → id)
 async function getData(category: string, id: string) {
   try {
     const listRes = await fetch(
-      `https://goexploremaharashtra.in/api/${category}`,
-      { cache: "no-store" }
+      `https://www.goexploremaharashtra.in/api/${category}`,
+      { cache: "force-cache" }
     );
 
     const listJson = await listRes.json();
@@ -25,8 +26,8 @@ async function getData(category: string, id: string) {
     if (!item) return null;
 
     const detailRes = await fetch(
-      `https://goexploremaharashtra.in/api/${category}/${item.id}`,
-      { cache: "no-store" }
+      `https://www.goexploremaharashtra.in/api/${category}/${item.id}`,
+      { cache: "force-cache" }
     );
 
     return await detailRes.json();
@@ -34,46 +35,46 @@ async function getData(category: string, id: string) {
     return null;
   }
 }
-
+ 
+// ✅ SEO
 export async function generateMetadata(
   { params }: Props
 ): Promise<Metadata> {
 
-  const { category, id } = await params;
+  const resolvedParams = await params; // 🔥 IMPORTANT
+
+  const category = resolvedParams.category;
+  const id = resolvedParams.id;
 
   const data = await getData(category, id);
 
-  const title = `${data?.title}, Maharashtra | Explore Maharashtra`;
-  const description =
-    data?.overview?.[0] ||
-    `Travel guide for ${title} Maharashtra`;
-
-  const image = data?.bannerImage
-    ? `https://www.goexploremaharashtra.in${data.bannerImage}`
-    : undefined;
-
-  const url =
-    `https://www.goexploremaharashtra.in/${category}/${id}`;
+  const name =
+    data?.title ||
+    id?.replace(/-/g, " ") ||
+    "Explore Maharashtra";
 
   return {
-    title,
-    description,
-    alternates: {
-      canonical: url,
-    },
-    openGraph: {
-      title,
-      description,
-      url,
-      images: image ? [image] : [],
-      type: "article",
-      siteName: "Go Explore Maharashtra",
-    },
+    title: `${name}, Maharashtra | Explore Maharashtra`,
+    description:
+      data?.overview?.[0] ||
+      `Travel guide for ${name}, Maharashtra`,
   };
 }
 
+// ✅ PAGE 
 export default async function Page({ params }: Props) {
-  const resolved = await params;
 
-  return <ItemPageClient params={resolved} />;
+  const resolvedParams = await params; // 🔥 IMPORTANT
+
+  const data = await getData(
+    resolvedParams.category,
+    resolvedParams.id
+  );
+
+  return (
+    <ItemPageClient
+      params={resolvedParams}
+      data={data}
+    />
+  );
 }
