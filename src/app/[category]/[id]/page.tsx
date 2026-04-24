@@ -35,7 +35,7 @@ async function getData(category: string, id: string) {
     return null;
   }
 }
-
+ 
 // ✅ SEO
 export async function generateMetadata(
   { params }: Props
