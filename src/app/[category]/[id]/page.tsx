@@ -61,7 +61,7 @@ export async function generateMetadata(
   };
 }
 
-// ✅ PAGE
+// ✅ PAGE 
 export default async function Page({ params }: Props) {
 
   const resolvedParams = await params; // 🔥 IMPORTANT
