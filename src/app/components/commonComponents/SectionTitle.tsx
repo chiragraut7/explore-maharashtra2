@@ -5,12 +5,14 @@ import Translator from "../commonComponents/Translator";
 
 interface SectionTitleProps {
   title: string;           // plain English text (will auto-translate)
+  subtitle?: string;
   color?: string;
   className?: string;
 }
 
 const SectionTitle: React.FC<SectionTitleProps> = ({
   title,
+  subtitle,
   color = "#00aaff",
   className = "",
 }) => {
@@ -25,6 +27,7 @@ const SectionTitle: React.FC<SectionTitleProps> = ({
     >
       {/* ✅ Automatically translated */}
       <Translator text={title} targetLang={language} />
+      {subtitle && <small className="d-block mt-2 text-muted fw-normal"><Translator text={subtitle} targetLang={language} /></small>}
     </h2>
   );
 };

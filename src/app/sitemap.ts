@@ -1,4 +1,5 @@
 import { MetadataRoute } from 'next';
+import { getCategoryItems } from '@/lib/travelData';
 
 // 🚀 Smarter helper function to create clean SEO slugs
 const generateSlug = (text: string) => {
@@ -27,10 +28,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   
   try {
     const fetchPromises = categories.map(async (cat) => {
-      const res = await fetch(`${baseUrl}/api/${cat}`, { next: { revalidate: 3600 } });
-      const json = await res.json();
-      
-      const dataList = json.success ? json.data : json; 
+      const dataList = await getCategoryItems(cat);
 
       if (Array.isArray(dataList)) {
         return dataList.map((item: any) => {

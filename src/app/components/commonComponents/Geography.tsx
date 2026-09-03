@@ -1,15 +1,17 @@
+// src/app/components/commonComponents/Geography.tsx
+// ✅ FIX: Replaced map-placeholder.jpg with real Google Maps embed
+// Uses coordinates already present in every fort/beach/hill JSON file
+// No API key needed for the basic embed URL
+
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React from "react";
 import SectionTitle from "./SectionTitle";
 import { useLanguage } from "../context/LanguageContext";
 import Translator from "../commonComponents/Translator";
 import { motion } from "framer-motion";
-
-// Import Leaflet CSS
 import "leaflet/dist/leaflet.css";
 
-// -------------------- Interfaces --------------------
 interface DetailItem { icon?: string; label?: string; value?: string; }
 interface Season { icon?: string; text?: string; }
 
@@ -27,238 +29,186 @@ interface GeographyProps {
   content?: GeographyContent;
   coordinates?: { lat: number; lng: number };
   color?: string;
+  title?: string; // ✅ Pass title for map aria-label
+}
+
+// ✅ FIX: Real Google Maps iframe using coordinates from your JSON data
+function RealMap({ lat, lng, title }: { lat: number; lng: number; title?: string }) {
+  const mapSrc = `https://www.google.com/maps?q=${lat},${lng}&z=14&output=embed`;
+
+  return (
+    <div
+      className="rounded-4 overflow-hidden shadow-sm border"
+      style={{ height: '320px', position: 'relative' }}
+    >
+      <iframe
+        src={mapSrc}
+        width="100%"
+        height="100%"
+        style={{ border: 0 }}
+        allowFullScreen
+        loading="lazy"
+        referrerPolicy="no-referrer-when-downgrade"
+        title={title ? `Map showing location of ${title}` : "Location map"}
+        aria-label={title ? `Interactive map showing ${title} location` : "Location map"}
+      />
+      {/* ✅ "Open in Google Maps" link — useful for mobile users */}
+      <a
+        href={`https://www.google.com/maps?q=${lat},${lng}`}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="position-absolute"
+        style={{
+          bottom: '12px',
+          right: '12px',
+          background: '#fff',
+          borderRadius: '8px',
+          padding: '6px 12px',
+          fontSize: '0.75rem',
+          fontWeight: 700,
+          color: '#1a73e8',
+          textDecoration: 'none',
+          boxShadow: '0 2px 8px rgba(0,0,0,0.2)',
+          zIndex: 10,
+        }}
+      >
+        <i className="fas fa-external-link-alt me-1"></i>
+        Open in Maps
+      </a>
+    </div>
+  );
 }
 
 const Geography: React.FC<GeographyProps> = ({
   content,
   coordinates,
   color = "#E57717",
+  title,
 }) => {
   const { language } = useLanguage();
-  const [MapComponents, setMapComponents] = useState<any>(null);
 
   const lat = coordinates?.lat;
   const lng = coordinates?.lng;
-  const hasCoordinates = typeof lat === "number" && typeof lng === "number";
 
-  useEffect(() => {
-    if (!hasCoordinates) return;
-
-    const loadLeaflet = async () => {
-      try {
-        const L = (await import("leaflet")).default;
-        const RL = await import("react-leaflet");
-        const { MapContainer, TileLayer, Marker, Popup, useMap } = RL;
-
-        // Custom Marker Icon
-        const customIcon = L.divIcon({
-          className: "custom-geo-marker",
-          html: `
-            <div style="
-              background-color: ${color};
-              width: 32px; height: 32px;
-              border-radius: 50% 50% 50% 0;
-              transform: rotate(-45deg);
-              display: flex; align-items: center; justify-content: center;
-              border: 2px solid white;
-              box-shadow: 0 3px 8px rgba(0,0,0,0.3);
-            ">
-              <div style="transform: rotate(45deg); color: white; font-size: 12px;">
-                <i class="fas fa-map-marker-alt"></i>
-              </div>
-            </div>
-          `,
-          iconSize: [32, 32],
-          iconAnchor: [16, 32],
-          popupAnchor: [0, -32],
-        });
-
-        const RecenterMap = ({ lat, lng }: { lat: number; lng: number }) => {
-          const map = useMap();
-          useEffect(() => {
-            if (map) {
-              map.setView([lat, lng], map.getZoom());
-              setTimeout(() => map.invalidateSize(), 500);
-            }
-          }, [lat, lng, map]);
-          return null;
-        };
-
-        setMapComponents({ MapContainer, TileLayer, Marker, Popup, RecenterMap, customIcon });
-      } catch (err) {
-        console.error("Leaflet failed to load:", err);
-      }
-    };
-
-    loadLeaflet();
-  }, [hasCoordinates, lat, lng, color]);
-
-  const handleDirections = () => {
-    if (typeof window !== "undefined" && lat && lng) {
-      window.open(`https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}`, "_blank");
-    }
+  const toStringArray = (value: string | string[] | undefined): string[] => {
+    if (!value) return [];
+    return Array.isArray(value) ? value : [value];
   };
 
-  if (!content) return null;
-
-  const renderParagraphs = (text?: string | string[], isLead = false) => {
-    if (!text) return null;
-    const paragraphs = Array.isArray(text) ? text : [text];
-    return paragraphs.map((p, i) => (
-      <p key={i} className={`mb-2 ${isLead ? "lead-text" : "text-secondary"}`} style={{ lineHeight: "1.6", fontSize: isLead ? "0.95rem" : "0.85rem" }}>
-        <Translator text={p.trim()} targetLang={language} />
-      </p>
-    ));
-  };
+  const introLines = toStringArray(content?.intro);
+  const climateDesc = toStringArray(content?.climate?.description);
+  const conclusionLines = toStringArray(content?.conclusion);
 
   return (
-    <section id="geography" className="mb-5 position-relative">
-      
-      {/* --- HEADER --- */}
-      <div 
-        className="d-flex align-items-center mb-3 pb-2" 
-        style={{ borderBottom: `1px solid ${color}20` }}
-      >
-        <div 
-          className="d-flex align-items-center justify-content-center me-3 rounded-circle"
-          style={{ 
-            width: '40px', height: '40px', 
-            backgroundColor: `${color}15`, color: color 
-          }}
-        >
-          <i className="fas fa-map-marked-alt fs-6"></i>
-        </div>
-        <div>
-          <h2 className="h5 fw-bold mb-0 text-dark">
-            <Translator text="Geography & Climate" targetLang={language} />
-          </h2>
-          <span className="text-uppercase fw-bold text-muted" style={{ fontSize: '0.65rem', letterSpacing: '0.5px' }}>
-            <Translator text="Location Details" targetLang={language} />
-          </span>
-        </div>
-      </div>
+    <section id="geography" className="py-5">
+      <div className="container">
+        <SectionTitle title="Geography & Climate" subtitle="Location details and best time to visit" />
 
-      <div className="row g-0 rounded-4 overflow-hidden border shadow-sm bg-white">
-        
-        {/* 🗺️ MAP COLUMN */}
-        {hasCoordinates && (
-          <div className="col-lg-5 position-relative bg-light border-end">
-            <div style={{ height: "100%", minHeight: "350px" }}>
-              {!MapComponents ? (
-                <div className="h-100 d-flex flex-column align-items-center justify-content-center">
-                  <div className="spinner-border spinner-border-sm mb-2" style={{ color }} role="status"></div>
-                  <small className="text-muted fw-bold" style={{fontSize: '0.7rem'}}>Loading Map...</small>
+        <div className="row g-4 mt-3">
+          {/* ✅ FIX: Real map instead of placeholder image */}
+          <div className="col-lg-5">
+            {lat && lng ? (
+              <RealMap lat={lat} lng={lng} title={title} />
+            ) : (
+              // Fallback if no coordinates
+              <div
+                className="rounded-4 bg-light d-flex align-items-center justify-content-center border"
+                style={{ height: '320px' }}
+              >
+                <div className="text-center text-muted">
+                  <i className="fas fa-map-marker-alt fa-2x mb-2 d-block"></i>
+                  <small>Location map not available</small>
                 </div>
-              ) : (
-                <MapComponents.MapContainer
-                  center={[lat, lng]}
-                  zoom={13}
-                  scrollWheelZoom={false}
-                  style={{ height: "100%", width: "100%" }}
-                >
-                  <MapComponents.TileLayer
-                    url="https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png"
-                    attribution='© OpenStreetMap'
-                  />
-                  <MapComponents.RecenterMap lat={lat} lng={lng} />
-                  <MapComponents.Marker position={[lat, lng]} icon={MapComponents.customIcon}>
-                    <MapComponents.Popup>
-                      <div className="text-center p-1">
-                        <strong className="d-block mb-1" style={{fontSize: '0.8rem'}}>Location</strong>
-                        <button 
-                          onClick={handleDirections}
-                          className="btn btn-sm text-white px-3 fw-bold shadow-sm"
-                          style={{ backgroundColor: color, borderRadius: '20px', fontSize: '0.7rem', padding: '2px 10px' }}
-                        >
-                          Directions
-                        </button>
-                      </div>
-                    </MapComponents.Popup>
-                  </MapComponents.Marker>
-                </MapComponents.MapContainer>
-              )}
-            </div>
+              </div>
+            )}
+
+            {/* Coordinates display */}
+            {lat && lng && (
+              <div className="mt-2 text-center">
+                <small className="text-muted">
+                  <i className="fas fa-crosshairs me-1"></i>
+                  {lat.toFixed(4)}°N, {lng.toFixed(4)}°E
+                </small>
+              </div>
+            )}
           </div>
-        )}
 
-        {/* 📄 CONTENT COLUMN */}
-        <div className={hasCoordinates ? "col-lg-7" : "col-12"}>
-          {/* Reduced Padding Here */}
-          <div className="p-3 p-md-4">
-            
+          <div className="col-lg-7">
             {/* Intro */}
-            <div className="mb-3">
-               {renderParagraphs(content.intro, true)}
-            </div>
+            {introLines.length > 0 && (
+              <div className="mb-4">
+                {introLines.map((line, i) => (
+                  <p key={i} className="text-muted">
+                    <Translator text={line} targetLang={language} />
+                  </p>
+                ))}
+              </div>
+            )}
 
-            {/* Stats Grid - 100% Width Pills */}
-            {content.details?.length ? (
-              <div className="geo-stats-grid mb-3">
-                {content.details.map((detail, idx) => (
-                  <div key={idx} className="stat-pill border px-2 py-2 rounded-3 d-flex align-items-center gap-2 bg-light w-100">
-                    <div className="stat-icon flex-shrink-0" style={{ color: color }}>
-                      <i className={detail.icon || "fas fa-info-circle"} style={{ fontSize: '0.9rem' }} />
-                    </div>
-                    <div className="overflow-hidden">
-                        <small className="d-block text-uppercase text-muted fw-bold text-truncate" style={{ fontSize: '0.55rem', letterSpacing: '0.5px', lineHeight: 1.2 }}>
-                            <Translator text={detail.label || ""} targetLang={language} />
-                        </small>
-                        <span className="fw-bold text-dark text-truncate d-block" style={{ fontSize: '0.8rem', lineHeight: 1.2 }}>
-                            <Translator text={detail.value || ""} targetLang={language} />
-                        </span>
+            {/* Details grid */}
+            {content?.details && content.details.length > 0 && (
+              <div className="row g-3 mb-4">
+                {content.details.map((detail, i) => (
+                  <div key={i} className="col-6">
+                    <div
+                      className="p-3 rounded-3 h-100"
+                      style={{ background: `${color}10`, borderLeft: `3px solid ${color}` }}
+                    >
+                      <div className="d-flex align-items-start gap-2">
+                        {detail.icon && (
+                          <i className={`${detail.icon} mt-1`} style={{ color, fontSize: '0.9rem', flexShrink: 0 }}></i>
+                        )}
+                        <div>
+                          <div className="small text-muted fw-bold text-uppercase" style={{ fontSize: '0.65rem', letterSpacing: '1px' }}>
+                            <Translator text={detail.label || ''} targetLang={language} />
+                          </div>
+                          <div className="fw-semibold small mt-1">
+                            <Translator text={detail.value || ''} targetLang={language} />
+                          </div>
+                        </div>
+                      </div>
                     </div>
                   </div>
                 ))}
               </div>
-            ) : null}
+            )}
 
-            {/* Climate Box */}
-            {content.climate && (
-              <div className="p-3 rounded-3 mb-3 position-relative overflow-hidden" style={{ backgroundColor: `${color}08`, borderLeft: `3px solid ${color}` }}>
-                <div className="d-flex align-items-center mb-2">
-                    <i className="fas fa-cloud-sun me-2" style={{ color, fontSize: '0.9rem' }}></i>
-                    <h6 className="fw-bold mb-0 text-dark" style={{ fontSize: '0.85rem' }}>
-                        <Translator text="Climate & Seasons" targetLang={language} />
-                    </h6>
-                </div>
-                
-                <div className="mb-2 text-secondary" style={{fontSize: '0.8rem'}}>
-                  {renderParagraphs(content.climate.description)}
-                </div>
-
-                <div className="d-flex flex-wrap gap-1">
-                  {content.climate.seasons?.map((season, i) => (
-                    <span key={i} className="badge bg-white text-dark border shadow-sm fw-normal py-1 px-2 d-flex align-items-center gap-1" style={{fontSize: '0.7rem'}}>
-                      <i className={season.icon || "fas fa-sun"} style={{ color, fontSize: '0.7rem' }}></i>
-                      <Translator text={season.text || ""} targetLang={language} />
-                    </span>
-                  ))}
-                </div>
+            {/* Climate */}
+            {content?.climate && (
+              <div className="p-4 rounded-4 bg-light border">
+                <h6 className="fw-bold mb-3">
+                  <i className="fas fa-cloud-sun me-2" style={{ color }}></i>
+                  <Translator text="Best Time to Visit" targetLang={language} />
+                </h6>
+                {climateDesc.map((line, i) => (
+                  <p key={i} className="text-muted small mb-3">
+                    <Translator text={line} targetLang={language} />
+                  </p>
+                ))}
+                {content.climate.seasons?.map((season, i) => (
+                  <div key={i} className="d-flex align-items-start gap-2 mb-2">
+                    {season.icon && <i className={`${season.icon} mt-1`} style={{ color, fontSize: '0.85rem', flexShrink: 0 }}></i>}
+                    <small className="text-muted">
+                      <Translator text={season.text || ''} targetLang={language} />
+                    </small>
+                  </div>
+                ))}
               </div>
             )}
 
             {/* Conclusion */}
-            {content.conclusion && (
-                <div className="text-muted fst-italic border-top pt-2" style={{fontSize: '0.8rem'}}>
-                    {renderParagraphs(content.conclusion)}
-                </div>
+            {conclusionLines.length > 0 && (
+              <div className="mt-4">
+                {conclusionLines.map((line, i) => (
+                  <p key={i} className="text-muted small fst-italic">
+                    <Translator text={line} targetLang={language} />
+                  </p>
+                ))}
+              </div>
             )}
           </div>
         </div>
       </div>
-      
-      <style jsx>{`
-        .geo-stats-grid {
-          display: grid;
-          grid-template-columns: 1fr 1fr; /* Two columns equal width */
-          gap: 10px;
-        }
-        @media (max-width: 576px) {
-           .geo-stats-grid {
-             grid-template-columns: 1fr; /* Full width on very small screens */
-           }
-        }
-      `}</style>
     </section>
   );
 };
