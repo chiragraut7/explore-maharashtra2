@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/27.jpg",
   "insideBannerImage": "/assets/images/religious/27/bannerimg.jpg",
   "color": "#ef4444",
-  "coordinates": { "lat": 18.5258, "lng": 73.9903 },
+  "coordinates": {
+    "lat": 18.5258,
+    "lng": 73.9903
+  },
   "overview": [
     "The Chintamani Temple at Theur, located near Pune, is one of the eight revered Ashtavinayak temples dedicated to Lord Ganesha. The deity here is known as 'Chintamani', meaning 'The One Who Removes All Worries'.",
     "According to legend, Lord Ganesha retrieved the precious Chintamani gem from a greedy king on behalf of Sage Kapila, symbolizing the triumph of wisdom over desire.",
@@ -122,25 +125,6 @@
       "value": "Sacred Spot"
     }
   ],
-  "marineLife": {
-    "intro": "Being inland, Theur does not have marine life but offers lush greenery and riverine ecology.",
-    "items": [
-      {
-        "icon": "fa-solid fa-leaf",
-        "title": "Riverside Biodiversity",
-        "description": "Home to many species of birds and freshwater life near the riverbanks."
-      },
-      {
-        "icon": "fa-solid fa-dove",
-        "title": "Spiritual Calm",
-        "description": "The quiet environment makes it ideal for contemplation and spiritual renewal."
-      }
-    ],
-    "conclusion": [
-      "The Chintamani Temple combines mythology, peace, and architectural grace.",
-      "It continues to be a powerful source of divine reassurance for countless devotees."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-plane",
@@ -187,5 +171,23 @@
       "icon": "fa-solid fa-map",
       "description": "Combine Theur with nearby temples like Ranjangaon (55 km) for a fulfilling pilgrimage trip."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fa-solid fa-leaf",
+        "title": "Riverside Biodiversity",
+        "description": "Home to many species of birds and freshwater life near the riverbanks."
+      },
+      {
+        "icon": "fa-solid fa-dove",
+        "title": "Spiritual Calm",
+        "description": "The quiet environment makes it ideal for contemplation and spiritual renewal."
+      }
+    ],
+    "conclusion": [
+      "The Chintamani Temple combines mythology, peace, and architectural grace.",
+      "It continues to be a powerful source of divine reassurance for countless devotees."
+    ]
+  }
 }

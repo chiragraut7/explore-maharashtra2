@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/hills/06.jpg",
   "insideBannerImage": "/assets/images/hills/06/bannerimg.jpg",
   "color": "#2e5e45",
-  "coordinates": {"lat": 19.5447, "lng": 73.7706},
+  "coordinates": {
+    "lat": 19.5447,
+    "lng": 73.7706
+  },
   "overview": [
     "Bhandardara, located near Igatpuri in the Ahmednagar district, is one of Maharashtra’s most scenic hill stations surrounded by lush green mountains and serene lakes.",
     "It is known for its calm Arthur Lake, Randha Waterfall, and the famous Wilson Dam — one of the oldest dams in India.",
@@ -28,17 +31,43 @@
     "image": "/assets/images/hills/06/info2.jpg",
     "intro": "Situated at 750 meters above sea level, Bhandardara lies in the Western Ghats near the Pravara River.",
     "details": [
-      { "icon": "fa-solid fa-location-dot", "label": "Location", "value": "Ahmednagar District, Maharashtra" },
-      { "icon": "fa-solid fa-mountain", "label": "Elevation", "value": "750 meters above sea level" },
-      { "icon": "fa-solid fa-map", "label": "Coordinates", "value": "19.55°N, 73.75°E" },
-      { "icon": "fa-solid fa-water", "label": "Nearest River", "value": "Pravara River" },
-      { "icon": "fa-solid fa-tree", "label": "Region", "value": "Western Ghats (Sahyadri Range)" }
+      {
+        "icon": "fa-solid fa-location-dot",
+        "label": "Location",
+        "value": "Ahmednagar District, Maharashtra"
+      },
+      {
+        "icon": "fa-solid fa-mountain",
+        "label": "Elevation",
+        "value": "750 meters above sea level"
+      },
+      {
+        "icon": "fa-solid fa-map",
+        "label": "Coordinates",
+        "value": "19.55°N, 73.75°E"
+      },
+      {
+        "icon": "fa-solid fa-water",
+        "label": "Nearest River",
+        "value": "Pravara River"
+      },
+      {
+        "icon": "fa-solid fa-tree",
+        "label": "Region",
+        "value": "Western Ghats (Sahyadri Range)"
+      }
     ],
     "climate": {
       "description": "Bhandardara enjoys cool weather all year round, with monsoon bringing misty charm and greenery.",
       "seasons": [
-        { "icon": "fa-solid fa-cloud-rain", "text": "Monsoon (June–September): Waterfalls and green valleys at their best." },
-        { "icon": "fa-solid fa-moon", "text": "Winter (November–February): Ideal for stargazing and camping." }
+        {
+          "icon": "fa-solid fa-cloud-rain",
+          "text": "Monsoon (June–September): Waterfalls and green valleys at their best."
+        },
+        {
+          "icon": "fa-solid fa-moon",
+          "text": "Winter (November–February): Ideal for stargazing and camping."
+        }
       ]
     },
     "conclusion": "Bhandardara’s calm lakes, towering peaks, and peaceful environment make it a perfect offbeat hill retreat."
@@ -90,25 +119,6 @@
       "value": "Waterfall"
     }
   ],
-  "marineLife": {
-    "intro": "Bhandardara is a freshwater region; while it has no marine life, it supports local fish and rich bird diversity.",
-    "items": [
-      {
-        "icon": "fa-solid fa-fish",
-        "title": "Freshwater Fish",
-        "description": "Arthur Lake supports small fish and aquatic plants."
-      },
-      {
-        "icon": "fa-solid fa-dove",
-        "title": "Birds",
-        "description": "Migratory birds can often be spotted around the lake and forest area."
-      }
-    ],
-    "conclusion": [
-      "Bhandardara is a peaceful destination for eco-tourism and bird photography.",
-      "Perfect for nature lovers seeking tranquility."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-train",
@@ -160,5 +170,23 @@
       "icon": "fa-solid fa-star",
       "description": "Try visiting during new moon for the best stargazing experience."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fa-solid fa-fish",
+        "title": "Freshwater Fish",
+        "description": "Arthur Lake supports small fish and aquatic plants."
+      },
+      {
+        "icon": "fa-solid fa-dove",
+        "title": "Birds",
+        "description": "Migratory birds can often be spotted around the lake and forest area."
+      }
+    ],
+    "conclusion": [
+      "Bhandardara is a peaceful destination for eco-tourism and bird photography.",
+      "Perfect for nature lovers seeking tranquility."
+    ]
+  }
 }

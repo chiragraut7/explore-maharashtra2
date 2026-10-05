@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/hills/05.jpg",
   "insideBannerImage": "/assets/images/hills/05/bannerimg.jpg",
   "color": "#2d8659",
-  "coordinates": {"lat": 18.9850, "lng": 73.2678},
+  "coordinates": {
+    "lat": 18.985,
+    "lng": 73.2678
+  },
   "overview": [
     "Matheran, located in the Raigad district of Maharashtra, is India’s smallest and most eco-friendly hill station. Situated at an altitude of 800 meters, this charming destination is famous for its red-soil pathways, colonial architecture, toy train, and breathtaking viewpoints.",
     "What makes Matheran truly unique is that it is a vehicle-free hill station — the only one in Asia. Visitors explore on foot, horseback, or by hand-pulled rickshaw, allowing them to soak in its serene and pollution-free environment.",
@@ -33,11 +36,31 @@
     "image": "/assets/images/hills/05/info2.jpg",
     "intro": "Nestled in the Western Ghats, Matheran lies about 90 km from Mumbai and 120 km from Pune. The hill station sits at 800 meters above sea level, surrounded by dense forests and cliffs overlooking the Sahyadris.",
     "details": [
-      { "icon": "fa-solid fa-location-dot", "label": "Location", "value": "Raigad District, Maharashtra" },
-      { "icon": "fa-solid fa-mountain", "label": "Altitude", "value": "800 meters" },
-      { "icon": "fa-solid fa-tree", "label": "Region", "value": "Western Ghats" },
-      { "icon": "fa-solid fa-temperature-low", "label": "Average Temperature", "value": "16°C - 32°C" },
-      { "icon": "fa-solid fa-cloud-rain", "label": "Annual Rainfall", "value": "5240 mm (approx.)" }
+      {
+        "icon": "fa-solid fa-location-dot",
+        "label": "Location",
+        "value": "Raigad District, Maharashtra"
+      },
+      {
+        "icon": "fa-solid fa-mountain",
+        "label": "Altitude",
+        "value": "800 meters"
+      },
+      {
+        "icon": "fa-solid fa-tree",
+        "label": "Region",
+        "value": "Western Ghats"
+      },
+      {
+        "icon": "fa-solid fa-temperature-low",
+        "label": "Average Temperature",
+        "value": "16°C - 32°C"
+      },
+      {
+        "icon": "fa-solid fa-cloud-rain",
+        "label": "Annual Rainfall",
+        "value": "5240 mm (approx.)"
+      }
     ],
     "climate": {
       "description": "Matheran enjoys a mild tropical climate, with heavy rains during monsoon and cool winters.",
@@ -117,25 +140,6 @@
       "value": "Fun viewpoint"
     }
   ],
-  "marineLife": {
-    "intro": "Matheran, being an inland forested plateau, does not have marine life but supports rich biodiversity.",
-    "items": [
-      {
-        "icon": "fa-solid fa-leaf",
-        "title": "Flora",
-        "description": "Covered with dense evergreen and semi-evergreen forests filled with medicinal plants and wildflowers."
-      },
-      {
-        "icon": "fa-solid fa-paw",
-        "title": "Fauna",
-        "description": "Home to monkeys, civets, wild boars, and over 150 species of birds."
-      }
-    ],
-    "conclusion": [
-      "Matheran’s forests are part of the Western Ghats ecosystem, rich in biodiversity.",
-      "It’s a must-visit for nature enthusiasts and eco-tourists."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-train",
@@ -197,5 +201,23 @@
       "icon": "fa-solid fa-camera",
       "description": "Bring a camera or phone with good storage — every turn offers a photo opportunity."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fa-solid fa-leaf",
+        "title": "Flora",
+        "description": "Covered with dense evergreen and semi-evergreen forests filled with medicinal plants and wildflowers."
+      },
+      {
+        "icon": "fa-solid fa-paw",
+        "title": "Fauna",
+        "description": "Home to monkeys, civets, wild boars, and over 150 species of birds."
+      }
+    ],
+    "conclusion": [
+      "Matheran’s forests are part of the Western Ghats ecosystem, rich in biodiversity.",
+      "It’s a must-visit for nature enthusiasts and eco-tourists."
+    ]
+  }
 }

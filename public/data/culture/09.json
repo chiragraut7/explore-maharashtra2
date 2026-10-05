@@ -114,25 +114,6 @@
       "value": "Folk Tradition"
     }
   ],
-  "marineLife": {
-    "intro": "While Lezim is not connected to marine life, it reflects the rhythm and harmony of nature, symbolizing balance and energy.",
-    "items": [
-      {
-        "icon": "fas fa-fire",
-        "title": "Symbol of Energy",
-        "description": "Represents vigor, strength, and discipline in physical expression."
-      },
-      {
-        "icon": "fas fa-dove",
-        "title": "Unity and Joy",
-        "description": "Brings people together in celebration of movement and music."
-      }
-    ],
-    "conclusion": [
-      "Lezim showcases Maharashtra’s love for rhythm, coordination, and collective celebration.",
-      "It continues to inspire modern cultural and fitness practices."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-train",
@@ -179,5 +160,23 @@
       "icon": "fas fa-info-circle",
       "description": "Contact local cultural committees or schools to observe Lezim training sessions."
     }
-  ]
+  ],
+  "culturalContext": {
+    "items": [
+      {
+        "icon": "fas fa-fire",
+        "title": "Symbol of Energy",
+        "description": "Represents vigor, strength, and discipline in physical expression."
+      },
+      {
+        "icon": "fas fa-dove",
+        "title": "Unity and Joy",
+        "description": "Brings people together in celebration of movement and music."
+      }
+    ],
+    "conclusion": [
+      "Lezim showcases Maharashtra’s love for rhythm, coordination, and collective celebration.",
+      "It continues to inspire modern cultural and fitness practices."
+    ]
+  }
 }

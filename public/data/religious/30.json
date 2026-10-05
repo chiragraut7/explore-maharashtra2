@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/30.jpg",
   "insideBannerImage": "/assets/images/religious/30/bannerimg.jpg",
   "color": "#f9c74f",
-  "coordinates": { "lat": 18.7533, "lng": 74.4753 },
+  "coordinates": {
+    "lat": 18.7533,
+    "lng": 74.4753
+  },
   "overview": [
     "The Mahaganapati Temple in Ranjangaon is one of the eight revered Ashtavinayak Temples of Maharashtra, dedicated to Lord Ganesha. It is believed to be the place where Lord Shiva worshipped Lord Ganesha before his battle with Tripurasura.",
     "The temple is known for its majestic idol of Mahaganapati, depicted with eight trunks and twenty arms, representing his supreme and powerful form. Devotees visit this temple to seek blessings for wisdom, strength, and protection from obstacles."
@@ -115,25 +118,6 @@
       "value": "Within Temple Complex"
     }
   ],
-  "marineLife": {
-    "intro": "Although not near the sea, Ranjangaon’s spiritual energy and river ecosystem contribute to its sacred environment.",
-    "items": [
-      {
-        "icon": "fas fa-leaf",
-        "title": "Sacred Vibes",
-        "description": "The area’s natural calmness enhances the temple’s divine atmosphere."
-      },
-      {
-        "icon": "fas fa-people-arrows",
-        "title": "Community Faith",
-        "description": "Locals actively engage in rituals and upkeep of the temple, showcasing strong devotional culture."
-      }
-    ],
-    "conclusion": [
-      "Ranjangaon’s peaceful setting and divine energy inspire deep devotion.",
-      "A perfect spot for reflection and spiritual rejuvenation."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-train",
@@ -180,5 +164,24 @@
       "icon": "fas fa-hotel",
       "description": "Simple lodging available near temple; better stay options in Pune."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Although not near the sea, Ranjangaon’s spiritual energy and river ecosystem contribute to its sacred environment.",
+    "items": [
+      {
+        "icon": "fas fa-leaf",
+        "title": "Sacred Vibes",
+        "description": "The area’s natural calmness enhances the temple’s divine atmosphere."
+      },
+      {
+        "icon": "fas fa-people-arrows",
+        "title": "Community Faith",
+        "description": "Locals actively engage in rituals and upkeep of the temple, showcasing strong devotional culture."
+      }
+    ],
+    "conclusion": [
+      "Ranjangaon’s peaceful setting and divine energy inspire deep devotion.",
+      "A perfect spot for reflection and spiritual rejuvenation."
+    ]
+  }
 }

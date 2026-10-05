@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/forts/22.jpg",
   "insideBannerImage": "/assets/images/forts/22/bannerimg.jpg",
   "color": "#4a5d73",
-  "coordinates": { "lat": 16.8114, "lng": 74.1103 },
+  "coordinates": {
+    "lat": 16.8114,
+    "lng": 74.1103
+  },
   "overview": [
     "Panhala, located near Kolhapur in Maharashtra, is a charming hill station steeped in history. It is most famous for the majestic Panhala Fort, closely associated with Chhatrapati Shivaji Maharaj.",
     "At an altitude of around 977 meters, Panhala offers cool breezes, lush landscapes, and panoramic views of the Sahyadri range.",
@@ -33,17 +36,43 @@
     "image": "/images/hillstations/panhala/geography.jpg",
     "intro": "Situated about 20 km northwest of Kolhapur, Panhala lies in the Western Ghats at an altitude of 977 meters, surrounded by dense forests and historic ramparts.",
     "details": [
-      { "icon": "fa-solid fa-location-dot", "label": "Location", "value": "Kolhapur District, Maharashtra" },
-      { "icon": "fa-solid fa-mountain", "label": "Elevation", "value": "977 meters above sea level" },
-      { "icon": "fa-solid fa-map", "label": "Coordinates", "value": "16.81°N, 74.11°E" },
-      { "icon": "fa-solid fa-landmark", "label": "Main Landmark", "value": "Panhala Fort" },
-      { "icon": "fa-solid fa-tree", "label": "Region", "value": "Western Ghats (Sahyadri Range)" }
+      {
+        "icon": "fa-solid fa-location-dot",
+        "label": "Location",
+        "value": "Kolhapur District, Maharashtra"
+      },
+      {
+        "icon": "fa-solid fa-mountain",
+        "label": "Elevation",
+        "value": "977 meters above sea level"
+      },
+      {
+        "icon": "fa-solid fa-map",
+        "label": "Coordinates",
+        "value": "16.81°N, 74.11°E"
+      },
+      {
+        "icon": "fa-solid fa-landmark",
+        "label": "Main Landmark",
+        "value": "Panhala Fort"
+      },
+      {
+        "icon": "fa-solid fa-tree",
+        "label": "Region",
+        "value": "Western Ghats (Sahyadri Range)"
+      }
     ],
     "climate": {
       "description": "Panhala has a temperate climate with pleasant summers, misty monsoons, and cool winters.",
       "seasons": [
-        { "icon": "fa-solid fa-cloud-rain", "text": "Monsoon (June–September): Ideal for enjoying misty landscapes and waterfalls." },
-        { "icon": "fa-solid fa-snowflake", "text": "Winter (November–February): Perfect time for sightseeing and historical exploration." }
+        {
+          "icon": "fa-solid fa-cloud-rain",
+          "text": "Monsoon (June–September): Ideal for enjoying misty landscapes and waterfalls."
+        },
+        {
+          "icon": "fa-solid fa-snowflake",
+          "text": "Winter (November–February): Perfect time for sightseeing and historical exploration."
+        }
       ]
     },
     "conclusion": "Panhala’s natural beauty combined with its historical grandeur makes it one of Maharashtra’s most unique hill getaways."
@@ -53,19 +82,26 @@
       "icon": "fa-solid fa-landmark-flag",
       "title": "Fort Exploration",
       "description": "Walk through the massive Panhala Fort, exploring its ancient gateways, secret passages, and watchtowers.",
-      "info": ["Key spots: Teen Darwaza, Ambarkhana, Sajja Kothi", "Guided tours available on weekends"]
+      "info": [
+        "Key spots: Teen Darwaza, Ambarkhana, Sajja Kothi",
+        "Guided tours available on weekends"
+      ]
     },
     {
       "icon": "fa-solid fa-person-hiking",
       "title": "Trekking & Nature Walks",
       "description": "Enjoy gentle treks around the fort or longer trails leading into the surrounding forests and viewpoints.",
-      "info": ["Popular: Ambarkhana trek, Sunset Point trail"]
+      "info": [
+        "Popular: Ambarkhana trek, Sunset Point trail"
+      ]
     },
     {
       "icon": "fa-solid fa-camera-retro",
       "title": "Photography & Heritage Tours",
       "description": "Capture the fort’s grandeur, scenic hills, and cloud-kissed landscapes.",
-      "info": ["Morning and sunset light ideal for photography"]
+      "info": [
+        "Morning and sunset light ideal for photography"
+      ]
     }
   ],
   "attractions": [
@@ -94,25 +130,6 @@
       "value": "Viewpoint"
     }
   ],
-  "marineLife": {
-    "intro": "Being a hill station located far from the coast, Panhala doesn’t have marine life but is rich in mountain flora and fauna.",
-    "items": [
-      {
-        "icon": "fa-solid fa-leaf",
-        "title": "Flora",
-        "description": "Evergreen forests with bamboo, teak, and monsoon wildflowers enhance the hill’s charm."
-      },
-      {
-        "icon": "fa-solid fa-paw",
-        "title": "Fauna",
-        "description": "Home to various birds, monkeys, and small mammals common to the Sahyadri region."
-      }
-    ],
-    "conclusion": [
-      "Panhala’s ecosystem supports abundant greenery and diverse bird species.",
-      "Nature lovers will enjoy the clean air, peaceful walks, and scenic viewpoints."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-train",
@@ -159,5 +176,23 @@
       "icon": "fa-solid fa-camera",
       "description": "Carry your camera — early mornings offer stunning misty views and heritage backdrops."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fa-solid fa-leaf",
+        "title": "Flora",
+        "description": "Evergreen forests with bamboo, teak, and monsoon wildflowers enhance the hill’s charm."
+      },
+      {
+        "icon": "fa-solid fa-paw",
+        "title": "Fauna",
+        "description": "Home to various birds, monkeys, and small mammals common to the Sahyadri region."
+      }
+    ],
+    "conclusion": [
+      "Panhala’s ecosystem supports abundant greenery and diverse bird species.",
+      "Nature lovers will enjoy the clean air, peaceful walks, and scenic viewpoints."
+    ]
+  }
 }

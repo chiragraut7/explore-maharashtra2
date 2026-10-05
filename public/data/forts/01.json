@@ -118,25 +118,6 @@
       "value": "Historic Bastion"
     }
   ],
-  "marineLife": {
-    "intro": "Being a hill fort, Raigad does not have marine life. However, the region’s ecosystem is rich in flora and fauna typical to the Western Ghats.",
-    "items": [
-      {
-        "icon": "fa-solid fa-tree",
-        "title": "Flora",
-        "description": "Dense vegetation including mango, tamarind, and teak trees along with wild shrubs."
-      },
-      {
-        "icon": "fa-solid fa-dove",
-        "title": "Fauna",
-        "description": "Includes monkeys, peacocks, hornbills, and various species of reptiles."
-      }
-    ],
-    "conclusion": [
-      "The biodiversity adds natural charm to the historical ambience.",
-      "Nature enthusiasts enjoy the serene and green environment year-round."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-train",
@@ -180,5 +161,24 @@
       "icon": "fa-solid fa-camera-retro",
       "description": "Don’t miss the cable car ride for aerial views of the fort."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "However, the region’s ecosystem is rich in flora and fauna typical to the Western Ghats.",
+    "items": [
+      {
+        "icon": "fa-solid fa-tree",
+        "title": "Flora",
+        "description": "Dense vegetation including mango, tamarind, and teak trees along with wild shrubs."
+      },
+      {
+        "icon": "fa-solid fa-dove",
+        "title": "Fauna",
+        "description": "Includes monkeys, peacocks, hornbills, and various species of reptiles."
+      }
+    ],
+    "conclusion": [
+      "The biodiversity adds natural charm to the historical ambience.",
+      "Nature enthusiasts enjoy the serene and green environment year-round."
+    ]
+  }
 }

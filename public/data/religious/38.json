@@ -124,25 +124,6 @@
       "value": "Cultural Visit"
     }
   ],
-  "marineLife": {
-    "intro": "Although not near the sea, Nagthane lies near small water bodies and reservoirs that sustain local ecology.",
-    "items": [
-      {
-        "icon": "fa-solid fa-fish",
-        "title": "Local Aquatic Life",
-        "description": "Small freshwater fish and birds inhabit the nearby ponds and fields."
-      },
-      {
-        "icon": "fa-solid fa-leaf",
-        "title": "Eco Harmony",
-        "description": "The region’s agriculture-based ecosystem coexists with devotional traditions and nature."
-      }
-    ],
-    "conclusion": [
-      "Nagthane’s serene environment amplifies the spiritual vibrations of the Kamakhya temple.",
-      "Visitors often find peace in the union of nature and divinity here."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-train",
@@ -188,5 +169,24 @@
       "icon": "fa-solid fa-calendar-days",
       "description": "Visit during Navratri for the most vibrant experience of the temple’s spiritual aura."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Although not near the sea, Nagthane lies near small water bodies and reservoirs that sustain local ecology.",
+    "items": [
+      {
+        "icon": "fa-solid fa-fish",
+        "title": "Local Aquatic Life",
+        "description": "Small freshwater fish and birds inhabit the nearby ponds and fields."
+      },
+      {
+        "icon": "fa-solid fa-leaf",
+        "title": "Eco Harmony",
+        "description": "The region’s agriculture-based ecosystem coexists with devotional traditions and nature."
+      }
+    ],
+    "conclusion": [
+      "Nagthane’s serene environment amplifies the spiritual vibrations of the Kamakhya temple.",
+      "Visitors often find peace in the union of nature and divinity here."
+    ]
+  }
 }

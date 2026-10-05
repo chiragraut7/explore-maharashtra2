@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/08.jpg",
   "insideBannerImage": "/assets/images/religious/08/bannerimg.jpg",
   "color": "#D97706",
-  "coordinates": { "lat": 18.2753, "lng": 74.1594 },
+  "coordinates": {
+    "lat": 18.2753,
+    "lng": 74.1594
+  },
   "overview": [
     "Jejuri, located near Pune, is one of the most famous pilgrimage centers in Maharashtra dedicated to Lord Khandoba, an incarnation of Lord Shiva. The temple, perched atop a hill, offers panoramic views of the surrounding region and holds immense cultural and spiritual significance.",
     "The site is known for its golden hues — the air filled with turmeric powder, symbolizing prosperity and auspiciousness. Pilgrims climb nearly 200 stone steps to reach the temple, chanting 'Yelkot Yelkot Jai Malhar!' along the way."
@@ -127,25 +130,6 @@
       "value": "Holy River"
     }
   ],
-  "marineLife": {
-    "intro": "Though Jejuri is not coastal, its spiritual aura symbolizes Maharashtra’s deep-rooted cultural and divine life force.",
-    "items": [
-      {
-        "icon": "fas fa-dove",
-        "title": "Faith and Devotion",
-        "description": "The temple celebrates devotion, discipline, and the victory of good over evil."
-      },
-      {
-        "icon": "fas fa-sun",
-        "title": "Symbol of Prosperity",
-        "description": "The turmeric used in rituals symbolizes purity, wealth, and spiritual energy."
-      }
-    ],
-    "conclusion": [
-      "Jejuri is a radiant symbol of faith and heritage.",
-      "Its golden aura continues to bless devotees across generations."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-bus",
@@ -184,5 +168,24 @@
       "icon": "fas fa-camera",
       "description": "Photography is allowed outside the sanctum but avoid flash inside the temple."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Though Jejuri is not coastal, its spiritual aura symbolizes Maharashtra’s deep-rooted cultural and divine life force.",
+    "items": [
+      {
+        "icon": "fas fa-dove",
+        "title": "Faith and Devotion",
+        "description": "The temple celebrates devotion, discipline, and the victory of good over evil."
+      },
+      {
+        "icon": "fas fa-sun",
+        "title": "Symbol of Prosperity",
+        "description": "The turmeric used in rituals symbolizes purity, wealth, and spiritual energy."
+      }
+    ],
+    "conclusion": [
+      "Jejuri is a radiant symbol of faith and heritage.",
+      "Its golden aura continues to bless devotees across generations."
+    ]
+  }
 }

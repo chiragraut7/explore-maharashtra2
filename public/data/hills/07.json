@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/hills/07.jpg",
   "insideBannerImage": "/assets/images/hills/07/bannerimg.jpg",
   "color": "#38664a",
-  "coordinates": {"lat": 19.6967, "lng": 73.5516},
+  "coordinates": {
+    "lat": 19.6967,
+    "lng": 73.5516
+  },
   "overview": [
     "Igatpuri, located in the Nashik district of Maharashtra, is a serene hill station surrounded by the rugged peaks of the Western Ghats.",
     "Known for its misty monsoon beauty, lush greenery, and ancient forts, Igatpuri is a popular weekend getaway from Mumbai and Pune.",
@@ -28,17 +31,43 @@
     "image": "/assets/images/hills/07/info2.jpg",
     "intro": "Located at an altitude of 600 meters in the Western Ghats, Igatpuri lies on the Mumbai–Nashik highway and is surrounded by Sahyadri peaks.",
     "details": [
-      { "icon": "fa-solid fa-location-dot", "label": "Location", "value": "Nashik District, Maharashtra" },
-      { "icon": "fa-solid fa-mountain", "label": "Elevation", "value": "600 meters above sea level" },
-      { "icon": "fa-solid fa-map", "label": "Coordinates", "value": "19.69°N, 73.56°E" },
-      { "icon": "fa-solid fa-water", "label": "Nearest River", "value": "Vaitarna River" },
-      { "icon": "fa-solid fa-tree", "label": "Region", "value": "Western Ghats (Sahyadri Range)" }
+      {
+        "icon": "fa-solid fa-location-dot",
+        "label": "Location",
+        "value": "Nashik District, Maharashtra"
+      },
+      {
+        "icon": "fa-solid fa-mountain",
+        "label": "Elevation",
+        "value": "600 meters above sea level"
+      },
+      {
+        "icon": "fa-solid fa-map",
+        "label": "Coordinates",
+        "value": "19.69°N, 73.56°E"
+      },
+      {
+        "icon": "fa-solid fa-water",
+        "label": "Nearest River",
+        "value": "Vaitarna River"
+      },
+      {
+        "icon": "fa-solid fa-tree",
+        "label": "Region",
+        "value": "Western Ghats (Sahyadri Range)"
+      }
     ],
     "climate": {
       "description": "Igatpuri enjoys a pleasant climate year-round, with heavy rainfall during monsoon and cool winters.",
       "seasons": [
-        { "icon": "fa-solid fa-cloud-rain", "text": "Monsoon (June–September): Misty hills and flowing waterfalls." },
-        { "icon": "fa-solid fa-snowflake", "text": "Winter (November–February): Ideal for trekking and sightseeing." }
+        {
+          "icon": "fa-solid fa-cloud-rain",
+          "text": "Monsoon (June–September): Misty hills and flowing waterfalls."
+        },
+        {
+          "icon": "fa-solid fa-snowflake",
+          "text": "Winter (November–February): Ideal for trekking and sightseeing."
+        }
       ]
     },
     "conclusion": "The mix of natural charm and spiritual ambiance makes Igatpuri an enchanting monsoon retreat."
@@ -90,25 +119,6 @@
       "value": "Trekking Point"
     }
   ],
-  "marineLife": {
-    "intro": "Igatpuri is a landlocked hill station, but it hosts diverse Western Ghats biodiversity.",
-    "items": [
-      {
-        "icon": "fa-solid fa-leaf",
-        "title": "Flora",
-        "description": "Dense forests, monsoon flowers, and grasslands dominate the region."
-      },
-      {
-        "icon": "fa-solid fa-paw",
-        "title": "Fauna",
-        "description": "Wild boars, monkeys, and various bird species are found in the forests."
-      }
-    ],
-    "conclusion": [
-      "Igatpuri is an ecological treasure ideal for photographers and trekkers.",
-      "A perfect escape into Sahyadri wilderness."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-train",
@@ -160,5 +170,24 @@
       "icon": "fa-solid fa-camera",
       "description": "Carry waterproof covers for electronics in monsoon."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Igatpuri is a landlocked hill station, but it hosts diverse Western Ghats biodiversity.",
+    "items": [
+      {
+        "icon": "fa-solid fa-leaf",
+        "title": "Flora",
+        "description": "Dense forests, monsoon flowers, and grasslands dominate the region."
+      },
+      {
+        "icon": "fa-solid fa-paw",
+        "title": "Fauna",
+        "description": "Wild boars, monkeys, and various bird species are found in the forests."
+      }
+    ],
+    "conclusion": [
+      "Igatpuri is an ecological treasure ideal for photographers and trekkers.",
+      "A perfect escape into Sahyadri wilderness."
+    ]
+  }
 }

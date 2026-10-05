@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/hills/11.jpg",
   "insideBannerImage": "/assets/images/hills/11/bannerimg.jpg",
   "color": "#2c5f2d",
-  "coordinates": {"lat": 16.3837, "lng": 73.8635},
+  "coordinates": {
+    "lat": 16.3837,
+    "lng": 73.8635
+  },
   "overview": [
     "Nestled in the dense forests of the Sahyadri mountain range, Dajipur Hill Station, also known as the Dajipur Wildlife Sanctuary, is a tranquil retreat located near Radhanagari in Kolhapur district.",
     "This region is a paradise for nature lovers, offering scenic hills, lush greenery, cascading waterfalls, and the chance to spot rare wildlife including the Indian bison (Gaur), deer, and a variety of bird species.",
@@ -116,25 +119,6 @@
       "value": "Ideal for photography and relaxation."
     }
   ],
-  "marineLife": {
-    "intro": "Being a forested hill area, Dajipur does not feature marine life but is rich in terrestrial and avian biodiversity.",
-    "items": [
-      {
-        "icon": "fa-solid fa-dove",
-        "title": "Bird Watching",
-        "description": "Spot hornbills, peacocks, and various migratory birds in the sanctuary."
-      },
-      {
-        "icon": "fa-solid fa-paw",
-        "title": "Forest Fauna",
-        "description": "Indian bison, leopards, deer, and wild boar inhabit the dense forest."
-      }
-    ],
-    "conclusion": [
-      "Dajipur is a wildlife haven within Maharashtra’s hill belts.",
-      "It provides an immersive experience of the Western Ghats’ natural wealth."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-car",
@@ -178,5 +162,23 @@
       "icon": "fa-solid fa-hotel",
       "description": "Limited accommodation available near sanctuary; advance booking is recommended."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fa-solid fa-dove",
+        "title": "Bird Watching",
+        "description": "Spot hornbills, peacocks, and various migratory birds in the sanctuary."
+      },
+      {
+        "icon": "fa-solid fa-paw",
+        "title": "Forest Fauna",
+        "description": "Indian bison, leopards, deer, and wild boar inhabit the dense forest."
+      }
+    ],
+    "conclusion": [
+      "Dajipur is a wildlife haven within Maharashtra’s hill belts.",
+      "It provides an immersive experience of the Western Ghats’ natural wealth."
+    ]
+  }
 }

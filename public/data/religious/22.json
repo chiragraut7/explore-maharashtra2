@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/22.jpg",
   "insideBannerImage": "/assets/images/religious/22/bannerimg.jpg",
   "color": "#4b6043",
-  "coordinates": { "lat": 18.2567, "lng": 73.8822 },
+  "coordinates": {
+    "lat": 18.2567,
+    "lng": 73.8822
+  },
   "overview": [
     "Baneshwar Temple, located in Nasrapur near Pune, is a serene and historic temple dedicated to Lord Shiva.",
     "Built in the 18th century by Peshwa Balaji Baji Rao, it is surrounded by lush greenery and a small forest reserve.",
@@ -117,25 +120,6 @@
       "value": "Religious attraction"
     }
   ],
-  "marineLife": {
-    "intro": "Although inland, Baneshwar’s surroundings are full of natural streams and small aquatic life.",
-    "items": [
-      {
-        "icon": "fa-solid fa-fish",
-        "title": "Local Streams",
-        "description": "Freshwater fish and turtles are occasionally seen in the nearby river."
-      },
-      {
-        "icon": "fa-solid fa-droplet",
-        "title": "Waterfall Habitat",
-        "description": "During monsoon, tiny crabs and aquatic insects thrive around the waterfall zone."
-      }
-    ],
-    "conclusion": [
-      "The temple’s location near natural water bodies adds to its serene charm.",
-      "Visitors can enjoy light nature exploration along with their spiritual visit."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-road",
@@ -174,5 +158,24 @@
       "icon": "fa-solid fa-camera",
       "description": "Photography allowed outside; avoid flash inside temple premises."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Although inland, Baneshwar’s surroundings are full of natural streams and small aquatic life.",
+    "items": [
+      {
+        "icon": "fa-solid fa-fish",
+        "title": "Local Streams",
+        "description": "Freshwater fish and turtles are occasionally seen in the nearby river."
+      },
+      {
+        "icon": "fa-solid fa-droplet",
+        "title": "Waterfall Habitat",
+        "description": "During monsoon, tiny crabs and aquatic insects thrive around the waterfall zone."
+      }
+    ],
+    "conclusion": [
+      "The temple’s location near natural water bodies adds to its serene charm.",
+      "Visitors can enjoy light nature exploration along with their spiritual visit."
+    ]
+  }
 }

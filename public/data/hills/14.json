@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/hills/14.jpg",
   "insideBannerImage": "/assets/images/hills/14/bannerimg.jpg",
   "color": "#2e7d32",
-  "coordinates": {"lat": 19.9167, "lng": 73.2333},
+  "coordinates": {
+    "lat": 19.9167,
+    "lng": 73.2333
+  },
   "overview": [
     "Jawhar, located in the Palghar district (formerly part of Thane) of Maharashtra, is one of the state’s lesser-known yet stunning hill stations. Situated at an altitude of about 518 meters, Jawhar is surrounded by dense forests, rolling hills, and picturesque waterfalls.",
     "It is known for its rich Warli tribal culture, ancient temples, and the scenic Jai Vilas Palace. The pleasant weather and natural beauty make Jawhar an ideal getaway from Mumbai and Nashik.",
@@ -33,11 +36,31 @@
     "image": "/assets/images/hills/14/info2.jpg",
     "intro": "Jawhar lies in the northern Sahyadri range, about 80 km from Nashik and 165 km from Mumbai. Surrounded by forests, it offers serene landscapes and a tranquil environment ideal for nature lovers.",
     "details": [
-      { "icon": "fa-solid fa-location-dot", "label": "Location", "value": "Palghar District, Maharashtra" },
-      { "icon": "fa-solid fa-mountain", "label": "Altitude", "value": "518 meters above sea level" },
-      { "icon": "fa-solid fa-tree", "label": "Region", "value": "Northern Western Ghats" },
-      { "icon": "fa-solid fa-temperature-low", "label": "Average Temperature", "value": "12°C - 30°C" },
-      { "icon": "fa-solid fa-cloud-rain", "label": "Annual Rainfall", "value": "3000 mm (approx.)" }
+      {
+        "icon": "fa-solid fa-location-dot",
+        "label": "Location",
+        "value": "Palghar District, Maharashtra"
+      },
+      {
+        "icon": "fa-solid fa-mountain",
+        "label": "Altitude",
+        "value": "518 meters above sea level"
+      },
+      {
+        "icon": "fa-solid fa-tree",
+        "label": "Region",
+        "value": "Northern Western Ghats"
+      },
+      {
+        "icon": "fa-solid fa-temperature-low",
+        "label": "Average Temperature",
+        "value": "12°C - 30°C"
+      },
+      {
+        "icon": "fa-solid fa-cloud-rain",
+        "label": "Annual Rainfall",
+        "value": "3000 mm (approx.)"
+      }
     ],
     "climate": {
       "description": "Jawhar enjoys a pleasant climate throughout the year, with misty monsoons and cool winters.",
@@ -117,24 +140,6 @@
       "value": "Scenic Viewpoint"
     }
   ],
-  "marineLife": {
-    "intro": "Being a landlocked hill station, Jawhar has no marine life, but it thrives with forest vegetation and wildlife.",
-    "items": [
-      {
-        "icon": "fa-solid fa-leaf",
-        "title": "Flora",
-        "description": "Jawhar’s surroundings are rich with dense forests, teak, mango, and wild shrubs."
-      },
-      {
-        "icon": "fa-solid fa-paw",
-        "title": "Fauna",
-        "description": "Home to monkeys, deer, and various species of birds that make the hills lively."
-      }
-    ],
-    "conclusion": [
-      "Jawhar’s ecosystem makes it a serene retreat for birdwatchers and eco-travelers."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-train",
@@ -196,5 +201,22 @@
       "icon": "fa-solid fa-car",
       "description": "Carry essentials and fuel up in advance; petrol stations are limited near Jawhar."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fa-solid fa-leaf",
+        "title": "Flora",
+        "description": "Jawhar’s surroundings are rich with dense forests, teak, mango, and wild shrubs."
+      },
+      {
+        "icon": "fa-solid fa-paw",
+        "title": "Fauna",
+        "description": "Home to monkeys, deer, and various species of birds that make the hills lively."
+      }
+    ],
+    "conclusion": [
+      "Jawhar’s ecosystem makes it a serene retreat for birdwatchers and eco-travelers."
+    ]
+  }
 }

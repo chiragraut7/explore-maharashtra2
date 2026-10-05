@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/17.avif",
   "insideBannerImage": "/assets/images/religious/17/bannerimg.jpg",
   "color": "#B45F06",
-  "coordinates": { "lat": 18.6758, "lng": 73.8906 },
+  "coordinates": {
+    "lat": 18.6758,
+    "lng": 73.8906
+  },
   "overview": [
     "Alandi, situated on the banks of the holy Indrayani River near Pune, is one of Maharashtra’s most revered pilgrimage sites. It is closely associated with Sant Dnyaneshwar Maharaj, the great saint and philosopher who authored the Dnyaneshwari — a Marathi commentary on the Bhagavad Gita.",
     "The Vitthal-Rukmini Temple here attracts lakhs of devotees, particularly Warkaris, who gather annually for the Palkhi procession that travels from Alandi to Pandharpur.",
@@ -125,25 +128,6 @@
       "value": "Holy Riverbank"
     }
   ],
-  "marineLife": {
-    "intro": "While not coastal, the Indrayani River supports local aquatic biodiversity and sustains the surrounding ecosystem.",
-    "items": [
-      {
-        "icon": "fas fa-fish",
-        "title": "Freshwater Aquatic Life",
-        "description": "The Indrayani River sustains small fish species and provides a habitat for local birds and flora."
-      },
-      {
-        "icon": "fas fa-seedling",
-        "title": "Eco Harmony",
-        "description": "Alandi’s natural surroundings blend spiritual tranquility with environmental balance."
-      }
-    ],
-    "conclusion": [
-      "The Indrayani symbolizes purity and devotion in the Warkari tradition.",
-      "Alandi’s ecosystem remains deeply connected with its spiritual heritage."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-train",
@@ -190,5 +174,24 @@
       "icon": "fas fa-bed",
       "description": "Book local dharmashalas or lodges in advance during pilgrimage season."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "While not coastal, the Indrayani River supports local aquatic biodiversity and sustains the surrounding ecosystem.",
+    "items": [
+      {
+        "icon": "fas fa-fish",
+        "title": "Freshwater Aquatic Life",
+        "description": "The Indrayani River sustains small fish species and provides a habitat for local birds and flora."
+      },
+      {
+        "icon": "fas fa-seedling",
+        "title": "Eco Harmony",
+        "description": "Alandi’s natural surroundings blend spiritual tranquility with environmental balance."
+      }
+    ],
+    "conclusion": [
+      "The Indrayani symbolizes purity and devotion in the Warkari tradition.",
+      "Alandi’s ecosystem remains deeply connected with its spiritual heritage."
+    ]
+  }
 }

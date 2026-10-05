@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/06.jpg",
   "insideBannerImage": "/assets/images/religious/06/bannerimg.jpg",
   "color": "#5c4b8a",
-  "coordinates": { "lat": 19.5336, "lng": 77.0422 },
+  "coordinates": {
+    "lat": 19.5336,
+    "lng": 77.0422
+  },
   "overview": [
     "Aundha Nagnath Temple, located in Hingoli district, is revered as the first of the twelve Jyotirlingas of Lord Shiva. This ancient temple holds immense significance among Shaivites and is believed to have been built by the Yadava dynasty in the 13th century.",
     "The temple’s grand stone structure and spiritual atmosphere attract thousands of devotees annually, especially during the holy month of Shravan. The Shivalinga here is said to have been worshipped by the Pandavas during their exile."
@@ -124,25 +127,6 @@
       "value": "Religious site"
     }
   ],
-  "marineLife": {
-    "intro": "Though Aundha is inland, its surroundings are home to diverse flora and fauna that add to its serene environment.",
-    "items": [
-      {
-        "icon": "fa-solid fa-seedling",
-        "title": "Flora",
-        "description": "Rich greenery with banyan, peepal, and neem trees around the temple complex."
-      },
-      {
-        "icon": "fa-solid fa-dove",
-        "title": "Fauna",
-        "description": "Commonly spotted birds and animals include peacocks, sparrows, and squirrels."
-      }
-    ],
-    "conclusion": [
-      "The natural beauty around the temple enhances the pilgrimage experience.",
-      "Peaceful surroundings provide an ideal environment for meditation and devotion."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-train",
@@ -189,5 +173,24 @@
       "icon": "fa-solid fa-umbrella-beach",
       "description": "Carry water and light snacks; the area can get hot during daytime."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Though Aundha is inland, its surroundings are home to diverse flora and fauna that add to its serene environment.",
+    "items": [
+      {
+        "icon": "fa-solid fa-seedling",
+        "title": "Flora",
+        "description": "Rich greenery with banyan, peepal, and neem trees around the temple complex."
+      },
+      {
+        "icon": "fa-solid fa-dove",
+        "title": "Fauna",
+        "description": "Commonly spotted birds and animals include peacocks, sparrows, and squirrels."
+      }
+    ],
+    "conclusion": [
+      "The natural beauty around the temple enhances the pilgrimage experience.",
+      "Peaceful surroundings provide an ideal environment for meditation and devotion."
+    ]
+  }
 }

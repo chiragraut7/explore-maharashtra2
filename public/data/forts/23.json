@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/forts/23.jpg",
   "insideBannerImage": "/assets/images/forts/23/bannerimg.jpg",
   "color": "#8b7355",
-  "coordinates": { "lat": 19.9406, "lng": 75.2117 },
+  "coordinates": {
+    "lat": 19.9406,
+    "lng": 75.2117
+  },
   "overview": [
     "Daulatabad Fort, also known as Devgiri Fort, is an architectural masterpiece located about 15 km from Aurangabad, Maharashtra. Originally built in the 12th century by King Bhillama V of the Yadava dynasty, this fort later became one of the most powerful and impregnable strongholds in India.",
     "The fort is famous for its complex defense mechanisms, intricate design, and strategic hilltop location. It was briefly the capital of India during Muhammad bin Tughlaq’s reign when he renamed Devgiri to Daulatabad. Today, it stands as a magnificent reminder of medieval engineering and Maratha valor."
@@ -115,25 +118,6 @@
       "value": "Defense System"
     }
   ],
-  "marineLife": {
-    "intro": "Being a hill fort, Daulatabad doesn’t have marine life but features ancient water systems and reservoirs.",
-    "items": [
-      {
-        "icon": "fa-solid fa-water",
-        "title": "Reservoirs",
-        "description": "Massive rainwater harvesting tanks carved into the rock."
-      },
-      {
-        "icon": "fa-solid fa-droplet",
-        "title": "Wells and Aqueducts",
-        "description": "Used to supply fresh water to soldiers and inhabitants during sieges."
-      }
-    ],
-    "conclusion": [
-      "Daulatabad’s water management systems reflect advanced engineering of the Yadava and Tughlaq eras.",
-      "These ancient systems still hold water during monsoons."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-train",
@@ -172,5 +156,23 @@
       "icon": "fa-solid fa-ticket",
       "description": "Entry tickets can be purchased at the gate; carry cash for convenience."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fa-solid fa-water",
+        "title": "Reservoirs",
+        "description": "Massive rainwater harvesting tanks carved into the rock."
+      },
+      {
+        "icon": "fa-solid fa-droplet",
+        "title": "Wells and Aqueducts",
+        "description": "Used to supply fresh water to soldiers and inhabitants during sieges."
+      }
+    ],
+    "conclusion": [
+      "Daulatabad’s water management systems reflect advanced engineering of the Yadava and Tughlaq eras.",
+      "These ancient systems still hold water during monsoons."
+    ]
+  }
 }

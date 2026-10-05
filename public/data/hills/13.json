@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/hills/13.jpg",
   "insideBannerImage": "/assets/images/hills/13/bannerimg.jpg",
   "color": "#8b5e3c",
-  "coordinates": {"lat": 17.7208, "lng": 73.8247},
+  "coordinates": {
+    "lat": 17.7208,
+    "lng": 73.8247
+  },
   "overview": [
     "Kaas Plateau, located near Satara in Maharashtra, is a UNESCO World Natural Heritage site known for its breathtaking seasonal bloom of wildflowers.",
     "Situated at an altitude of 1200 meters, the plateau transforms into a colorful carpet during the monsoon months, attracting nature enthusiasts, photographers, and botanists from all over India.",
@@ -116,25 +119,6 @@
       "value": "Ideal for short excursions and nature photography."
     }
   ],
-  "marineLife": {
-    "intro": "Being a high-altitude plateau, Kaas does not have marine life but features rich plant biodiversity and pollinator insects.",
-    "items": [
-      {
-        "icon": "fa-solid fa-spa",
-        "title": "Floral Biodiversity",
-        "description": "Over 850 plant species bloom seasonally, including orchids and carnivorous plants."
-      },
-      {
-        "icon": "fa-solid fa-bug",
-        "title": "Pollinators & Insects",
-        "description": "Butterflies and honeybees thrive among the floral fields during bloom season."
-      }
-    ],
-    "conclusion": [
-      "Kaas is a floral treasure, not a marine habitat.",
-      "It stands as a symbol of ecological richness and natural beauty."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-car",
@@ -178,5 +162,22 @@
       "icon": "fa-solid fa-leaf",
       "description": "Do not pluck flowers or step on plants; follow eco-tourism rules strictly."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fa-solid fa-spa",
+        "title": "Floral Biodiversity",
+        "description": "Over 850 plant species bloom seasonally, including orchids and carnivorous plants."
+      },
+      {
+        "icon": "fa-solid fa-bug",
+        "title": "Pollinators & Insects",
+        "description": "Butterflies and honeybees thrive among the floral fields during bloom season."
+      }
+    ],
+    "conclusion": [
+      "It stands as a symbol of ecological richness and natural beauty."
+    ]
+  }
 }

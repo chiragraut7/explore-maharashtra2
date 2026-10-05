@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/forts/06.jpg",
   "insideBannerImage": "/assets/images/forts/06/bannerimg.jpg",
   "color": "#6b3e26",
-  "coordinates": { "lat": 18.2764, "lng": 73.6128 },
+  "coordinates": {
+    "lat": 18.2764,
+    "lng": 73.6128
+  },
   "overview": [
     "Torna Fort, also known as Prachandgad, is located in Pune district and holds a special place in Maratha history as the first fort captured by Chhatrapati Shivaji Maharaj at the young age of 16 in 1646.",
     "Standing at an altitude of 1,403 meters (4,635 ft) above sea level, Torna is the highest fort in Pune district. Its massive size and strategic position earned it the name 'Prachandgad' meaning 'massive fort'.",
@@ -116,25 +119,6 @@
       "value": "Ideal for photography and rest."
     }
   ],
-  "marineLife": {
-    "intro": "Though not related to marine life, Torna Fort hosts diverse mountain flora and fauna native to the Sahyadri range.",
-    "items": [
-      {
-        "icon": "fa-solid fa-leaf",
-        "title": "Mountain Flora",
-        "description": "Varieties of wildflowers and shrubs bloom during the monsoon season."
-      },
-      {
-        "icon": "fa-solid fa-paw",
-        "title": "Wildlife Sightings",
-        "description": "Occasional sightings of monkeys, birds, and reptiles along the trekking route."
-      }
-    ],
-    "conclusion": [
-      "Nature enthusiasts will love the biodiversity around the fort.",
-      "Preserve the ecosystem by avoiding litter during treks."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-road",
@@ -173,5 +157,23 @@
       "icon": "fa-solid fa-umbrella",
       "description": "Avoid trekking during heavy rains; trails can be slippery and visibility low."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fa-solid fa-leaf",
+        "title": "Mountain Flora",
+        "description": "Varieties of wildflowers and shrubs bloom during the monsoon season."
+      },
+      {
+        "icon": "fa-solid fa-paw",
+        "title": "Wildlife Sightings",
+        "description": "Occasional sightings of monkeys, birds, and reptiles along the trekking route."
+      }
+    ],
+    "conclusion": [
+      "Nature enthusiasts will love the biodiversity around the fort.",
+      "Preserve the ecosystem by avoiding litter during treks."
+    ]
+  }
 }

@@ -21,6 +21,7 @@ const ParallaxBanner: React.FC<ParallaxBannerProps> = ({
   const { language } = useLanguage();
 
   useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const handleScroll = () => {
       if (!containerRef.current || !imageRef.current) return;
 
@@ -64,9 +65,9 @@ const ParallaxBanner: React.FC<ParallaxBannerProps> = ({
 
       <div className="content-layer">
         <div className="editorial-badge">Maharashtra</div>
-        <h1 className="main-title">
+        <h2 className="main-title">
           <Translator text={title} targetLang={language} />
-        </h1>
+        </h2>
         <div className="orange-divider"></div>
         <p className="sub-text">
           <Translator text={subtitle} targetLang={language} />

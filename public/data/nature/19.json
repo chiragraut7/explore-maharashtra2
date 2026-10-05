@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/nature/19.jpg",
   "insideBannerImage": "/assets/images/nature/19/bannerimg.jpg",
   "color": "#4caf50",
-  "coordinates": { "lat": 17.1425, "lng": 74.4556 },
+  "coordinates": {
+    "lat": 17.1425,
+    "lng": 74.4556
+  },
   "overview": [
     "Sagareshwar Wildlife Sanctuary is a unique man-made forest located in the Sangli district of Maharashtra. Spanning over 10.87 square kilometers, this sanctuary is renowned for its combination of spiritual significance and ecological balance.",
     "The sanctuary is named after Lord Sagareshwar, an incarnation of Lord Shiva, whose ancient temple is nestled amidst the lush greenery. The forest was entirely developed by human effort, with afforestation turning a once barren land into a thriving ecosystem."
@@ -115,25 +118,6 @@
       "value": "Ideal for sunrise and sunset views."
     }
   ],
-  "marineLife": {
-    "intro": "As a landlocked sanctuary, Sagareshwar does not feature marine life, but it boasts a rich terrestrial ecosystem.",
-    "items": [
-      {
-        "icon": "fas fa-paw",
-        "title": "Wildlife",
-        "description": "Home to deer, peacocks, wild boars, and blackbucks, all thriving in a protected environment."
-      },
-      {
-        "icon": "fas fa-dove",
-        "title": "Birds",
-        "description": "Hosts a variety of local and migratory birds, making it a peaceful haven for birdwatchers."
-      }
-    ],
-    "conclusion": [
-      "Sagareshwar is a remarkable example of successful man-made conservation.",
-      "It showcases how harmony between humans, animals, and nature can flourish."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-train",
@@ -180,5 +164,23 @@
       "icon": "fas fa-hands-praying",
       "description": "Visit during Mahashivratri for a combined spiritual and natural experience."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fas fa-paw",
+        "title": "Wildlife",
+        "description": "Home to deer, peacocks, wild boars, and blackbucks, all thriving in a protected environment."
+      },
+      {
+        "icon": "fas fa-dove",
+        "title": "Birds",
+        "description": "Hosts a variety of local and migratory birds, making it a peaceful haven for birdwatchers."
+      }
+    ],
+    "conclusion": [
+      "Sagareshwar is a remarkable example of successful man-made conservation.",
+      "It showcases how harmony between humans, animals, and nature can flourish."
+    ]
+  }
 }

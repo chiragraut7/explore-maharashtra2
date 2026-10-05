@@ -2,7 +2,6 @@
   "id": "12",
   "urlId": "harihareshwar-beach",
   "title": "Harihareshwar Beach",
-  "subtitle": "Spiritual bliss, scenic shores, and sacred temples",
   "bannerImage": "/assets/images/beaches/harihareshwar.jpg",
   "insideBannerImage": "/assets/images/beaches/12/bannerImg.jpg",
   "color": "#104644",
@@ -10,252 +9,131 @@
     "lat": 17.9947,
     "lng": 73.0189
   },
+  "subtitle": "A temple-and-coast visit in Raigad, with a planned rail transfer and a cautious approach to the shoreline.",
+  "research": {
+    "checkedAt": "2026-10-01",
+    "method": "Prepared with ChatGPT assistance from the references listed below. This is online source research, not a firsthand visit report or a completed human editorial review.",
+    "limitations": "No depot call, ticket-counter check, restaurant quote or field visit was performed. Current bus departures, separate parking tariffs, opening hours and access restrictions remain unconfirmed. Planning allowances are not verified prices."
+  },
   "overview": [
-    "Harihareshwar Beach is a picturesque coastal town located in the Raigad district of Maharashtra, known for its spiritual significance and scenic beauty. The beach is flanked by hills, temples, and a tranquil shoreline.",
-    "Often referred to as the 'Kashi of the South', Harihareshwar is home to an ancient Shiva temple and attracts pilgrims as well as tourists seeking a serene escape.",
-    "The town offers a blend of heritage, nature, and calm waters, making it ideal for peaceful beach holidays and spiritual retreats."
+    "Harihareshwar is a coastal town in Raigad district with a temple complex and beach. Raigad district groups it with Shrivardhan and Diveagar as a coastal circuit. A useful visit plan separates time at the temple, time on the shore and the onward journey instead of assuming they share the same access conditions.",
+    "The beach description is not a swimming-safety assessment. Plan your stay around the conditions on the day, the needs of your group and a confirmed way back to your accommodation or station. This guide is based on online references, with practical suggestions clearly distinguished from verified operating information."
   ],
   "highlights": [
     {
-      "icon": "fas fa-church",
-      "title": "Harihareshwar Temple",
-      "description": "A revered Shiva temple located near the beach, drawing pilgrims and spiritual seekers."
+      "title": "Temple context",
+      "description": "Raigad district identifies Harihareshwar as a Peshwa family deity and attributes a renovation of the complex to 1723. It also lists Kalbhairav and Mahalaxmi temples nearby. Treat the district account as the historical reference; follow the temple's own instructions for access and worship."
     },
     {
-      "icon": "fas fa-water",
-      "title": "Tranquil Beach",
-      "description": "Clean and calm waters ideal for meditation, walks, and family picnics."
-    },
-    {
-      "icon": "fas fa-mountain",
-      "title": "Harihareshwar Hills",
-      "description": "Surrounding hills offer scenic viewpoints and nature trails."
-    },
-    {
-      "icon": "fas fa-road",
-      "title": "Pradakshina Path",
-      "description": "A rocky coastal path that circumvents the temple—especially beautiful during low tide."
+      "title": "A manageable coastal circuit",
+      "description": "Harihareshwar, Shrivardhan and Diveagar can be considered together when choosing a base. Our planning recommendation is to give each stop meaningful time rather than promise all three beaches, a temple visit and a long rail transfer in one short day."
     }
   ],
   "geography": {
-    "image": "/assets/images/beaches/12/info3.jpg",
-    "intro": "Harihareshwar is located on the Konkan coast in Raigad district, surrounded by the Sahyadri hills and the Arabian Sea.",
     "details": [
       {
-        "icon": "fas fa-map-marker-alt",
         "label": "Location",
-        "value": "Raigad District, Maharashtra"
+        "value": "Shrivardhan area, Raigad district, Maharashtra; do not confuse it with a Ratnagiri destination."
       },
       {
-        "icon": "fas fa-road",
-        "label": "Distance from Mumbai",
-        "value": "Approx. 190 kilometers"
-      },
-      {
-        "icon": "fas fa-mountain",
-        "label": "Terrain",
-        "value": "Coastal cliffs and rolling hills"
-      },
-      {
-        "icon": "fas fa-water",
-        "label": "Coastline",
-        "value": "Arabian Sea"
+        "label": "Rail-distance reference",
+        "value": "The MTDC resort brochure identifies Mangaon as the nearest station and gives 65 km to its Harihareshwar property. Use this resort-specific reference for scale, not as an exact distance to every beach entrance or homestay."
       }
-    ],
-    "climate": {
-      "description": "Harihareshwar has a tropical coastal climate with warm summers, lush monsoons, and pleasant winters. Best time to visit is between October and February.",
-      "seasons": [
-        {
-          "icon": "fas fa-sun",
-          "text": "Best Season: October to February"
-        },
-        {
-          "icon": "fas fa-cloud-rain",
-          "text": "Monsoon: June to September"
-        }
-      ]
-    },
-    "conclusion": "The unique combination of hills, sea, and sacred paths makes Harihareshwar a balanced destination for both nature and culture lovers."
-  },
-  "activities": [
-    {
-      "icon": "fas fa-walking",
-      "title": "Pradakshina Walk",
-      "description": "Take the scenic circumambulatory path around the temple by the rocky coastline.",
-      "info": [
-        "Only accessible during low tide",
-        "Carry good footwear for the uneven terrain"
-      ],
-      "value": "Spiritual Trek"
-    },
-    {
-      "icon": "fas fa-water",
-      "title": "Beach Relaxation",
-      "description": "Relax on the soft sands and enjoy the calming waves of the beach.",
-      "info": [
-        "Best during mornings and sunsets",
-        "Avoid swimming during high tide"
-      ],
-      "value": "Leisure"
-    },
-    {
-      "icon": "fas fa-camera",
-      "title": "Photography",
-      "description": "Capture stunning views of sea, hills, and coastal life.",
-      "info": [
-        "Ideal spots: temple complex, beachside, and viewpoints",
-        "Best light during sunrise/sunset"
-      ],
-      "value": "Scenic Exploration"
-    }
-  ],
-  "attractions": [
-    {
-      "image": "/assets/images/beaches/12/img1.jpg",
-      "title": "Harihareshwar Temple",
-      "description": "A sacred temple dedicated to Lord Shiva with rich history and architectural beauty.",
-      "distance": "At the beach entrance",
-      "icon": "fas fa-pray"
-    },
-    {
-      "image": "/assets/images/beaches/12/img2.jpg",
-      "title": "Bagmandala",
-      "description": "A serene riverside village where Savitri River meets the sea—ideal for boating.",
-      "distance": "4 km from Harihareshwar",
-      "icon": "fas fa-water"
-    },
-    {
-      "image": "/assets/images/beaches/12/img3.jpg",
-      "title": "Diveagar Beach",
-      "description": "A nearby beach with golden sand and an ancient temple of Lord Ganesha.",
-      "distance": "35 km from Harihareshwar",
-      "icon": "fas fa-umbrella-beach"
-    }
-  ],
-  "marineLife": {
-    "intro": "Harihareshwar is more known for its spiritual and geographical beauty than deep-sea biodiversity, but still supports a modest coastal ecosystem.",
-    "items": [
-      {
-        "icon": "fas fa-fish",
-        "title": "Tidal Pools",
-        "description": "Tiny marine life and algae thrive in natural rock pools along the pradakshina path."
-      },
-      {
-        "icon": "fas fa-dove",
-        "title": "Seaside Birds",
-        "description": "Regular sightings of gulls, egrets, and kingfishers add to the natural charm."
-      }
-    ],
-    "conclusion": [
-      "Harihareshwar offers a peaceful coastal environment enriched by clean shores and undisturbed marine patches.",
-      "While not suited for scuba diving, it's ideal for mindful nature observation and relaxation."
     ]
   },
-  "howToReach": [
+  "bestTimeToVisit": [
     {
-      "icon": "fas fa-plane",
-      "title": "By Air",
-      "details": [
-        "Nearest Airport: Pune (approx. 190 km), Mumbai (approx. 210 km)",
-        "Taxis and buses available from both cities"
-      ]
+      "title": "Choose the day as well as the season",
+      "description": "As a planning preference, consider the cooler months from November to February for a trip centred on walking and sightseeing. This is not a promise of safe sea conditions. Review the forecast and coastal advisories close to departure."
     },
     {
-      "icon": "fas fa-train",
-      "title": "By Train",
-      "details": [
-        "Nearest Station: Mangaon (65 km)",
-        "Regular trains from Mumbai and Pune to Mangaon",
-        "Take a bus or taxi to reach Harihareshwar"
-      ]
-    },
-    {
-      "icon": "fas fa-car",
-      "title": "By Road",
-      "details": [
-        "From Mumbai: 210 km via NH66 and Goregaon-Mandangad route",
-        "From Pune: 190 km via Tamhini Ghat and Mandangad"
-      ]
-    },
-    {
-      "icon": "fas fa-bus",
-      "title": "By Bus",
-      "details": [
-        "MSRTC and private buses from Mumbai, Pune to Shrivardhan (16 km away)",
-        "Local transport to Harihareshwar available"
-      ]
+      "title": "Monsoon and rough-sea plans",
+      "description": "Keep a land-based alternative when heavy rain or rough seas affect the coast. A temple visit, a meal or postponing the outing is preferable to forcing a beach itinerary. No current blanket seasonal ban has been verified here; obey dated local orders and signs rather than interpreting that gap as permission."
     }
   ],
-  "gallery": [
+  "activities": [
     {
-      "src": "/assets/images/beaches/12/img1.jpg",
-      "thumb": "/assets/images/beaches/12/img1.jpg",
-      "alt": "Harihareshwar Temple View"
+      "title": "Suggested overnight structure",
+      "description": "Use arrival day for check-in, a meal and a short daylight outing if conditions allow. Put the temple visit in a time window confirmed by the temple, then choose a shore walk only where access is permitted. Leave the next day's station transfer clear of optional detours until the return connection is confirmed."
     },
     {
-      "src": "/assets/images/beaches/12/img2.jpg",
-      "thumb": "/assets/images/beaches/12/img2.jpg",
-      "alt": "Pradakshina Path Cliff"
-    },
-    {
-      "src": "/assets/images/beaches/12/img3.jpg",
-      "thumb": "/assets/images/beaches/12/img3.jpg",
-      "alt": "Peaceful Beach"
+      "title": "Keep the rocky shoreline optional",
+      "description": "Do not commit your group to a rock-side or coastal circuit based only on an online photograph. Ask the local authority or temple staff whether the intended section is open, follow barriers and turn back if the route is wet, exposed or affected by waves. A tide time alone does not establish safe access."
     }
   ],
-  "hotels": [
+  "localTransit": [
     {
-      "name": "MTDC Resort Harihareshwar",
-      "image": "/assets/images/beaches.jpg",
-      "rating": "4.2",
-      "url": "https://mtdc.co.in",
-      "facilities": [
-        "wifi",
-        "parking",
-        "ac"
-      ]
+      "title": "Rail: Mangaon, then an onward road journey",
+      "description": "MTDC identifies Mangaon as the nearest railway station for its Harihareshwar resort. Check that your chosen train actually stops there, and arrange the last leg before arrival. The brochure's 65 km reference means the station transfer needs its own time and budget; it is not a short beach walk."
     },
     {
-      "name": "Tranquil Beach Resort",
-      "image": "/assets/images/beaches.jpg",
-      "rating": "4.0",
-      "url": "https://example.com/tranquil",
-      "facilities": [
-        "wifi",
-        "parking"
-      ]
+      "title": "MSRTC: confirm the interchange and final stop",
+      "description": "Raigad district confirms regional MSRTC connectivity but does not provide a current Harihareshwar timetable. Ask MSRTC about travel from your origin toward Shrivardhan/Harihareshwar and whether a change is required. For a rail arrival, ask specifically about a connection from Mangaon, the boarding point and the final drop-off. Direct services, route numbers, departure times and frequency were not verified, so no hourly or daily-service promise is made."
     },
     {
-      "name": "Sahyadri Homestay",
-      "image": "/assets/images/beaches.jpg",
-      "rating": "4.1",
-      "url": "https://example.com/sahyadri",
-      "facilities": [
-        "ac",
-        "parking"
-      ]
+      "title": "Road corridor to investigate",
+      "description": "From the Mumbai side, plan around the NH66 corridor toward Mangaon, followed by the Mhasala and Shrivardhan side of the coast. From Pune, compare the Tamhini-Mangaon approach with the route recommended for current road conditions. These are planning corridors, not confirmed MSRTC bus routings. Check navigation to your actual accommodation and current road notices before driving."
+    },
+    {
+      "title": "Protect the return connection",
+      "description": "Confirm the last local bus or an agreed vehicle pickup before leaving for the beach. If booking a taxi, get the full fare, waiting charges and pickup location in advance. Do not use an unverified local-bus frequency to connect tightly with a reserved train."
     }
   ],
-  "bookingTips": [
+  "practicalTips": [
     {
-      "icon": "fas fa-calendar",
-      "description": "Book 1–2 weeks early for weekend stays"
+      "title": "Shoreline safety",
+      "description": "Do not describe the water as calm or assume that lifeguards are present. Avoid entering the sea during warnings or when local signs prohibit it. Keep children away from the waterline and exposed rocks. INCOIS advisories and IMD forecasts are useful checks, but neither replaces instructions at the beach."
     },
     {
-      "icon": "fas fa-sun",
-      "description": "Best months: October to February"
+      "title": "Temple hours and permissions",
+      "description": "A current official temple timetable, beach operating-hours notice or activity permit schedule was not established. Confirm the temple's opening and closure windows locally. Do not infer that beach access allows camping, drones, boating or commercial filming; ask the authority responsible for the intended activity."
     },
     {
-      "icon": "fas fa-cloud-rain",
-      "description": "Avoid monsoon if planning pradakshina walk"
+      "title": "Water, meals and day supplies",
+      "description": "Bring safe drinking water for the shore outing. Public potable-water availability was not verified. Arrange meal times with your accommodation if arriving late, and ask what a thali includes before ordering; fish choice and add-ons need a separate quote. Carry back food packaging and avoid leaving waste near the temple or beach."
+    }
+  ],
+  "estimatedBudget": {
+    "intro": "No current official beach-entry, temple-entry or parking tariff was found in the sources reviewed. The meal amounts below are chosen planning allowances, not researched local menu prices.",
+    "items": [
+      {
+        "title": "Admission and parking",
+        "description": "No verified Forest Department or ASI admission charge has been established for this visit. Separate two-wheeler and four-wheeler parking rates also remain unconfirmed. Ask the operator for the displayed tariff, charging period and receipt; do not publish “free entry” or a zero parking fee from an absence of evidence."
+      },
+      {
+        "title": "Meal allowances to replace with a quote",
+        "description": "For a provisional budget, allocate INR 200-300 per person for a vegetarian meal, or INR 300-500 for a fish meal. These are editorial spending allowances, not a claim about typical Harihareshwar thali rates. Ask your chosen kitchen for a dated menu, portion details and any fish supplement."
+      },
+      {
+        "title": "Worked food allowance for two people",
+        "description": "Two vegetarian meals at INR 200-300 each plus INR 100-200 total for drinking water and snacks gives INR 500-800. Using the fish-meal allowance instead gives INR 700-1,200. Both exclude accommodation, rail or bus fares, the Mangaon transfer, entry and parking. Price the station transfer separately before deciding whether the trip fits your budget."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Raigad district: Harihareshwar temple context and regional transport overview",
+      "url": "https://raigad.gov.in/en/tourist-place/religious-places-in-raigad/"
     },
     {
-      "icon": "fas fa-gift",
-      "description": "Temple darshan + homestay packages available"
+      "title": "MTDC resort brochure, printed page 10: Harihareshwar address and Mangaon station distance",
+      "url": "https://www.mtdc.co/en/citizen-corner/e-brochure.pdf"
     },
     {
-      "icon": "fas fa-car",
-      "description": "Limited autos – prebook taxis for return travel"
+      "title": "MTDC Harihareshwar: official accommodation information and enquiries",
+      "url": "https://www.mtdc.co/en/stays/mtdc-harihareshwar"
+    },
+    {
+      "title": "MSRTC: operator portal for travel enquiries; no timetable verified for this guide",
+      "url": "https://msrtc.maharashtra.gov.in/"
+    },
+    {
+      "title": "IMD: official weather forecasts and warnings to check before travel",
+      "url": "https://mausam.imd.gov.in/"
+    },
+    {
+      "title": "INCOIS: ocean information and coastal advisories; check current bulletins",
+      "url": "https://incois.gov.in/"
     }
   ]
 }

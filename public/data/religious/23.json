@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/23.jpg",
   "insideBannerImage": "/assets/images/religious/23/bannerimg.jpg",
   "color": "#f5c542",
-  "coordinates": { "lat": 18.2758, "lng": 74.3167 },
+  "coordinates": {
+    "lat": 18.2758,
+    "lng": 74.3167
+  },
   "overview": [
     "Mayureshwar Temple at Morgaon is considered the first among the eight revered Ashtavinayak temples dedicated to Lord Ganesha.",
     "It is located on the banks of the Karha River in Pune district and is the starting and ending point of the Ashtavinayak pilgrimage.",
@@ -117,25 +120,6 @@
       "value": "Nearby spiritual site"
     }
   ],
-  "marineLife": {
-    "intro": "As an inland pilgrimage site, Morgaon does not feature marine life. Instead, it is rich in spiritual and cultural essence.",
-    "items": [
-      {
-        "icon": "fa-solid fa-ankh",
-        "title": "Spiritual Harmony",
-        "description": "The temple’s surroundings foster deep spiritual connection and inner peace."
-      },
-      {
-        "icon": "fa-solid fa-leaf",
-        "title": "Cultural Heritage",
-        "description": "The temple preserves ancient traditions, architecture, and rituals from the Peshwa era."
-      }
-    ],
-    "conclusion": [
-      "Visitors experience tranquility and devotion rather than natural marine diversity.",
-      "Morgaon stands as a cultural and spiritual landmark of Maharashtra."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-plane",
@@ -174,5 +158,23 @@
       "icon": "fa-solid fa-ban",
       "description": "Footwear and photography inside sanctum are not permitted."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Instead, it is rich in spiritual and cultural essence.",
+    "items": [
+      {
+        "icon": "fa-solid fa-ankh",
+        "title": "Spiritual Harmony",
+        "description": "The temple’s surroundings foster deep spiritual connection and inner peace."
+      },
+      {
+        "icon": "fa-solid fa-leaf",
+        "title": "Cultural Heritage",
+        "description": "The temple preserves ancient traditions, architecture, and rituals from the Peshwa era."
+      }
+    ],
+    "conclusion": [
+      "Morgaon stands as a cultural and spiritual landmark of Maharashtra."
+    ]
+  }
 }

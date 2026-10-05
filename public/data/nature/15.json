@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/nature/15.jpg",
   "insideBannerImage": "/assets/images/nature/15/bannerimg.jpg",
   "color": "#2e7d32",
-  "coordinates": { "lat": 17.1558, "lng": 73.8569 },
+  "coordinates": {
+    "lat": 17.1558,
+    "lng": 73.8569
+  },
   "overview": [
     "Chandoli National Park, located in the Sahyadri range of Maharashtra, is a lush green sanctuary known for its rich biodiversity, dense forests, and scenic landscapes. Spread across Sangli, Satara, Kolhapur, and Ratnagiri districts, it is part of the Sahyadri Tiger Reserve and offers a serene natural retreat for wildlife enthusiasts.",
     "The park features grasslands, plateaus, rivers, and evergreen forests that support a wide variety of flora and fauna, including tigers, leopards, deer, and numerous bird species."
@@ -123,25 +126,6 @@
       "value": "Great picnic and photography spot"
     }
   ],
-  "marineLife": {
-    "intro": "As an inland forest reserve, Chandoli National Park does not feature marine life but supports a vibrant terrestrial ecosystem.",
-    "items": [
-      {
-        "icon": "fas fa-dog",
-        "title": "Wildlife",
-        "description": "Home to tigers, Indian bison (gaur), deer, leopards, sloth bears, and wild boars."
-      },
-      {
-        "icon": "fas fa-dove",
-        "title": "Birds",
-        "description": "Over 120 bird species including Malabar grey hornbill, paradise flycatcher, and jungle fowl."
-      }
-    ],
-    "conclusion": [
-      "Chandoli is a crucial part of the Sahyadri Tiger Reserve network.",
-      "Its diverse fauna and rich forest cover make it a paradise for nature lovers and wildlife photographers."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-train",
@@ -188,5 +172,23 @@
       "icon": "fas fa-leaf",
       "description": "Carry reusable bottles and avoid littering to maintain the park’s pristine environment."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fas fa-dog",
+        "title": "Wildlife",
+        "description": "Home to tigers, Indian bison (gaur), deer, leopards, sloth bears, and wild boars."
+      },
+      {
+        "icon": "fas fa-dove",
+        "title": "Birds",
+        "description": "Over 120 bird species including Malabar grey hornbill, paradise flycatcher, and jungle fowl."
+      }
+    ],
+    "conclusion": [
+      "Chandoli is a crucial part of the Sahyadri Tiger Reserve network.",
+      "Its diverse fauna and rich forest cover make it a paradise for nature lovers and wildlife photographers."
+    ]
+  }
 }

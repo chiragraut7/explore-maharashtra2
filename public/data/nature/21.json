@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/nature/21.jpg",
   "insideBannerImage": "/assets/images/nature/21/bannerimg.jpg",
   "color": "#1e88e5",
-  "coordinates": { "lat": 17.5997, "lng": 73.8539 },
+  "coordinates": {
+    "lat": 17.5997,
+    "lng": 73.8539
+  },
   "overview": [
     "Thoseghar Waterfall, located near Satara, is one of the highest and most beautiful waterfalls in Maharashtra. Surrounded by lush green forests and deep valleys, it offers a breathtaking view during the monsoon season when water gushes down from over 500 meters in multiple cascades.",
     "The serene surroundings, chirping birds, and cool breeze make Thoseghar an ideal getaway for nature lovers and photographers seeking peace and scenic beauty."
@@ -123,25 +126,6 @@
       "value": "Scenic Fort"
     }
   ],
-  "marineLife": {
-    "intro": "While Thoseghar is an inland waterfall, its rich ecosystem supports diverse flora and fauna typical of the Western Ghats’ moist forests.",
-    "items": [
-      {
-        "icon": "fas fa-frog",
-        "title": "Amphibians & Reptiles",
-        "description": "The humid environment supports frogs, lizards, and other small species."
-      },
-      {
-        "icon": "fas fa-feather-alt",
-        "title": "Birdlife",
-        "description": "Home to native species such as Malabar whistling thrush and hornbills."
-      }
-    ],
-    "conclusion": [
-      "Thoseghar’s biodiversity enhances its natural charm and ecological importance.",
-      "Visitors are encouraged to maintain silence and avoid littering to preserve the area."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-car",
@@ -188,5 +172,24 @@
       "icon": "fas fa-exclamation-triangle",
       "description": "Avoid going close to the waterfall edge; use designated viewing platforms for safety."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "While Thoseghar is an inland waterfall, its rich ecosystem supports diverse flora and fauna typical of the Western Ghats’ moist forests.",
+    "items": [
+      {
+        "icon": "fas fa-frog",
+        "title": "Amphibians & Reptiles",
+        "description": "The humid environment supports frogs, lizards, and other small species."
+      },
+      {
+        "icon": "fas fa-feather-alt",
+        "title": "Birdlife",
+        "description": "Home to native species such as Malabar whistling thrush and hornbills."
+      }
+    ],
+    "conclusion": [
+      "Thoseghar’s biodiversity enhances its natural charm and ecological importance.",
+      "Visitors are encouraged to maintain silence and avoid littering to preserve the area."
+    ]
+  }
 }

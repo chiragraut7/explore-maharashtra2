@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/nature/14.jpg",
   "insideBannerImage": "/assets/images/nature/14/bannerimg.jpg",
   "color": "#388e3c",
-  "coordinates": { "lat": 20.9403, "lng": 80.1706 },
+  "coordinates": {
+    "lat": 20.9403,
+    "lng": 80.1706
+  },
   "overview": [
     "Navegaon National Park, located in the Gondia district of eastern Maharashtra, is one of the most scenic wildlife sanctuaries in the Vidarbha region. It is famous for its lush forests, a large picturesque lake, and a beautiful watchtower offering panoramic views.",
     "Spread over an area of around 133 square kilometers, the park is home to leopards, deer, wild boars, sloth bears, and more than 130 species of birds, making it a paradise for nature and bird lovers alike."
@@ -115,25 +118,6 @@
       "value": "Centerpiece of the park’s ecosystem."
     }
   ],
-  "marineLife": {
-    "intro": "The massive lake inside the park supports a variety of aquatic species and provides water to the surrounding wildlife.",
-    "items": [
-      {
-        "icon": "fas fa-fish",
-        "title": "Fish Diversity",
-        "description": "The lake hosts several local fish species that attract water birds throughout the year."
-      },
-      {
-        "icon": "fas fa-water",
-        "title": "Wetland Ecosystem",
-        "description": "The wetlands around the lake nurture frogs, turtles, and numerous migratory birds."
-      }
-    ],
-    "conclusion": [
-      "Navegaon’s water systems sustain both aquatic and terrestrial life forms.",
-      "The lake’s ecosystem is vital to the region’s biodiversity balance."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-plane",
@@ -180,5 +164,24 @@
       "icon": "fas fa-camera",
       "description": "Photography enthusiasts should bring telephoto lenses for wildlife shots."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "The massive lake inside the park supports a variety of aquatic species and provides water to the surrounding wildlife.",
+    "items": [
+      {
+        "icon": "fas fa-fish",
+        "title": "Fish Diversity",
+        "description": "The lake hosts several local fish species that attract water birds throughout the year."
+      },
+      {
+        "icon": "fas fa-water",
+        "title": "Wetland Ecosystem",
+        "description": "The wetlands around the lake nurture frogs, turtles, and numerous migratory birds."
+      }
+    ],
+    "conclusion": [
+      "Navegaon’s water systems sustain both aquatic and terrestrial life forms.",
+      "The lake’s ecosystem is vital to the region’s biodiversity balance."
+    ]
+  }
 }

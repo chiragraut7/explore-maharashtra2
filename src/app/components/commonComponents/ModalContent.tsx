@@ -44,7 +44,7 @@ const ModalContent: React.FC<ModalContentProps> = ({ modal, image }) => {
         {/* Overlay for text readability */}
         <div className="hero-glass-overlay">
           <motion.div 
-            initial={{ opacity: 0, x: -20 }}
+            initial={false}
             animate={{ opacity: 1, x: 0 }}
             className="hero-content-text"
           >

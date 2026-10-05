@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/01.jpg",
   "insideBannerImage": "/assets/images/religious/01/bannerimg.jpg",
   "color": "#FFB300",
-  "coordinates": { "lat": 19.7663, "lng": 74.4764 },
+  "coordinates": {
+    "lat": 19.7663,
+    "lng": 74.4764
+  },
   "overview": [
     "Shirdi, located in the Ahmednagar district of Maharashtra, is the sacred home of Shri Sai Baba, one of India’s most loved saints. The temple complex attracts millions of devotees from around the world every year, offering a deeply spiritual experience.",
     "Sai Baba’s teachings of love, faith, and unity continue to inspire devotees across religions. The temple is managed by the Shirdi Sai Baba Sansthan Trust, ensuring a peaceful and well-organized pilgrimage for all visitors."
@@ -115,25 +118,6 @@
       "value": "Nearby Pilgrimage"
     }
   ],
-  "marineLife": {
-    "intro": "While Shirdi doesn’t have marine life, its spiritual energy nourishes the soul of every devotee.",
-    "items": [
-      {
-        "icon": "fas fa-heart",
-        "title": "Faith and Devotion",
-        "description": "Sai Baba’s message emphasizes love and compassion across all religions."
-      },
-      {
-        "icon": "fas fa-dove",
-        "title": "Harmony and Peace",
-        "description": "The temple represents unity among people of all faiths."
-      }
-    ],
-    "conclusion": [
-      "Sai Baba’s teachings continue to inspire millions across the world.",
-      "Visiting Shirdi offers peace, faith, and a divine connection."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-plane",
@@ -172,5 +156,23 @@
       "icon": "fas fa-shoe-prints",
       "description": "Footwear must be removed before entering the temple premises."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fas fa-heart",
+        "title": "Faith and Devotion",
+        "description": "Sai Baba’s message emphasizes love and compassion across all religions."
+      },
+      {
+        "icon": "fas fa-dove",
+        "title": "Harmony and Peace",
+        "description": "The temple represents unity among people of all faiths."
+      }
+    ],
+    "conclusion": [
+      "Sai Baba’s teachings continue to inspire millions across the world.",
+      "Visiting Shirdi offers peace, faith, and a divine connection."
+    ]
+  }
 }

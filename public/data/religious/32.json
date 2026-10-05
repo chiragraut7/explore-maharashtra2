@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/32.jpg",
   "insideBannerImage": "/assets/images/religious/32/bannerimg.jpg",
   "color": "#f8e5cc",
-  "coordinates": { "lat": 18.7303, "lng": 76.4464 },
+  "coordinates": {
+    "lat": 18.7303,
+    "lng": 76.4464
+  },
   "overview": [
     "The Yogeshwari Devi Temple in Ambajogai is one of Maharashtra’s most revered Shakti Peethas and an important pilgrimage site in the Marathwada region. The temple is dedicated to Goddess Yogeshwari, considered a manifestation of Goddess Parvati and worshipped as the divine mother of the universe.",
     "The temple holds immense cultural, historical, and spiritual importance, with its origins dating back to the 8th century. It is said to have been built during the Yadava dynasty and stands as a symbol of the region’s deep-rooted devotion."
@@ -73,19 +76,28 @@
       "icon": "fas fa-praying-hands",
       "title": "Darshan and Aarti",
       "description": "Seek blessings of Goddess Yogeshwari and attend the morning and evening aarti ceremonies.",
-      "info": ["Temple opens at 5 AM and closes by 10 PM.", "Aarti timings: 6 AM and 7 PM."]
+      "info": [
+        "Temple opens at 5 AM and closes by 10 PM.",
+        "Aarti timings: 6 AM and 7 PM."
+      ]
     },
     {
       "icon": "fas fa-female",
       "title": "Navratri Festival",
       "description": "Experience the grandeur of Navratri celebrations with nine days of devotion, music, and cultural performances.",
-      "info": ["Huge crowds gather during Navratri for special poojas.", "Garba and Dandiya nights held in temple premises."]
+      "info": [
+        "Huge crowds gather during Navratri for special poojas.",
+        "Garba and Dandiya nights held in temple premises."
+      ]
     },
     {
       "icon": "fas fa-torii-gate",
       "title": "Explore Ancient Temples",
       "description": "Visit nearby shrines like Kholeshwar Temple, Kundalika Temple, and ancient rock-cut caves.",
-      "info": ["All within 2 km radius of Yogeshwari Temple.", "Best explored on foot or via local auto."]
+      "info": [
+        "All within 2 km radius of Yogeshwari Temple.",
+        "Best explored on foot or via local auto."
+      ]
     }
   ],
   "attractions": [
@@ -106,40 +118,30 @@
       "value": "Ambajogai"
     }
   ],
-  "marineLife": {
-    "intro": "Though far from the sea, Ambajogai’s natural charm lies in its cultural and spiritual depth rather than aquatic surroundings.",
-    "items": [
-      {
-        "icon": "fas fa-leaf",
-        "title": "Cultural Ecology",
-        "description": "The temple town flourishes around devotion and art, nurturing a spiritual ecosystem."
-      },
-      {
-        "icon": "fas fa-om",
-        "title": "Spiritual Resonance",
-        "description": "The rhythmic chanting and temple bells create an atmosphere of divine energy."
-      }
-    ],
-    "conclusion": [
-      "Ambajogai stands as a sacred confluence of spirituality, architecture, and devotion.",
-      "A must-visit for devotees of Shakti and admirers of ancient Indian heritage."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-train",
       "title": "By Train",
-      "details": ["Nearest railway station: Latur Road (20 km)", "Regular trains connect to Pune, Aurangabad, and Hyderabad."]
+      "details": [
+        "Nearest railway station: Latur Road (20 km)",
+        "Regular trains connect to Pune, Aurangabad, and Hyderabad."
+      ]
     },
     {
       "icon": "fas fa-bus",
       "title": "By Road",
-      "details": ["Well connected via Beed-Latur highway.", "MSRTC buses and private cabs available from Latur and Beed."]
+      "details": [
+        "Well connected via Beed-Latur highway.",
+        "MSRTC buses and private cabs available from Latur and Beed."
+      ]
     },
     {
       "icon": "fas fa-plane",
       "title": "By Air",
-      "details": ["Nearest airport: Latur Airport (60 km)", "Aurangabad Airport (210 km) serves as a major alternative."]
+      "details": [
+        "Nearest airport: Latur Airport (60 km)",
+        "Aurangabad Airport (210 km) serves as a major alternative."
+      ]
     }
   ],
   "gallery": [
@@ -162,5 +164,24 @@
       "icon": "fas fa-hotel",
       "description": "Book accommodation in Ambajogai or Latur in advance, especially during festivals."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Though far from the sea, Ambajogai’s natural charm lies in its cultural and spiritual depth rather than aquatic surroundings.",
+    "items": [
+      {
+        "icon": "fas fa-leaf",
+        "title": "Cultural Ecology",
+        "description": "The temple town flourishes around devotion and art, nurturing a spiritual ecosystem."
+      },
+      {
+        "icon": "fas fa-om",
+        "title": "Spiritual Resonance",
+        "description": "The rhythmic chanting and temple bells create an atmosphere of divine energy."
+      }
+    ],
+    "conclusion": [
+      "Ambajogai stands as a sacred confluence of spirituality, architecture, and devotion.",
+      "A must-visit for devotees of Shakti and admirers of ancient Indian heritage."
+    ]
+  }
 }

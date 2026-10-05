@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/26.jpg",
   "insideBannerImage": "/assets/images/religious/26/bannerimg.jpg",
   "color": "#f59e0b",
-  "coordinates": { "lat": 18.8167, "lng": 73.3583 },
+  "coordinates": {
+    "lat": 18.8167,
+    "lng": 73.3583
+  },
   "overview": [
     "The Varadvinayak Temple at Mahad, located in the Khalapur taluka of Raigad district, is one of the eight sacred Ashtavinayak shrines of Lord Ganesha. The temple name 'Varadvinayak' means 'Bestower of Blessings' or 'Granter of Boons'.",
     "It is believed that Lord Ganesha here fulfills the wishes of devotees who offer sincere prayers. The temple houses a self-manifested (Swayambhu) idol discovered in an adjoining lake over 300 years ago.",
@@ -117,25 +120,6 @@
       "value": "Family Attraction"
     }
   ],
-  "marineLife": {
-    "intro": "Though not a coastal site, Mahad is enveloped in lush greenery and calm natural surroundings.",
-    "items": [
-      {
-        "icon": "fa-solid fa-leaf",
-        "title": "Green Landscape",
-        "description": "The temple is surrounded by forested hills and peaceful nature."
-      },
-      {
-        "icon": "fa-solid fa-heart",
-        "title": "Spiritual Serenity",
-        "description": "The temple radiates calm and devotion, attracting seekers from across Maharashtra."
-      }
-    ],
-    "conclusion": [
-      "Varadvinayak Temple combines faith, nature, and history.",
-      "It stands as a symbol of wish fulfillment and divine grace among the Ashtavinayak shrines."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-plane",
@@ -182,5 +166,24 @@
       "icon": "fa-solid fa-car",
       "description": "Combine Mahad visit with Ballaleshwar Pali (38 km away) for a two-temple Ashtavinayak trip."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Though not a coastal site, Mahad is enveloped in lush greenery and calm natural surroundings.",
+    "items": [
+      {
+        "icon": "fa-solid fa-leaf",
+        "title": "Green Landscape",
+        "description": "The temple is surrounded by forested hills and peaceful nature."
+      },
+      {
+        "icon": "fa-solid fa-heart",
+        "title": "Spiritual Serenity",
+        "description": "The temple radiates calm and devotion, attracting seekers from across Maharashtra."
+      }
+    ],
+    "conclusion": [
+      "Varadvinayak Temple combines faith, nature, and history.",
+      "It stands as a symbol of wish fulfillment and divine grace among the Ashtavinayak shrines."
+    ]
+  }
 }

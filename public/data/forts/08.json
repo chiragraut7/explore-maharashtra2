@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/forts/08.jpg",
   "insideBannerImage": "/assets/images/forts/08/bannerimg.jpg",
   "color": "#5a3e1b",
-  "coordinates": { "lat": 18.7056, "lng": 73.4833 },
+  "coordinates": {
+    "lat": 18.7056,
+    "lng": 73.4833
+  },
   "overview": [
     "Lohagad Fort, meaning 'Iron Fort', stands proudly near Lonavala in the Pune district of Maharashtra. It is one of the best-preserved and most accessible forts in the Sahyadri range, located at an altitude of 3,389 feet.",
     "Known for its impressive fortifications and scenic trekking routes, Lohagad served as an important stronghold of the Maratha Empire under Chhatrapati Shivaji Maharaj."
@@ -123,25 +126,6 @@
       "value": "Panoramic Viewpoint"
     }
   ],
-  "marineLife": {
-    "intro": "Though located in the mountains, Lohagad Fort is surrounded by rich biodiversity and lush vegetation.",
-    "items": [
-      {
-        "icon": "fa-solid fa-leaf",
-        "title": "Flora",
-        "description": "Thick green cover during monsoon with wildflowers, shrubs, and moss-covered stones."
-      },
-      {
-        "icon": "fa-solid fa-crow",
-        "title": "Fauna",
-        "description": "Monkeys, peacocks, and numerous bird species can be spotted along the trail."
-      }
-    ],
-    "conclusion": [
-      "The fort and surrounding areas form part of the Western Ghats biodiversity hotspot.",
-      "Perfect for eco-trekkers and bird watchers."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-car",
@@ -188,5 +172,24 @@
       "icon": "fa-solid fa-camera",
       "description": "Carry waterproof bags for cameras and gadgets during monsoon."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Though located in the mountains, Lohagad Fort is surrounded by rich biodiversity and lush vegetation.",
+    "items": [
+      {
+        "icon": "fa-solid fa-leaf",
+        "title": "Flora",
+        "description": "Thick green cover during monsoon with wildflowers, shrubs, and moss-covered stones."
+      },
+      {
+        "icon": "fa-solid fa-crow",
+        "title": "Fauna",
+        "description": "Monkeys, peacocks, and numerous bird species can be spotted along the trail."
+      }
+    ],
+    "conclusion": [
+      "The fort and surrounding areas form part of the Western Ghats biodiversity hotspot.",
+      "Perfect for eco-trekkers and bird watchers."
+    ]
+  }
 }

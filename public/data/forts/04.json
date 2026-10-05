@@ -2,191 +2,150 @@
   "id": "04",
   "urlId": "sinhagad-fort",
   "title": "Sinhagad Fort",
-  "subtitle": "The Fort of the Brave Lion",
   "bannerImage": "/assets/images/forts/04.png",
   "insideBannerImage": "/assets/images/forts/04/bannerimg.jpg",
   "color": "#6a3b12",
-  "coordinates": { "lat": 18.3663, "lng": 73.7554 },
+  "coordinates": {
+    "lat": 18.3663,
+    "lng": 73.7554
+  },
+  "subtitle": "Plan the base-village journey, choose your ascent and keep vehicle charges separate from admission.",
+  "research": {
+    "checkedAt": "2026-10-01",
+    "method": "Prepared with ChatGPT assistance from the references listed below. This is online source research, not a firsthand visit report or a completed human editorial review.",
+    "limitations": "No depot call, ticket-counter check, restaurant quote or field visit was performed. Current bus departures, separate parking tariffs, opening hours and access restrictions remain unconfirmed. Planning allowances are not verified prices."
+  },
   "overview": [
-    "Sinhagad Fort, perched atop the Bhuleshwar range of the Sahyadri Mountains near Pune, is one of Maharashtra’s most famous hill forts. Its name translates to 'Fort of the Lion,' commemorating the bravery of Maratha warrior Tanaji Malusare.",
-    "The fort has witnessed many historical battles, the most notable being the 1670 Battle of Sinhagad, where Tanaji sacrificed his life to recapture the fort from the Mughals under the command of Shivaji Maharaj."
+    "Sinhagad is a hill fort near Donaje in Pune district, also known by its earlier name Kondhana. Its association with Tanaji Malusare is central to the history presented by the Pune district administration. For a visit, the first practical decision is how you will reach the fort: a journey to the base and a journey up the hill are not interchangeable.",
+    "Use this guide to plan those stages separately. Decide who can manage the walk, confirm the return connection before starting, and keep room in the day for weather or access changes. The suggested sequence below is a planning aid, not a timed itinerary tested on the ground."
   ],
   "highlights": [
     {
-      "icon": "fa-solid fa-landmark",
-      "title": "Historic Battle Site",
-      "description": "The site of the legendary battle where Tanaji Malusare fought valiantly against the Mughals, earning the fort its name – Sinhagad, or 'Fort of the Lion'."
+      "title": "The fort and its memorials",
+      "description": "The state tourism guide identifies Pune Darwaza, Kalyan Darwaza and the Tanaji memorial among the fort sights. Choose a short circuit around the accessible main area rather than treating every viewpoint as a required stop."
     },
     {
-      "icon": "fa-solid fa-binoculars",
-      "title": "Panoramic Views",
-      "description": "The fort offers spectacular views of the Sahyadri ranges, Khadakwasla Dam, and the surrounding valleys."
+      "title": "A walk with a separate return plan",
+      "description": "Choose your turnaround time before leaving the base. Include time to descend and reach your onward transport; reaching the top is only one part of the outing."
     }
   ],
   "geography": {
-    "image": "/images/forts/sinhagad/sinhagad-geography.jpg",
-    "intro": "Sinhagad Fort stands about 35 km southwest of Pune at an elevation of around 4,300 feet. Its strategic location made it a vital defensive fortification during the Maratha Empire.",
     "details": [
       {
-        "icon": "fa-solid fa-location-dot",
-        "label": "Location",
-        "value": "Kondhana Hill, Pune District, Maharashtra"
+        "label": "District and approach area",
+        "value": "Pune district; Donaje, Haveli taluka, as identified by the district administration."
       },
       {
-        "icon": "fa-solid fa-mountain-sun",
-        "label": "Altitude",
-        "value": "4,320 feet above sea level"
-      },
-      {
-        "icon": "fa-solid fa-road",
-        "label": "Nearest City",
-        "value": "Pune (35 km)"
-      },
-      {
-        "icon": "fa-solid fa-landmark",
-        "label": "Built By",
-        "value": "Originally by Kalyani Chalukyas; later rebuilt by Marathas"
-      },
-      {
-        "icon": "fa-solid fa-calendar",
-        "label": "Construction Period",
-        "value": "Medieval Era (11th Century)"
+        "label": "Road-distance reference",
+        "value": "Pune district lists 35-40 km from Pune city in its access section. This is a city-level guide distance, not a measured distance from your hotel or a promised journey time."
       }
-    ],
-    "climate": {
-      "description": "Sinhagad experiences a moderate climate with pleasant winters, hot summers, and misty monsoons.",
-      "seasons": [
-        {
-          "icon": "fa-solid fa-sun",
-          "text": "Best time to visit: October to February for clear skies and cool weather."
-        },
-        {
-          "icon": "fa-solid fa-cloud-showers-heavy",
-          "text": "Monsoon (June–September) offers lush greenery but slippery trails."
-        }
-      ]
-    },
-    "conclusion": "Its elevated position and natural defenses made Sinhagad one of the most formidable forts guarding Pune."
-  },
-  "activities": [
-    {
-      "icon": "fa-solid fa-person-hiking",
-      "title": "Trekking Adventure",
-      "description": "The short trek to Sinhagad from Atkarwadi base is popular among beginners and fitness enthusiasts.",
-      "info": [
-        "Trek duration: 45 minutes to 1 hour (one way).",
-        "Ideal for sunrise or early morning hikes."
-      ]
-    },
-    {
-      "icon": "fa-solid fa-camera",
-      "title": "Photography & Sightseeing",
-      "description": "Capture panoramic views of Khadakwasla Dam, Panshet Lake, and the lush valleys from the fort top.",
-      "info": [
-        "Sunrise and sunset are the most photogenic moments.",
-        "Carry a wide-angle lens for sweeping landscape shots."
-      ]
-    },
-    {
-      "icon": "fa-solid fa-utensils",
-      "title": "Local Cuisine",
-      "description": "Relish authentic Maharashtrian food served at local shacks atop the fort.",
-      "info": [
-        "Must-try: Pitla-Bhakri, Thecha, and Dahi.",
-        "Served by local villagers maintaining old traditions."
-      ]
-    }
-  ],
-  "attractions": [
-    {
-      "image": "/images/forts/sinhagad/tanaji-samadhi.jpg",
-      "title": "Tanaji Malusare Samadhi",
-      "description": "The memorial of the brave Maratha warrior Tanaji Malusare who laid down his life in the 1670 battle.",
-      "distance": "Fort interior",
-      "icon": "fa-solid fa-monument",
-      "value": "Historic Memorial"
-    },
-    {
-      "image": "/images/forts/sinhagad/kalyan-darwaza.jpg",
-      "title": "Kalyan Darwaza",
-      "description": "One of the main entrances of the fort, showcasing ancient Maratha architecture and defensive design.",
-      "distance": "Eastern entrance",
-      "icon": "fa-solid fa-door-open",
-      "value": "Architectural Heritage"
-    },
-    {
-      "image": "/images/forts/sinhagad/khadakwasla-view.jpg",
-      "title": "Khadakwasla Viewpoint",
-      "description": "A stunning viewpoint overlooking Khadakwasla Dam and the city of Pune in the distance.",
-      "distance": "Fort top",
-      "icon": "fa-solid fa-binoculars",
-      "value": "Scenic Spot"
-    }
-  ],
-  "marineLife": {
-    "intro": "Sinhagad Fort lies inland, surrounded by the Sahyadri range, hosting a rich ecosystem of flora and fauna.",
-    "items": [
-      {
-        "icon": "fa-solid fa-leaf",
-        "title": "Flora",
-        "description": "The fort is covered with wild grasses, shrubs, and seasonal flowers during the monsoon."
-      },
-      {
-        "icon": "fa-solid fa-paw",
-        "title": "Fauna",
-        "description": "Monkeys, peacocks, and several bird species like bulbuls and drongos are common here."
-      }
-    ],
-    "conclusion": [
-      "Sinhagad is a nature lover’s delight, combining history with ecology.",
-      "Early morning treks often reveal mist-covered peaks and bird calls."
     ]
   },
-  "howToReach": [
+  "bestTimeToVisit": [
     {
-      "icon": "fa-solid fa-car",
-      "title": "By Road",
-      "details": [
-        "From Pune: 35 km via Sinhagad Road (approx. 1.5 hours).",
-        "Local jeeps and buses available from base villages."
-      ]
+      "title": "Cooler, drier months",
+      "description": "The state tourism guide recommends October-February for more comfortable conditions. Select your actual day using the forecast and access notices, rather than assuming that the season guarantees clear weather."
     },
     {
-      "icon": "fa-solid fa-train",
-      "title": "By Train",
-      "details": [
-        "Nearest station: Pune Junction (35 km).",
-        "From there, hire a cab or take a bus to Sinhagad base."
-      ]
-    },
-    {
-      "icon": "fa-solid fa-plane",
-      "title": "By Air",
-      "details": [
-        "Nearest airport: Pune International Airport (45 km).",
-        "Cabs available from the airport to Sinhagad."
-      ]
+      "title": "Rain and heat",
+      "description": "Monsoon paths can be slippery. Avoid planning an exposed walk during severe-weather warnings. In hotter weather, reduce exertion, allow breaks and carry your drinking water rather than depending on a refill on the hill."
     }
   ],
-  "gallery": [
+  "activities": [
     {
-      "src": "/assets/images/forts/04.png",
-      "thumb": "/assets/images/forts/04.png",
-      "alt": ""
+      "title": "Suggested half-day structure",
+      "description": "Start by confirming that the chosen approach is open and that you have a way back. Make the ascent your first main activity, then visit a limited number of fort sights and take a meal break. Begin the return while you still have a daylight and transport buffer. Allow additional time if anyone in the group needs frequent rests."
+    },
+    {
+      "title": "Choose the approach that fits your group",
+      "description": "Do not book onward travel around a single advertised trek duration. A road approach, when allowed, still requires checking how much walking remains after the vehicle drop-off. Ask about steps and uneven surfaces before promising an accessible outing to someone with limited mobility."
     }
   ],
-  "bookingTips": [
+  "localTransit": [
     {
-      "icon": "fa-solid fa-clock",
-      "description": "Start early in the morning to avoid crowd and heat."
+      "title": "Rail: Pune Junction",
+      "description": "Pune district identifies Pune as the rail gateway. From Pune Junction, arrange the local onward journey separately; a train ticket to Pune does not include transport to the fort."
     },
     {
-      "icon": "fa-solid fa-umbrella",
-      "description": "Carry water and rain protection during monsoon treks."
+      "title": "Local bus: PMPML route 50 to the base",
+      "description": "Independent Pune City Bus listings identify route 50 with Sinhgad Payatha as the destination. Treat the route number as a lead to confirm with PMPML: published listings differ over the city terminus and service pattern. No current operator timetable or frequency was verified in this research. Ask for the correct boarding stop, today's departures and the last return. This is a PMPML enquiry, not an MSRTC timetable."
     },
     {
-      "icon": "fa-solid fa-shoe-prints",
-      "description": "Wear comfortable trekking shoes; paths can be rocky and steep."
+      "title": "Road approach to plan",
+      "description": "The usual corridor to investigate from Pune is Sinhagad Road, Khadakwasla and Donaje. Choose the base-village destination if walking, or confirm whether vehicles may use the ghat road before setting a summit drop-off. Follow the map link as a location aid; it does not establish road opening, vehicle permission or safe conditions."
+    },
+    {
+      "title": "Last-mile agreement",
+      "description": "If using a hired vehicle, agree the actual drop-off, waiting time, return pickup and total charge before leaving. Do not assume a shared jeep will be available when you finish, or that a bus marked for the base goes to the fort entrance."
+    }
+  ],
+  "practicalTips": [
+    {
+      "title": "Opening hours and temporary restrictions",
+      "description": "An authoritative current opening-hours notice was not established. Plan a daylight visit and confirm admission and exit times locally. News coverage reported a weather-related Sinhagad ghat closure for 6-7 July 2026; those dates are historical, not a statement that the road is closed today. Check Pune district notices and IMD warnings for your travel date."
+    },
+    {
+      "title": "Permissions and conduct",
+      "description": "No current official instruction establishing a universal advance trekking permit was verified. That does not establish permit-free access. Follow the Forest Department and local access instructions, and seek activity-specific permission before planning camping, drones or commercial filming. Do not climb walls or cross barriers for photographs."
+    },
+    {
+      "title": "Drinking water and food",
+      "description": "Carry sufficient safe drinking water for the outward and return walk. Potable refill availability was not verified; do not assume a fort tank or stream is safe to drink from. Carry a small snack so a closed stall does not determine your return plan, and take packaging back with you."
+    }
+  ],
+  "estimatedBudget": {
+    "intro": "Keep the following cost categories separate. The vehicle figures are dated reporting; meal allowances and the worked example are planning estimates, not confirmed tariffs.",
+    "items": [
+      {
+        "title": "Reported forest vehicle charge: two-wheeler INR 50; four-wheeler INR 100",
+        "description": "Punekar News reported these per-vehicle forest access/nuisance charges on 12 January 2026. They have not been confirmed against an October 2026 official tariff. Do not relabel them as ASI admission or add an identical parking charge without evidence."
+      },
+      {
+        "title": "Separate parking and pedestrian admission",
+        "description": "No current official two-wheeler/four-wheeler parking schedule or separate pedestrian/ASI admission tariff was established. Ask what the counter charge includes and keep the receipt. An unconfirmed amount is not a confirmed zero."
+      },
+      {
+        "title": "Pithla-bhakri and a meal allowance",
+        "description": "A StayVista article dated 9 July 2026 reports pithla-bhakri at INR 100-150 per plate; this is a secondary guide, not a dated stall menu. For planning, set aside INR 150-250 per person for a simple meal and ask about portions and extras before ordering."
+      },
+      {
+        "title": "Worked allowance for two people arriving by car",
+        "description": "Two meals at INR 150-250 each, INR 100 total for drinks/snacks and the dated INR 100 vehicle figure give INR 500-700. This excludes fuel, tolls, any separately confirmed parking, hired transport and accommodation. Replace the vehicle figure with the actual charge before treating this as your trip budget."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Pune district: Sinhagad location, history and rail/road access",
+      "url": "https://pune.gov.in/en/tourist-place/sinhagad/"
+    },
+    {
+      "title": "Maharashtra Tourism: Sinhagad sights and seasonal guidance (Marathi)",
+      "url": "https://maharashtratourism.gov.in/mr/fort/sinhagad/"
+    },
+    {
+      "title": "Pune City Bus: route 50 listing (independent; not a verified current operator timetable)",
+      "url": "https://punecitybus.in/route-no/50/"
+    },
+    {
+      "title": "Punekar News, 12 January 2026: reported forest vehicle charges",
+      "url": "https://www.punekarnews.in/pune-tourist-rush-at-sinhagad-fort-surges-96000-visitors-recorded-in-20-days/"
+    },
+    {
+      "title": "StayVista, 9 July 2026: secondary food-price report; not used to establish permissions or hours",
+      "url": "https://www.stayvista.com/blog/sinhagad-fort-in-monsoon/"
+    },
+    {
+      "title": "Pune Pulse, 6 July 2026: dated ghat closure report, not a current closure notice",
+      "url": "https://www.mypunepulse.com/sinhagad-ghat-closed-to-tourists-on-july-6-7-as-imd-issues-red-alert-for-pune/"
+    },
+    {
+      "title": "IMD: official forecasts and weather warnings to check before travel",
+      "url": "https://mausam.imd.gov.in/"
+    },
+    {
+      "title": "Maharashtra Forest Department: authority portal, not proof of a tariff",
+      "url": "https://mahaforest.gov.in/"
     }
   ]
 }

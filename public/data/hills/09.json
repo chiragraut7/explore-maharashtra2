@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/hills/09.jpg",
   "insideBannerImage": "/assets/images/hills/09/bannerimg.jpg",
   "color": "#2a7ebf",
-  "coordinates": {"lat": 18.4111, "lng": 73.5074},
+  "coordinates": {
+    "lat": 18.4111,
+    "lng": 73.5074
+  },
   "overview": [
     "Lavasa is a modern hill station and private city located near Pune in Maharashtra, inspired by the Italian town of Portofino. It is spread across seven hills covering over 25,000 acres and offers a perfect blend of natural beauty and urban planning.",
     "Known for its scenic lakefront, colorful architecture, and luxurious resorts, Lavasa is a popular weekend getaway for Pune and Mumbai residents.",
@@ -116,25 +119,6 @@
       "value": "Best place to relax and dine with a view"
     }
   ],
-  "marineLife": {
-    "intro": "Though Lavasa is a hill station, the presence of Warasgaon Lake brings rich aquatic biodiversity to the area.",
-    "items": [
-      {
-        "icon": "fa-solid fa-fish",
-        "title": "Aquatic Life",
-        "description": "The lake is home to small freshwater fish species and aquatic plants."
-      },
-      {
-        "icon": "fa-solid fa-duck",
-        "title": "Bird Life",
-        "description": "Migratory and local birds, including kingfishers and egrets, can often be seen near the lake."
-      }
-    ],
-    "conclusion": [
-      "Lavasa’s natural ecosystem combines hill biodiversity with lake habitat.",
-      "Ideal destination for birdwatching and photography enthusiasts."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-car",
@@ -178,5 +162,24 @@
       "icon": "fa-solid fa-camera",
       "description": "Carry a camera — Lavasa’s colorful buildings and reflections make for great shots."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Though Lavasa is a hill station, the presence of Warasgaon Lake brings rich aquatic biodiversity to the area.",
+    "items": [
+      {
+        "icon": "fa-solid fa-fish",
+        "title": "Aquatic Life",
+        "description": "The lake is home to small freshwater fish species and aquatic plants."
+      },
+      {
+        "icon": "fa-solid fa-duck",
+        "title": "Bird Life",
+        "description": "Migratory and local birds, including kingfishers and egrets, can often be seen near the lake."
+      }
+    ],
+    "conclusion": [
+      "Lavasa’s natural ecosystem combines hill biodiversity with lake habitat.",
+      "Ideal destination for birdwatching and photography enthusiasts."
+    ]
+  }
 }

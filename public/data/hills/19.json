@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/hills/19.jpg",
   "insideBannerImage": "/assets/images/hills/19/bannerimg.jpg",
   "color": "#3c6e71",
-  "coordinates": {"lat": 18.4419, "lng": 73.4359},
+  "coordinates": {
+    "lat": 18.4419,
+    "lng": 73.4359
+  },
   "overview": [
     "Tamhini Ghat, nestled in the Sahyadri mountain range near Mulshi, is a stunning hill pass renowned for its scenic monsoon landscapes, lush greenery, and sparkling waterfalls.",
     "Located between Pune and the Konkan coast, it serves as a tranquil gateway to nature for travelers and bikers alike.",
@@ -116,25 +119,6 @@
       "value": "Perfect for relaxation and photography."
     }
   ],
-  "marineLife": {
-    "intro": "Being an inland hill pass, Tamhini Ghat does not have marine life but is teeming with forest flora and fauna.",
-    "items": [
-      {
-        "icon": "fa-solid fa-dove",
-        "title": "Birdlife",
-        "description": "The region is home to several bird species including hornbills, kingfishers, and eagles."
-      },
-      {
-        "icon": "fa-solid fa-frog",
-        "title": "Amphibians & Insects",
-        "description": "Monsoon season attracts colorful frogs, butterflies, and other small wildlife."
-      }
-    ],
-    "conclusion": [
-      "Tamhini is not a coastal habitat but a biodiversity hotspot of the Western Ghats.",
-      "Its ecological richness makes it ideal for eco-tourism and photography."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-car",
@@ -178,5 +162,23 @@
       "icon": "fa-solid fa-camera-retro",
       "description": "Carry waterproof covers for cameras and gadgets during monsoon trips."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fa-solid fa-dove",
+        "title": "Birdlife",
+        "description": "The region is home to several bird species including hornbills, kingfishers, and eagles."
+      },
+      {
+        "icon": "fa-solid fa-frog",
+        "title": "Amphibians & Insects",
+        "description": "Monsoon season attracts colorful frogs, butterflies, and other small wildlife."
+      }
+    ],
+    "conclusion": [
+      "Tamhini is not a coastal habitat but a biodiversity hotspot of the Western Ghats.",
+      "Its ecological richness makes it ideal for eco-tourism and photography."
+    ]
+  }
 }

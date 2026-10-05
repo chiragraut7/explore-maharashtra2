@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/forts/11.jpg",
   "insideBannerImage": "/assets/images/forts/11/bannerimg.jpg",
   "color": "#3a4f3c",
-  "coordinates": { "lat": 19.3853, "lng": 73.7761 },
+  "coordinates": {
+    "lat": 19.3853,
+    "lng": 73.7761
+  },
   "overview": [
     "Harishchandragad is one of the most remarkable hill forts in Maharashtra, located in the Ahmednagar district. Known for its breathtaking cliffs, ancient temples, and historical significance, it stands as a crown jewel of the Western Ghats.",
     "The fort dates back to the 6th century and has connections to the Kalchuri and Yadava dynasties. It later came under the Marathas and served as an important defensive stronghold. The site attracts trekkers, pilgrims, and adventure lovers alike."
@@ -137,24 +140,6 @@
       "value": "Archaeological site"
     }
   ],
-  "marineLife": {
-    "intro": "Although Harishchandragad is inland, it lies within the Kalsubai–Harishchandragad Wildlife Sanctuary, rich in flora and fauna.",
-    "items": [
-      {
-        "icon": "fa-solid fa-leaf",
-        "title": "Flora",
-        "description": "Dense forests of teak, karvi, and wildflowers during monsoon season."
-      },
-      {
-        "icon": "fa-solid fa-dove",
-        "title": "Fauna",
-        "description": "Home to monkeys, barking deer, and diverse bird species like eagles and flycatchers."
-      }
-    ],
-    "conclusion": [
-      "Nature lovers can enjoy birdwatching and photography amidst the fort’s pristine wilderness."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-road",
@@ -199,5 +184,23 @@
       "icon": "fa-solid fa-campground",
       "description": "Camping on the fort is allowed but ensure cleanliness and respect local sanctity near temples."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Although Harishchandragad is inland, it lies within the Kalsubai–Harishchandragad Wildlife Sanctuary, rich in flora and fauna.",
+    "items": [
+      {
+        "icon": "fa-solid fa-leaf",
+        "title": "Flora",
+        "description": "Dense forests of teak, karvi, and wildflowers during monsoon season."
+      },
+      {
+        "icon": "fa-solid fa-dove",
+        "title": "Fauna",
+        "description": "Home to monkeys, barking deer, and diverse bird species like eagles and flycatchers."
+      }
+    ],
+    "conclusion": [
+      "Nature lovers can enjoy birdwatching and photography amidst the fort’s pristine wilderness."
+    ]
+  }
 }

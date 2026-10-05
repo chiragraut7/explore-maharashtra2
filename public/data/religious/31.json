@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/31.jpg",
   "insideBannerImage": "/assets/images/religious/31/bannerimg.jpg",
   "color": "#7C3AED",
-  "coordinates": { "lat": 16.7933, "lng": 74.1803 },
+  "coordinates": {
+    "lat": 16.7933,
+    "lng": 74.1803
+  },
   "overview": [
     "The Jyotiba Temple, located near Wadi Ratnagiri in Kolhapur district, is one of Maharashtra’s most revered pilgrimage sites dedicated to Lord Jyotiba — an incarnation of Lord Shiva, Vishnu, and Brahma. It is believed that Lord Jyotiba helped Goddess Mahalaxmi in her battle against demons, symbolizing the triumph of good over evil.",
     "Perched atop a hill at an altitude of 3124 feet, the temple offers a panoramic view of the Sahyadri ranges. The temple complex includes shrines of Kedareshwar, Yamai, and other deities, attracting thousands of devotees, especially during the annual fairs.",
@@ -120,25 +123,6 @@
       "value": "Scenic Attraction"
     }
   ],
-  "marineLife": {
-    "intro": "Though not coastal, the temple area thrives with spiritual energy and mountain charm.",
-    "items": [
-      {
-        "icon": "fas fa-heart",
-        "title": "Spiritual Energy",
-        "description": "The entire hill radiates devotion and positivity, drawing pilgrims from across India."
-      },
-      {
-        "icon": "fas fa-flag",
-        "title": "Faithful Traditions",
-        "description": "Carrying saffron flags uphill is considered a sacred ritual signifying courage and devotion."
-      }
-    ],
-    "conclusion": [
-      "The Jyotiba Temple stands as a symbol of divine strength and faith.",
-      "Its unique traditions make it one of the most colorful pilgrimages in Maharashtra."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-plane",
@@ -177,5 +161,24 @@
       "icon": "fas fa-camera",
       "description": "Photography is allowed outside the temple but restricted inside sanctum areas."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Though not coastal, the temple area thrives with spiritual energy and mountain charm.",
+    "items": [
+      {
+        "icon": "fas fa-heart",
+        "title": "Spiritual Energy",
+        "description": "The entire hill radiates devotion and positivity, drawing pilgrims from across India."
+      },
+      {
+        "icon": "fas fa-flag",
+        "title": "Faithful Traditions",
+        "description": "Carrying saffron flags uphill is considered a sacred ritual signifying courage and devotion."
+      }
+    ],
+    "conclusion": [
+      "The Jyotiba Temple stands as a symbol of divine strength and faith.",
+      "Its unique traditions make it one of the most colorful pilgrimages in Maharashtra."
+    ]
+  }
 }

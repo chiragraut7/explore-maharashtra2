@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/21.jpg",
   "insideBannerImage": "/assets/images/religious/21/bannerimg.jpg",
   "color": "#D97706",
-  "coordinates": { "lat": 18.9519, "lng": 72.8319 },
+  "coordinates": {
+    "lat": 18.9519,
+    "lng": 72.8319
+  },
   "overview": [
     "The Mumbadevi Temple, nestled in the bustling Bhuleshwar area of South Mumbai, is dedicated to Goddess Mumbadevi — the patron goddess after whom the city of Mumbai derives its name. The temple is one of the oldest shrines in the city and a symbol of its cultural and spiritual heritage.",
     "Believed to have been originally built in the 14th century and reconstructed in 1737, this temple attracts devotees from across Maharashtra and beyond, especially those seeking prosperity, protection, and success in business."
@@ -124,25 +127,6 @@
       "value": "Nearby Market"
     }
   ],
-  "marineLife": {
-    "intro": "Although located in a coastal city, Mumbadevi Temple is more known for its spiritual energy than natural ecosystems.",
-    "items": [
-      {
-        "icon": "fas fa-heart",
-        "title": "Goddess of the Sea",
-        "description": "Mumbadevi was once worshipped by fishermen as the protector of Mumbai’s coast."
-      },
-      {
-        "icon": "fas fa-umbrella-beach",
-        "title": "Connection to the Coast",
-        "description": "Her blessings are invoked before voyages, symbolizing Mumbai’s maritime roots."
-      }
-    ],
-    "conclusion": [
-      "The temple connects Mumbai’s faith and its oceanic identity.",
-      "A spiritual anchor in the midst of a modern metropolis."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-train",
@@ -189,5 +173,24 @@
       "icon": "fas fa-camera",
       "description": "Photography inside the temple is restricted — seek permission if required."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Although located in a coastal city, Mumbadevi Temple is more known for its spiritual energy than natural ecosystems.",
+    "items": [
+      {
+        "icon": "fas fa-heart",
+        "title": "Goddess of the Sea",
+        "description": "Mumbadevi was once worshipped by fishermen as the protector of Mumbai’s coast."
+      },
+      {
+        "icon": "fas fa-umbrella-beach",
+        "title": "Connection to the Coast",
+        "description": "Her blessings are invoked before voyages, symbolizing Mumbai’s maritime roots."
+      }
+    ],
+    "conclusion": [
+      "The temple connects Mumbai’s faith and its oceanic identity.",
+      "A spiritual anchor in the midst of a modern metropolis."
+    ]
+  }
 }

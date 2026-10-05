@@ -1,7 +1,7 @@
 "use client";
 
 import React from 'react';
-import Image from 'next/image';
+import JournalIntro from '../components/commonComponents/JournalIntro';
 import { motion } from 'framer-motion';
 import Translator from '../components/commonComponents/Translator';
 import { useLanguage } from '../components/context/LanguageContext';
@@ -10,49 +10,16 @@ export default function PrivacyPolicy() {
   const { language } = useLanguage();
 
   return (
-    <div className="bg-[#fcfcfc] min-vh-100">
+    <div className="policy-journal info-page bg-[#fcfcfc] min-vh-100">
       
-      {/* --- CINEMATIC HERO SECTION --- */}
-      <div className="position-relative w-100 overflow-hidden" style={{ height: '50vh' }}>
-        <Image 
-          src="/assets/images/bannerImages/terms_banner.jpg" 
-          alt="Privacy Policy Banner"
-          fill
-          priority
-          className="object-fit-cover"
-        />
-        <div 
-          className="position-absolute inset-0 d-flex align-items-center justify-content-center"
-          style={{ 
-            background: 'linear-gradient(to bottom, rgba(15, 23, 42, 0.4), rgba(15, 23, 42, 0.8))',
-            width: '100%',
-            height: '100%'
-          }}
-        >
-          <div className="text-center text-white px-3">
-            <motion.div
-              initial={{ opacity: 0, scale: 0.9 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.8 }}
-            >
-              <h1 className="display-1 fw-bold tracking-tight mb-2">
-                <Translator text="Privacy Policy" targetLang={language} />
-              </h1>
-              <div className="h-1 bg-info mx-auto rounded-pill mb-4" style={{ width: '100px', opacity: 0.8 }}></div>
-              <p className="lead fs-4 opacity-75 italic font-serif">
-                <Translator text="Last Updated: January 29, 2026" targetLang={language} />
-              </p>
-            </motion.div>
-          </div>
-        </div>
-      </div>
+      <div className="container"><JournalIntro eyebrow={<Translator text="Your privacy, explained" targetLang={language} />} title={<Translator text="Privacy Policy" targetLang={language} />} description={<Translator text="Last Updated: October 1, 2026" targetLang={language} />} /></div>
 
       {/* --- CONTENT GRID --- */}
       <div className="container py-5" style={{ marginTop: '-60px' }}>
         <div className="row justify-content-center">
           <div className="col-lg-10">
             <motion.div 
-              initial={{ opacity: 0, y: 30 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               className="bg-white p-5 p-md-5 rounded-5 shadow-2xl border border-light position-relative z-2"
             >
@@ -92,11 +59,11 @@ export default function PrivacyPolicy() {
                         <Translator text="Google AdSense & Cookies" targetLang={language} />
                       </h3>
                       <p className="text-slate-600 mb-4">
-                        <Translator text="We use Google AdSense to serve ads. Google, as a third-party vendor, uses cookies to serve ads on our site. Google's use of advertising cookies enables it and its partners to serve ads to our users based on their visit to our site or other sites on the Internet." targetLang={language} />
+                        <Translator text="We use Google AdSense technology to request ads when available. Google, as a third-party vendor, uses cookies to serve ads on our site. Google's use of advertising cookies enables it and its partners to serve ads to our users based on their visit to our site or other sites on the Internet." targetLang={language} />
                       </p>
                       <div className="d-flex align-items-center p-3 bg-white rounded-3 border border-light">
                         <i className="fas fa-external-link-alt text-info me-3"></i>
-                        <a href="https://www.google.com/settings/ads" target="_blank" className="fw-bold text-info text-decoration-none">
+                        <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer" className="fw-bold text-info text-decoration-none">
                           <Translator text="Manage your Google Ad Settings" targetLang={language} />
                         </a>
                       </div>
@@ -123,11 +90,12 @@ export default function PrivacyPolicy() {
                       </div>
                     </section>
 
+                    <section className="mb-5"><h3 className="fw-bold text-dark h4">Browser preferences and third-party services</h3><p>Saved destinations and your language preference are stored in your browser using local storage. You can remove them by clearing this website?s site data in your browser settings.</p><p>Maps may load content from Google Maps and OpenStreetMap. Weather information is requested from Open-Meteo. These services receive the information needed to respond to those requests, such as your IP address and the requested map area or coordinates.</p><p>We use Vercel Analytics and Speed Insights to understand site usage and performance. Google Analytics may also be enabled. Email enquiries contain the information you choose to send us.</p></section>
                     <section id="contact" className="mt-5 pt-5 border-top border-light">
                       <div className="d-flex align-items-center justify-content-between flex-wrap gap-4">
                         <div>
                           <h3 className="fw-bold text-dark mb-1">Have Questions?</h3>
-                          <p className="text-muted">Our data protection team is here to help.</p>
+                          <p className="text-muted">Contact us with questions about this privacy policy.</p>
                         </div>
                         <a href="mailto:info@goexploremaharashtra.in" className="btn btn-info btn-lg rounded-pill px-5 fw-bold text-white shadow-lg">
                           Email Support

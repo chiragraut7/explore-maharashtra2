@@ -1,63 +1,20 @@
-import { MetadataRoute } from 'next';
+import type { MetadataRoute } from 'next';
 import { getCategoryItems } from '@/lib/travelData';
-
-// 🚀 Smarter helper function to create clean SEO slugs
-const generateSlug = (text: string) => {
-  if (!text) return '';
-  return text
-    .split('(')[0]               // 👈 FIX: Removes alternative names like "(Bhagwati Fort)"
-    .trim()                      // Removes leftover spaces
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, '-') // Replaces spaces and special chars with hyphens
-    .replace(/(^-|-$)+/g, '');   // Removes hyphens from the start or end
-};
-
+import { CATEGORIES, SITE_URL } from '@/lib/site';
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = 'https://www.goexploremaharashtra.in';
-  const categories = ['forts', 'beaches', 'hills', 'nature', 'religious', 'culture'];
-  
-  // Generate Category URLs
-  const categoryUrls: MetadataRoute.Sitemap = categories.map((cat) => ({
-    url: `${baseUrl}/${cat}`,
-    lastModified: new Date(),
-    changeFrequency: 'daily',
-    priority: 0.9,
-  }));
-
-  let dynamicUrls: MetadataRoute.Sitemap = [];
-  
-  try {
-    const fetchPromises = categories.map(async (cat) => {
-      const dataList = await getCategoryItems(cat);
-
-      if (Array.isArray(dataList)) {
-        return dataList.map((item: any) => {
-          // It will try urlId first. If it's missing from the API, 
-          // the new generateSlug will clean up the title perfectly!
-          const finalSlug = item.urlId || generateSlug(item.title) || item.id;
-
-          return {
-            url: `${baseUrl}/${cat}/${finalSlug}`,
-            lastModified: item.updatedAt ? new Date(item.updatedAt) : new Date(),
-            changeFrequency: 'weekly' as const,
-            priority: 0.7,
-          };
-        });
-      }
-      return [];
+  const destinations = await Promise.all(CATEGORIES.map(async category => {
+    const items = await getCategoryItems(category);
+    return items.map(item => {
+      const updated = item.updatedAt ? new Date(item.updatedAt) : undefined;
+      return {
+        url: `${SITE_URL}/${category}/${item.urlId || item.id}`,
+        ...(updated && !Number.isNaN(updated.getTime()) ? { lastModified: updated } : {}),
+      };
     });
-
-    const results = await Promise.all(fetchPromises);
-    dynamicUrls = results.flat();
-  } catch (error) {
-    console.error("Sitemap Fetch Error:", error);
-  }
-
-  const staticPages: MetadataRoute.Sitemap = [
-    { url: baseUrl, lastModified: new Date(), changeFrequency: 'daily', priority: 1.0 },
-    { url: `${baseUrl}/about`, lastModified: new Date(), priority: 0.5 },
-    { url: `${baseUrl}/contact`, lastModified: new Date(), priority: 0.5 },
+  }));
+  return [
+    ...['', '/about', '/contact', '/editorial-policy', '/privacy-policy', '/terms', '/cuisine', ...CATEGORIES.map(c => `/${c}`)]
+      .map(path => ({ url: `${SITE_URL}${path}` })),
+    ...destinations.flat(),
   ];
-
-  return [...staticPages, ...categoryUrls, ...dynamicUrls];
 }

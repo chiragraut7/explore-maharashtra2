@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/40.jpg",
   "insideBannerImage": "/assets/images/religious/40/bannerimg.jpg",
   "color": "#b22222",
-  "coordinates": { "lat": 18.9772, "lng": 72.8067 },
+  "coordinates": {
+    "lat": 18.9772,
+    "lng": 72.8067
+  },
   "overview": [
     "The Mahalaxmi Temple in Mumbai is one of the city’s most visited and spiritually significant temples, dedicated to Goddess Mahalaxmi — the Goddess of Wealth, Prosperity, and Fortune.",
     "Built in the 18th century by Dhakji Dadaji, the temple stands gracefully on the seashore at Breach Candy, overlooking the Arabian Sea.",
@@ -125,25 +128,6 @@
       "value": "Cultural Spot"
     }
   ],
-  "marineLife": {
-    "intro": "Being located along the Arabian Sea, the area around Mahalaxmi Temple offers glimpses of coastal ecology and marine activity.",
-    "items": [
-      {
-        "icon": "fa-solid fa-fish",
-        "title": "Coastal Marine Life",
-        "description": "Fishing boats and seagulls are common sights along the nearby shores."
-      },
-      {
-        "icon": "fa-solid fa-leaf",
-        "title": "Sea Breeze and Flora",
-        "description": "The surrounding area is often filled with the scent of sea air and tropical vegetation."
-      }
-    ],
-    "conclusion": [
-      "The Arabian Sea adds a calm and refreshing backdrop to the temple’s divine atmosphere.",
-      "It enhances the spiritual energy of the location, especially during sunrise and sunset."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-train",
@@ -190,5 +174,22 @@
       "icon": "fa-solid fa-gift",
       "description": "Shops near the temple sell idols, garlands, and religious souvenirs."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fa-solid fa-fish",
+        "description": "Fishing boats and seagulls are common sights along the nearby shores."
+      },
+      {
+        "icon": "fa-solid fa-leaf",
+        "title": "Sea Breeze and Flora",
+        "description": "The surrounding area is often filled with the scent of sea air and tropical vegetation."
+      }
+    ],
+    "conclusion": [
+      "The Arabian Sea adds a calm and refreshing backdrop to the temple’s divine atmosphere.",
+      "It enhances the spiritual energy of the location, especially during sunrise and sunset."
+    ]
+  }
 }

@@ -114,25 +114,6 @@
       "value": "Alandi, Pune"
     }
   ],
-  "marineLife": {
-    "intro": "Though not related to marine life, the rhythmic flow of Kirtan and Pravachan symbolizes the spiritual currents of the Bhakti movement.",
-    "items": [
-      {
-        "icon": "fas fa-heart",
-        "title": "Harmony & Devotion",
-        "description": "Fosters peace, unity, and love among devotees."
-      },
-      {
-        "icon": "fas fa-book-open",
-        "title": "Cultural Continuity",
-        "description": "Preserves oral traditions and the teachings of saints through generations."
-      }
-    ],
-    "conclusion": [
-      "These traditions reflect Maharashtra’s timeless spiritual depth.",
-      "Kirtan and Pravachan continue to inspire millions with their message of faith and humanity."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-train",
@@ -179,5 +160,23 @@
       "icon": "fas fa-hands-praying",
       "description": "Participate with devotion; photography may be restricted inside temple premises."
     }
-  ]
+  ],
+  "culturalContext": {
+    "items": [
+      {
+        "icon": "fas fa-heart",
+        "title": "Harmony & Devotion",
+        "description": "Fosters peace, unity, and love among devotees."
+      },
+      {
+        "icon": "fas fa-book-open",
+        "title": "Cultural Continuity",
+        "description": "Preserves oral traditions and the teachings of saints through generations."
+      }
+    ],
+    "conclusion": [
+      "These traditions reflect Maharashtra’s timeless spiritual depth.",
+      "Kirtan and Pravachan continue to inspire millions with their message of faith and humanity."
+    ]
+  }
 }

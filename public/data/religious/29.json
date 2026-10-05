@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/29.jpg",
   "insideBannerImage": "/assets/images/religious/29/bannerimg.jpg",
   "color": "#f5a623",
-  "coordinates": { "lat": 19.1667, "lng": 74.0000 },
+  "coordinates": {
+    "lat": 19.1667,
+    "lng": 74.0
+  },
   "overview": [
     "The Vighneshwar Temple, located in the tranquil village of Ozar in Pune district, is one of the revered Ashtavinayak shrines dedicated to Lord Ganesha.",
     "Lord Ganesha is worshipped here as 'Vighneshwar', the remover of all obstacles and harbinger of success and prosperity.",
@@ -117,25 +120,6 @@
       "value": "20 km away"
     }
   ],
-  "marineLife": {
-    "intro": "Though not a coastal destination, Ozar’s surroundings are rich in flora and fauna that add to its serene charm.",
-    "items": [
-      {
-        "icon": "fa-solid fa-leaf",
-        "title": "Flora",
-        "description": "Lush greenery and riverside vegetation enhance the spiritual ambiance of Ozar."
-      },
-      {
-        "icon": "fa-solid fa-dove",
-        "title": "Fauna",
-        "description": "The region is home to various bird species, making it peaceful for meditation and nature walks."
-      }
-    ],
-    "conclusion": [
-      "Ozar’s natural surroundings complement the divine presence of Lord Vighneshwar.",
-      "Pilgrims often spend quiet time near the Kukadi River for reflection."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-train-subway",
@@ -182,5 +166,24 @@
       "icon": "fa-solid fa-hand-holding-heart",
       "description": "Respect temple traditions and avoid photography during Aarti and rituals."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Though not a coastal destination, Ozar’s surroundings are rich in flora and fauna that add to its serene charm.",
+    "items": [
+      {
+        "icon": "fa-solid fa-leaf",
+        "title": "Flora",
+        "description": "Lush greenery and riverside vegetation enhance the spiritual ambiance of Ozar."
+      },
+      {
+        "icon": "fa-solid fa-dove",
+        "title": "Fauna",
+        "description": "The region is home to various bird species, making it peaceful for meditation and nature walks."
+      }
+    ],
+    "conclusion": [
+      "Ozar’s natural surroundings complement the divine presence of Lord Vighneshwar.",
+      "Pilgrims often spend quiet time near the Kukadi River for reflection."
+    ]
+  }
 }

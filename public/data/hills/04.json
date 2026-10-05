@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/hills/04.jpg",
   "insideBannerImage": "/assets/images/hills/04/bannerimg.jpg",
   "color": "#4b6a87",
-  "coordinates": {"lat": 18.7500, "lng": 73.3500},
+  "coordinates": {
+    "lat": 18.75,
+    "lng": 73.35
+  },
   "overview": [
     "Khandala, a charming hill station nestled in the Sahyadri ranges of Maharashtra, is a twin hill town to Lonavala, offering breathtaking natural beauty and misty valleys.",
     "Located on the Mumbai-Pune highway, it serves as a popular weekend getaway and a vital stop for travelers between the two bustling cities.",
@@ -28,17 +31,43 @@
     "image": "/assets/images/hills/04/info2.jpg",
     "intro": "Khandala lies at the top of the Bhor Ghat, connecting the Deccan Plateau with the Konkan plains. Its strategic location makes it a natural hill pass surrounded by forested slopes and valleys.",
     "details": [
-      { "icon": "fa-solid fa-location-dot", "label": "Location", "value": "Pune District, Maharashtra" },
-      { "icon": "fa-solid fa-mountain", "label": "Elevation", "value": "625 meters above sea level" },
-      { "icon": "fa-solid fa-map", "label": "Coordinates", "value": "18.77°N, 73.38°E" },
-      { "icon": "fa-solid fa-road", "label": "Connectivity", "value": "Mumbai–Pune Expressway and Railway Line" },
-      { "icon": "fa-solid fa-tree", "label": "Region", "value": "Sahyadri (Western Ghats)" }
+      {
+        "icon": "fa-solid fa-location-dot",
+        "label": "Location",
+        "value": "Pune District, Maharashtra"
+      },
+      {
+        "icon": "fa-solid fa-mountain",
+        "label": "Elevation",
+        "value": "625 meters above sea level"
+      },
+      {
+        "icon": "fa-solid fa-map",
+        "label": "Coordinates",
+        "value": "18.77°N, 73.38°E"
+      },
+      {
+        "icon": "fa-solid fa-road",
+        "label": "Connectivity",
+        "value": "Mumbai–Pune Expressway and Railway Line"
+      },
+      {
+        "icon": "fa-solid fa-tree",
+        "label": "Region",
+        "value": "Sahyadri (Western Ghats)"
+      }
     ],
     "climate": {
       "description": "Khandala enjoys a cool, tropical climate with misty monsoons and pleasant winters, making it a year-round destination.",
       "seasons": [
-        { "icon": "fa-solid fa-cloud-rain", "text": "Monsoon (June–September): Waterfalls and lush green hills at their peak." },
-        { "icon": "fa-solid fa-sun", "text": "Winter (November–February): Cool, ideal for sightseeing and trekking." }
+        {
+          "icon": "fa-solid fa-cloud-rain",
+          "text": "Monsoon (June–September): Waterfalls and lush green hills at their peak."
+        },
+        {
+          "icon": "fa-solid fa-sun",
+          "text": "Winter (November–February): Cool, ideal for sightseeing and trekking."
+        }
       ]
     },
     "conclusion": "Its proximity to Mumbai and Pune, coupled with its scenic valleys and historic forts, makes Khandala a must-visit hill station of Maharashtra."
@@ -48,19 +77,28 @@
       "icon": "fa-solid fa-person-hiking",
       "title": "Trekking Adventures",
       "description": "Explore scenic trails leading to forts like Duke’s Nose, Rajmachi, and Visapur offering panoramic views.",
-      "info": ["Best time: October to February", "Ideal for beginners and experienced trekkers"]
+      "info": [
+        "Best time: October to February",
+        "Ideal for beginners and experienced trekkers"
+      ]
     },
     {
       "icon": "fa-solid fa-water",
       "title": "Waterfall Visits",
       "description": "Witness cascading waterfalls like Kune Falls and Bhushi Dam, especially during the monsoon season.",
-      "info": ["Kune Falls height: 200 m", "Best visited between July and September"]
+      "info": [
+        "Kune Falls height: 200 m",
+        "Best visited between July and September"
+      ]
     },
     {
       "icon": "fa-solid fa-camera",
       "title": "Photography & Sightseeing",
       "description": "Capture misty hills, railway curves, and scenic valleys from multiple viewpoints.",
-      "info": ["Sunset Point", "Tiger’s Leap for panoramic views"]
+      "info": [
+        "Sunset Point",
+        "Tiger’s Leap for panoramic views"
+      ]
     }
   ],
   "attractions": [
@@ -81,25 +119,6 @@
       "value": "Natural Attraction"
     }
   ],
-  "marineLife": {
-    "intro": "Being a hill station, Khandala doesn’t feature marine life but is rich in terrestrial flora and fauna typical of the Western Ghats.",
-    "items": [
-      {
-        "icon": "fa-solid fa-leaf",
-        "title": "Flora",
-        "description": "Dense forests with teak, banyan, mango trees, and wildflowers flourishing during monsoons."
-      },
-      {
-        "icon": "fa-solid fa-dove",
-        "title": "Fauna",
-        "description": "Home to exotic birds, monkeys, butterflies, and small mammals."
-      }
-    ],
-    "conclusion": [
-      "Khandala’s biodiversity enriches the natural environment and adds to the serene beauty of the Ghats.",
-      "It’s perfect for eco-tourism and birdwatching enthusiasts."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-train-subway",
@@ -119,8 +138,16 @@
     }
   ],
   "gallery": [
-    { "src": "/assets/images/hills/04/img1.jpg", "thumb": "/assets/images/hills/04/img1.jpg", "alt": "Khandala Valley View" },
-    { "src": "/assets/images/hills/04/img2.jpg", "thumb": "/assets/images/hills/04/img2.jpg", "alt": "Kune Waterfalls" }
+    {
+      "src": "/assets/images/hills/04/img1.jpg",
+      "thumb": "/assets/images/hills/04/img1.jpg",
+      "alt": "Khandala Valley View"
+    },
+    {
+      "src": "/assets/images/hills/04/img2.jpg",
+      "thumb": "/assets/images/hills/04/img2.jpg",
+      "alt": "Kune Waterfalls"
+    }
   ],
   "bookingTips": [
     {
@@ -135,5 +162,23 @@
       "icon": "fa-solid fa-hotel",
       "description": "Book hillside resorts or cottages in advance during long weekends for the best valley views."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fa-solid fa-leaf",
+        "title": "Flora",
+        "description": "Dense forests with teak, banyan, mango trees, and wildflowers flourishing during monsoons."
+      },
+      {
+        "icon": "fa-solid fa-dove",
+        "title": "Fauna",
+        "description": "Home to exotic birds, monkeys, butterflies, and small mammals."
+      }
+    ],
+    "conclusion": [
+      "Khandala’s biodiversity enriches the natural environment and adds to the serene beauty of the Ghats.",
+      "It’s perfect for eco-tourism and birdwatching enthusiasts."
+    ]
+  }
 }

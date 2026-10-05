@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/forts/12.png",
   "insideBannerImage": "/assets/images/forts/12/bannerimg.jpg",
   "color": "#9c6b30",
-  "coordinates": { "lat": 18.6300, "lng": 73.5133 },
+  "coordinates": {
+    "lat": 18.63,
+    "lng": 73.5133
+  },
   "overview": [
     "Tikona Fort, also known as Vitandgad, is a beautiful hill fort located near Lonavala in Maharashtra. The name 'Tikona' comes from its triangular shape, and it stands as one of the most scenic trekking destinations in the Sahyadri mountain range.",
     "The fort dates back to the 15th century and played a key role in guarding the Maval region. It was later captured by Chhatrapati Shivaji Maharaj and served as an important watchtower fort due to its strategic location and commanding views of the surrounding valleys and lakes."
@@ -120,25 +123,6 @@
       "value": "Nearby Fort"
     }
   ],
-  "marineLife": {
-    "intro": "Although Tikona is a hill fort, its surrounding valleys and Pawna Lake nurture rich biodiversity and scenic beauty.",
-    "items": [
-      {
-        "icon": "fa-solid fa-tree",
-        "title": "Flora",
-        "description": "Dense green vegetation, wildflowers, and unique monsoon plants along the trek."
-      },
-      {
-        "icon": "fa-solid fa-dove",
-        "title": "Fauna",
-        "description": "Local bird species like bulbuls, drongos, and eagles can often be seen gliding over the valleys."
-      }
-    ],
-    "conclusion": [
-      "Tikona Fort offers a peaceful connection with nature through its lush greenery and clean air.",
-      "Perfect for eco-tourism enthusiasts and trekkers alike."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-train",
@@ -177,5 +161,24 @@
       "icon": "fa-solid fa-bottle-water",
       "description": "Bring enough drinking water and light snacks; limited facilities available near the base village."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Although Tikona is a hill fort, its surrounding valleys and Pawna Lake nurture rich biodiversity and scenic beauty.",
+    "items": [
+      {
+        "icon": "fa-solid fa-tree",
+        "title": "Flora",
+        "description": "Dense green vegetation, wildflowers, and unique monsoon plants along the trek."
+      },
+      {
+        "icon": "fa-solid fa-dove",
+        "title": "Fauna",
+        "description": "Local bird species like bulbuls, drongos, and eagles can often be seen gliding over the valleys."
+      }
+    ],
+    "conclusion": [
+      "Tikona Fort offers a peaceful connection with nature through its lush greenery and clean air.",
+      "Perfect for eco-tourism enthusiasts and trekkers alike."
+    ]
+  }
 }

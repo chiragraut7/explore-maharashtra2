@@ -1,6 +1,6 @@
 'use client'
 
-import React, { useEffect, useState } from 'react'
+import React from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
 import { motion, useScroll, useTransform } from 'framer-motion'
@@ -18,8 +18,8 @@ interface Fort {
   color?: string
 }
 
-const FortList: React.FC = () => {
-  const [forts, setForts] = useState<Fort[]>([])
+const FortList = ({ initialItems = [] }: { initialItems?: any[] }) => {
+  const forts = initialItems
   const { language } = useLanguage()
   const { scrollYProgress } = useScroll()
 
@@ -27,18 +27,6 @@ const FortList: React.FC = () => {
   const yImage = useTransform(scrollYProgress, [0, 1], [0, -90])
   const yText = useTransform(scrollYProgress, [0, 1], [0, 60])
 
-  useEffect(() => {
-    const fetchForts = async () => {
-      try {
-        const res = await fetch('/api/forts')
-        const json = await res.json()
-        if (json.success) setForts(json.data.slice(0, 5))
-      } catch (err) {
-        console.error('Failed to fetch forts', err)
-      }
-    }
-    fetchForts()
-  }, [])
 
   const generateSlug = (id?: string) =>
     (id || '').toLowerCase().replace(/\s+/g, '-').replace(/[^\w-]+/g, '')

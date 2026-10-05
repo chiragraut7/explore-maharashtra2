@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/18.jpg",
   "insideBannerImage": "/assets/images/religious/18/bannerimg.jpg",
   "color": "#f7e6b2",
-  "coordinates": { "lat": 16.3333, "lng": 73.3000 },
+  "coordinates": {
+    "lat": 16.3333,
+    "lng": 73.3
+  },
   "overview": [
     "The Shri Vitthal-Rukmini Temple in Dehu is one of the most sacred pilgrimage centers in Maharashtra. It is closely associated with the revered saint Sant Tukaram Maharaj, who was a key figure in the Bhakti movement. Dehu is considered his birthplace and the starting point of the famous Tukaram Palkhi Yatra to Pandharpur.",
     "This temple is dedicated to Lord Vitthal and Goddess Rukmini, forms of Lord Vishnu and Goddess Lakshmi, and stands as a symbol of devotion and equality."
@@ -73,19 +76,28 @@
       "icon": "fas fa-praying-hands",
       "title": "Temple Darshan",
       "description": "Offer prayers at the ancient temple dedicated to Lord Vitthal and Goddess Rukmini.",
-      "info": ["Open daily from 5 AM to 10 PM.", "Aarti timings are at sunrise and sunset."]
+      "info": [
+        "Open daily from 5 AM to 10 PM.",
+        "Aarti timings are at sunrise and sunset."
+      ]
     },
     {
       "icon": "fas fa-music",
       "title": "Abhanga Recitations",
       "description": "Listen to soulful abhangas of Sant Tukaram sung daily by local devotees.",
-      "info": ["Morning and evening sessions near the main temple.", "Visitors can join in singing."]
+      "info": [
+        "Morning and evening sessions near the main temple.",
+        "Visitors can join in singing."
+      ]
     },
     {
       "icon": "fas fa-walking",
       "title": "Palkhi Procession",
       "description": "Participate in the annual Tukaram Palkhi procession to Pandharpur, a centuries-old devotional tradition.",
-      "info": ["Held before Ashadhi Ekadashi.", "Covers about 250 km from Dehu to Pandharpur."]
+      "info": [
+        "Held before Ashadhi Ekadashi.",
+        "Covers about 250 km from Dehu to Pandharpur."
+      ]
     }
   ],
   "attractions": [
@@ -106,40 +118,30 @@
       "value": "Riverside Dehu"
     }
   ],
-  "marineLife": {
-    "intro": "While Dehu is not a coastal area, its connection with the Indrayani River represents purity, devotion, and the flow of spiritual energy.",
-    "items": [
-      {
-        "icon": "fas fa-heart",
-        "title": "Spiritual Purity",
-        "description": "The Indrayani River is regarded as sacred, symbolizing the purity of devotion and the Bhakti path."
-      },
-      {
-        "icon": "fas fa-hands-helping",
-        "title": "Unity in Devotion",
-        "description": "The annual Palkhi Yatra unites people across Maharashtra, transcending caste and class through faith."
-      }
-    ],
-    "conclusion": [
-      "Dehu’s devotion-filled air and musical bhajans create an immersive spiritual experience.",
-      "An essential stop for devotees following the Warkari tradition."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-train",
       "title": "By Train",
-      "details": ["Nearest railway station: Pune Junction (30 km)", "Local trains and buses available to Dehu."]
+      "details": [
+        "Nearest railway station: Pune Junction (30 km)",
+        "Local trains and buses available to Dehu."
+      ]
     },
     {
       "icon": "fas fa-bus",
       "title": "By Road",
-      "details": ["Accessible via Pune-Nashik Highway (NH60).", "Frequent MSRTC buses from Pune to Dehu."]
+      "details": [
+        "Accessible via Pune-Nashik Highway (NH60).",
+        "Frequent MSRTC buses from Pune to Dehu."
+      ]
     },
     {
       "icon": "fas fa-plane",
       "title": "By Air",
-      "details": ["Nearest airport: Pune International Airport (25 km)", "Cabs and buses available from the airport."]
+      "details": [
+        "Nearest airport: Pune International Airport (25 km)",
+        "Cabs and buses available from the airport."
+      ]
     }
   ],
   "gallery": [
@@ -162,5 +164,24 @@
       "icon": "fas fa-hotel",
       "description": "Book lodges or dharmashalas in Dehu or Pune for comfortable stay."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "While Dehu is not a coastal area, its connection with the Indrayani River represents purity, devotion, and the flow of spiritual energy.",
+    "items": [
+      {
+        "icon": "fas fa-heart",
+        "title": "Spiritual Purity",
+        "description": "The Indrayani River is regarded as sacred, symbolizing the purity of devotion and the Bhakti path."
+      },
+      {
+        "icon": "fas fa-hands-helping",
+        "title": "Unity in Devotion",
+        "description": "The annual Palkhi Yatra unites people across Maharashtra, transcending caste and class through faith."
+      }
+    ],
+    "conclusion": [
+      "Dehu’s devotion-filled air and musical bhajans create an immersive spiritual experience.",
+      "An essential stop for devotees following the Warkari tradition."
+    ]
+  }
 }

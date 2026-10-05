@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/nature/22.jpg",
   "insideBannerImage": "/assets/images/nature/22/bannerimg.jpg",
   "color": "#00796b",
-  "coordinates": { "lat": 19.5478, "lng": 73.7444 },
+  "coordinates": {
+    "lat": 19.5478,
+    "lng": 73.7444
+  },
   "overview": [
     "Randha Falls, located near Bhandardara in Ahmednagar district, is one of the most spectacular waterfalls in Maharashtra. The Pravara River plunges from a height of about 170 feet into a deep gorge, creating a mesmerizing view surrounded by lush greenery.",
     "It is especially popular during the monsoon season when the waterfall roars with full force, offering a breathtaking sight for photographers and nature lovers alike."
@@ -123,25 +126,6 @@
       "value": "Trek level: Moderate"
     }
   ],
-  "marineLife": {
-    "intro": "Being a freshwater waterfall in the Sahyadris, Randha Falls is surrounded by rich terrestrial biodiversity rather than marine life.",
-    "items": [
-      {
-        "icon": "fas fa-paw",
-        "title": "Wildlife",
-        "description": "The surrounding forests are home to monkeys, deer, and various bird species."
-      },
-      {
-        "icon": "fas fa-dove",
-        "title": "Birds",
-        "description": "Spot kingfishers, egrets, and parakeets near the river and waterfall."
-      }
-    ],
-    "conclusion": [
-      "Randha Falls provides a soothing natural experience amidst scenic mountain beauty.",
-      "Its biodiversity and surroundings make it a perfect eco-tourism destination."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-train",
@@ -188,5 +172,23 @@
       "icon": "fas fa-exclamation-triangle",
       "description": "Avoid standing near the cliff edges; the rocks are slippery and steep."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fas fa-paw",
+        "title": "Wildlife",
+        "description": "The surrounding forests are home to monkeys, deer, and various bird species."
+      },
+      {
+        "icon": "fas fa-dove",
+        "title": "Birds",
+        "description": "Spot kingfishers, egrets, and parakeets near the river and waterfall."
+      }
+    ],
+    "conclusion": [
+      "Randha Falls provides a soothing natural experience amidst scenic mountain beauty.",
+      "Its biodiversity and surroundings make it a perfect eco-tourism destination."
+    ]
+  }
 }

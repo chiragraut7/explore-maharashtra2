@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/25.jpg",
   "insideBannerImage": "/assets/images/religious/25/bannerimg.jpg",
   "color": "#f97316",
-  "coordinates": { "lat": 18.5364, "lng": 73.2208 },
+  "coordinates": {
+    "lat": 18.5364,
+    "lng": 73.2208
+  },
   "overview": [
     "The Ballaleshwar Temple at Pali in Raigad district is one of the eight revered Ashtavinayak shrines dedicated to Lord Ganesha. It holds the unique distinction of being the only temple named after a devotee — Ballal.",
     "According to legend, Lord Ganesha appeared before the young devotee Ballal to bless him for his unwavering faith and declared that He would henceforth be worshipped here as 'Ballaleshwar'.",
@@ -117,25 +120,6 @@
       "value": "Trekking Spot"
     }
   ],
-  "marineLife": {
-    "intro": "Though inland, Pali thrives with spiritual energy and natural life surrounded by rivers and hills.",
-    "items": [
-      {
-        "icon": "fa-solid fa-leaf",
-        "title": "Natural Harmony",
-        "description": "The temple’s riverside setting enhances peace and mental tranquility."
-      },
-      {
-        "icon": "fa-solid fa-heart",
-        "title": "Devotional Aura",
-        "description": "Faith and devotion fill the air, inspiring spiritual connection among visitors."
-      }
-    ],
-    "conclusion": [
-      "Ballaleshwar Temple embodies pure devotion and divine blessings.",
-      "It remains one of the most spiritually charged places in the Ashtavinayak pilgrimage."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-plane",
@@ -174,5 +158,24 @@
       "icon": "fa-solid fa-utensils",
       "description": "Free prasad and local vegetarian food are available near the temple."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Though inland, Pali thrives with spiritual energy and natural life surrounded by rivers and hills.",
+    "items": [
+      {
+        "icon": "fa-solid fa-leaf",
+        "title": "Natural Harmony",
+        "description": "The temple’s riverside setting enhances peace and mental tranquility."
+      },
+      {
+        "icon": "fa-solid fa-heart",
+        "title": "Devotional Aura",
+        "description": "Faith and devotion fill the air, inspiring spiritual connection among visitors."
+      }
+    ],
+    "conclusion": [
+      "Ballaleshwar Temple embodies pure devotion and divine blessings.",
+      "It remains one of the most spiritually charged places in the Ashtavinayak pilgrimage."
+    ]
+  }
 }

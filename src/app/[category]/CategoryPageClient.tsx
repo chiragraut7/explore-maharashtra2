@@ -8,7 +8,7 @@
 import { useEffect, useState, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { motion, useScroll, useSpring, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import AOS from "aos";
 import "aos/dist/aos.css";
 import { useLanguage } from '../components/context/LanguageContext';
@@ -43,39 +43,29 @@ export default function CategoryPageClient({ category, initialItems }: Props) {
   // ✅ Seed state with server-fetched items — no loading flash
   const [items, setItems] = useState<any[]>(initialItems);
   const [searchTerm, setSearchTerm] = useState("");
+  const [favoritesOnly, setFavoritesOnly] = useState(false);
   const [favorites, setFavorites] = useState<string[]>([]);
-  const [viewMode, setViewMode] = useState<ViewMode>('timeline');
-  const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
+  const [viewMode, setViewMode] = useState<ViewMode>('grid');
+  
 
   const isCulture = category?.toLowerCase() === 'culture';
 
-  const [weather, setWeather] = useState<{ temp: number; text: string; icon: string; forecast: any[] } | null>(null);
-  const [showForecast, setShowForecast] = useState(false);
+  const [locationMessage, setLocationMessage] = useState('');
   const [userCoords, setUserCoords] = useState<{ lat: number; lng: number } | null>(null);
 
   const containerRef = useRef(null);
-  const { scrollYProgress } = useScroll({ target: containerRef, offset: ["start 0%", "end 100%"] });
-  const scaleY = useSpring(scrollYProgress, { stiffness: 100, damping: 30 });
 
   const storageKey = `favs_${category}`;
   const getBannerImage = (cat: string) => `/assets/images/bannerImages/${cat === 'beaches' ? 'beahces' : cat}.jpg`;
 
   useEffect(() => {
-    if (isCulture && viewMode === 'map') setViewMode('timeline');
+    if (isCulture && viewMode === 'map') setViewMode('grid');
     const savedFavs = localStorage.getItem(storageKey);
     if (savedFavs) setFavorites(JSON.parse(savedFavs));
     AOS.init({ duration: 800, once: false });
 
-    // ✅ Only fetch weather if we have coordinates — no re-fetch of items
-    if (initialItems[0]?.coordinates) {
-      fetchWeatherData(initialItems[0].coordinates.lat, initialItems[0].coordinates.lng);
-    }
 
-    if (navigator.geolocation) {
-      navigator.geolocation.getCurrentPosition((pos) => {
-        setUserCoords({ lat: pos.coords.latitude, lng: pos.coords.longitude });
-      });
-    }
+
   }, [category]);
 
   // ✅ If items prop changes (e.g. hot reload in dev), sync state
@@ -83,16 +73,30 @@ export default function CategoryPageClient({ category, initialItems }: Props) {
     setItems(initialItems);
   }, [initialItems]);
 
-  const fetchWeatherData = async (lat: number, lon: number) => {
-    try {
-      const res = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current_weather=true&daily=temperature_2m_max&timezone=auto`);
-      const data = await res.json();
-      const forecastData = data.daily.time.slice(1, 4).map((time: string, i: number) => ({
-        date: new Date(time).toLocaleDateString('en-US', { weekday: 'short' }),
-        temp: Math.round(data.daily.temperature_2m_max[i + 1]),
-      }));
-      setWeather({ temp: Math.round(data.current_weather.temperature), text: "Clear Sky", icon: "fa-cloud-sun", forecast: forecastData });
-    } catch (e) { console.error("Weather error", e); }
+  useEffect(() => {
+    setFavoritesOnly(false);
+    const filter = (event: Event) => setFavoritesOnly(Boolean((event as CustomEvent<boolean>).detail));
+    const clear = () => {
+      setFavorites([]);
+      setFavoritesOnly(false);
+      localStorage.removeItem(storageKey);
+      window.dispatchEvent(new Event('favorites_updated'));
+    };
+    window.addEventListener('toggle_fav_filter', filter);
+    window.addEventListener('req_clear_favs', clear);
+    return () => {
+      window.removeEventListener('toggle_fav_filter', filter);
+      window.removeEventListener('req_clear_favs', clear);
+    };
+  }, [storageKey]);
+
+  const requestLocation = () => {
+    if (!navigator.geolocation) { setLocationMessage('Location is not supported in this browser.'); return; }
+    setLocationMessage('Finding your location...');
+    navigator.geolocation.getCurrentPosition(
+      pos => { setUserCoords({ lat: pos.coords.latitude, lng: pos.coords.longitude }); setLocationMessage('Distances now use your location.'); },
+      () => setLocationMessage('Location unavailable. You can still browse every destination.')
+    );
   };
 
   const calculateDistance = (lat2: number, lon2: number) => {
@@ -126,7 +130,8 @@ export default function CategoryPageClient({ category, initialItems }: Props) {
   };
 
   const filteredItems = items.filter(item =>
-    (item.title || item.name || "").toLowerCase().includes(searchTerm.toLowerCase())
+    (item.title || item.name || "").toLowerCase().includes(searchTerm.toLowerCase()) &&
+    (!favoritesOnly || favorites.includes(item.urlId || item.id))
   );
 
   const categoryIntroductions: Record<string, string> = {
@@ -138,9 +143,10 @@ export default function CategoryPageClient({ category, initialItems }: Props) {
     culture: "Maharashtra's identity is expressed through festivals, folk theatre, music, craft, food, and community traditions. Discover the history and meaning behind each cultural practice rather than treating it as a simple tourist attraction.",
   };
   const categoryTitle = category.charAt(0).toUpperCase() + category.slice(1);
+  const guideTitle = category === 'hills' ? 'Hill stations' : categoryTitle;
 
   return (
-    <div className="min-vh-100 bg-page-gradient overflow-x-hidden" ref={containerRef} style={{ position: 'relative' }}>
+    <div className="journal-destinations min-vh-100 bg-page-gradient overflow-x-hidden" ref={containerRef} style={{ position: 'relative' }}>
 
       {/* --- HERO SECTION --- */}
       <header className={`category-hero-container ${viewMode === 'map' ? 'hero-map-mode' : ''}`}>
@@ -150,13 +156,13 @@ export default function CategoryPageClient({ category, initialItems }: Props) {
         </div>
 
         <div className="container text-center z-10 position-relative hero-content-box">
-          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}>
+          <motion.div initial={false} animate={{ opacity: 1, y: 0 }}>
             <div className="editorial-pill mb-3">
               <span className="dot"></span>
               <Translator text="Maharashtra Heritage Guide" targetLang={language} />
             </div>
             <h1 className={`${viewMode === 'map' ? 'h3 mb-3' : 'display-1 mb-4'} text-white fw-black text-uppercase hero-title transition-all duration-700`}>
-              <Translator text={category} targetLang={language} />
+              <Translator text={({ beaches: 'The Konkan coast', hills: 'Into the Sahyadris', forts: 'Stories in stone', nature: 'The wild side', religious: 'Sacred journeys', culture: 'Living traditions' } as Record<string, string>)[category] || category} targetLang={language} />
             </h1>
             {/* ✅ Show count from server data */}
             <p className="text-white opacity-75 small mb-4">
@@ -164,200 +170,60 @@ export default function CategoryPageClient({ category, initialItems }: Props) {
             </p>
           </motion.div>
 
-          <div className="row justify-content-center align-items-center g-3 px-3">
-            <div className="col-md-5">
-              <div className="luxury-search-bar shadow-2xl">
-                <i className="fas fa-search me-3"></i>
-                <input
-                  type="text"
-                  placeholder="Find a destination..."
-                  value={searchTerm}
-                  onChange={(e) => setSearchTerm(e.target.value)}
-                />
-              </div>
-            </div>
-
-            <div className="col-auto">
-              <div className="luxury-switcher">
-                {[
-                  { mode: 'timeline', icon: 'fa-route', label: 'Timeline' },
-                  { mode: 'grid', icon: 'fa-th-large', label: 'Grid' },
-                  { mode: 'list', icon: 'fa-list-ul', label: 'List' },
-                  ...(!isCulture ? [{ mode: 'map', icon: 'fa-map-marked-alt', label: 'Atlas' }] : [])
-                ].map((btn) => (
-                  <button
-                    key={btn.mode}
-                    onClick={() => setViewMode(btn.mode as ViewMode)}
-                    className={`switcher-btn ${viewMode === btn.mode ? 'active' : ''}`}
-                  >
-                    <i className={`fas ${btn.icon}`}></i>
-                    <span className="btn-label">{btn.label}</span>
-                    {viewMode === btn.mode && (
-                      <motion.div layoutId="active-pill" className="active-bg" transition={{ type: "spring", bounce: 0.15, duration: 0.6 }} />
-                    )}
-                  </button>
-                ))}
-              </div>
-            </div>
-          </div>
         </div>
       </header>
+      <div className="container explorer-toolbar">
+        <label className="explorer-search"><i className="fas fa-search" aria-hidden="true" /><span className="visually-hidden">Search destinations</span><input type="search" placeholder="Find your next destination…" value={searchTerm} onChange={e => setSearchTerm(e.target.value)} /></label>
+        <div className="explorer-view-switch" role="group" aria-label="Destination view">
+          {[{ mode: 'timeline', icon: 'fa-route', label: 'Timeline' }, { mode: 'grid', icon: 'fa-border-all', label: 'Grid' }, { mode: 'list', icon: 'fa-list-ul', label: 'List' }, ...(!isCulture ? [{ mode: 'map', icon: 'fa-map', label: 'Atlas' }] : [])].map(view => <button type="button" key={view.mode} aria-pressed={viewMode === view.mode} aria-controls="explorer-results" onClick={() => setViewMode(view.mode as ViewMode)}><i className={`fas ${view.icon}`} aria-hidden="true" /><span>{view.label}</span></button>)}
+        </div>
+      </div>
 
       {/* --- CONTENT AREA --- */}
-      <section className={`${viewMode === 'map' ? 'map-section-active' : 'container py-5 position-relative'}`}>
+      <section className="container explorer-content">
         {viewMode !== 'map' && (
-          <div className="category-editorial-intro mb-5">
-            <p className="text-uppercase small fw-bold mb-2">Explore Maharashtra</p>
-            <h2 className="h3 mb-3">A practical guide to {categoryTitle.toLowerCase()} in Maharashtra</h2>
-            <p className="lead text-muted mb-0">{categoryIntroductions[category] || `Explore notable ${category} across Maharashtra with practical planning information and local context.`}</p>
+          <section className="category-editorial-intro" aria-labelledby="category-guide-title">
+            <div className="category-editorial-heading">
+              <p className="category-editorial-eyebrow"><span aria-hidden="true" />Explore Maharashtra</p>
+              <h2 id="category-guide-title" className="category-editorial-title">
+                {guideTitle} in <span>Maharashtra</span>
+              </h2>
+            </div>
+            <div className="category-editorial-copy">
+              <p className="category-editorial-label">Your practical travel guide</p>
+              <p className="category-editorial-description">{categoryIntroductions[category] || `Explore notable ${category} across Maharashtra with practical planning information and local context.`}</p>
+              <div className="category-editorial-meta">
+                <span><i className="fas fa-compass" aria-hidden="true" />{items.length} {isCulture ? 'cultural guides' : 'destinations to explore'}</span>
+                <span><i className="fas fa-map-signs" aria-hidden="true" />Local context &amp; travel tips</span>
+              </div>
+            </div>
+          </section>
+        )}
+        <div className="explorer-results-heading"><div><p className="site-eyebrow">{viewMode === 'map' ? 'Find your bearings' : viewMode === 'timeline' ? 'One discovery at a time' : viewMode === 'list' ? 'Compare your next stops' : 'Places worth exploring'}</p><h2>{viewMode === 'map' ? 'Your Maharashtra atlas' : viewMode === 'timeline' ? 'Follow your curiosity' : viewMode === 'list' ? 'A closer look at every place' : 'Find your next escape'}</h2></div><span role="status">{filteredItems.length} {isCulture ? 'guides' : 'destinations'}</span></div>
+        <div id="explorer-results">
+        {filteredItems.length === 0 ? <div className="empty-results" role="status"><i className="fas fa-compass" aria-hidden="true" /><h2>No destinations found</h2><p>Try another name or browse the full collection.</p><button className="site-button" onClick={() => { setSearchTerm(''); setFavoritesOnly(false); }}>Show all destinations</button></div> : viewMode === 'map' && !isCulture ? (
+          <div className="explorer-atlas">
+            <aside className="explorer-atlas-sidebar"><div className="explorer-atlas-intro"><p className="site-eyebrow">On the map</p><h3>Pick a place. Start a story.</h3><p>Select a marker for a guide and directions.</p><button className="site-button secondary" type="button" onClick={requestLocation}><i className="fas fa-location-crosshairs" aria-hidden="true" /> Use my location</button><p role="status" className="explorer-location-status">{locationMessage}</p></div><div className="explorer-atlas-places">{filteredItems.map((item, index) => <Link key={item.id} href={`/${category}/${item.urlId || item.id}`}><span>{String(index + 1).padStart(2, '0')}</span><div><strong>{item.title}</strong><small>{item.coordinates ? 'View destination guide' : 'Guide available · location not mapped'}</small></div><span aria-hidden="true">↗</span></Link>)}</div></aside>
+            <div className="explorer-atlas-map"><MapExplorer locations={filteredItems} category={category} userCoords={userCoords} /><div className="explorer-map-note"><i className="fas fa-map-pin" aria-hidden="true" /> {filteredItems.filter(item => item.coordinates).length} mapped places · Select a marker to explore</div></div>
+          </div>
+        ) : (
+          <div className={`explorer-destinations explorer-${viewMode}`}>
+            {filteredItems.map((item, index) => {
+              const currentId = item.urlId || item.id;
+              const distance = item.coordinates ? calculateDistance(item.coordinates.lat, item.coordinates.lng) : null;
+              return <React.Fragment key={currentId}>
+                {index > 0 && index % 6 === 0 && <div className="explorer-ad"><NativeAd slot="4165467790" /></div>}
+                <article className="explorer-destination" data-side={index % 2 === 0 ? 'left' : 'right'}>
+                  {viewMode === 'timeline' && <span className="explorer-step" aria-label={`Destination ${index + 1}`}>{String(index + 1).padStart(2, '0')}</span>}
+                  <Link className="explorer-destination-image" href={`/${category}/${currentId}`} tabIndex={-1} aria-hidden="true"><Image src={item.bannerImage || '/assets/images/nature-placeholder.jpg'} alt="" fill sizes={viewMode === 'grid' ? '(max-width: 767px) 100vw, (max-width: 991px) 50vw, 33vw' : '(max-width: 767px) 40vw, 35vw'} /></Link>
+                  <div className="explorer-destination-copy"><div className="explorer-card-topline"><span className="site-eyebrow">{guideTitle}</span>{distance !== null && <span className="explorer-distance">{distance} km away</span>}</div><h3><Link href={`/${category}/${currentId}`}>{item.title}</Link></h3><p>{item.subtitle}</p><div className="explorer-card-footer"><Link className="explorer-guide-link" href={`/${category}/${currentId}`}>Explore guide <span aria-hidden="true">↗</span></Link><div className="explorer-card-actions"><button type="button" aria-label={`${favorites.includes(currentId) ? 'Unsave' : 'Save'} ${item.title}`} aria-pressed={favorites.includes(currentId)} onClick={e => toggleFavorite(e, currentId)}><i className={`${favorites.includes(currentId) ? 'fas' : 'far'} fa-heart`} aria-hidden="true" /></button><button type="button" aria-label={`Share ${item.title}`} onClick={e => handleShare(e, item)}><i className="fas fa-arrow-up-from-bracket" aria-hidden="true" /></button></div></div></div>
+                </article>
+              </React.Fragment>;
+            })}
           </div>
         )}
-        <AnimatePresence mode="wait">
-          {viewMode !== 'map' && (
-            <motion.div className="fixed-top" style={{ scaleX: scrollYProgress, height: '4px', background: 'linear-gradient(90deg, #ff5722, #ff9f43)', transformOrigin: '0%', zIndex: 9999 }} />
-          )}
+        </div>
 
-          {viewMode === 'map' && !isCulture && (
-            <motion.div key="map" initial={{ opacity: 0, scale: 0.98 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0 }} className="map-wrapper-premium shadow-2xl position-relative">
-              {weather && (
-                <motion.div className={`weather-container-luxury ${showForecast ? 'expanded' : ''}`} onClick={() => setShowForecast(!showForecast)}>
-                  <div className="d-flex align-items-center gap-3">
-                    <div className="weather-main-icon"><i className={`fas ${weather.icon}`}></i></div>
-                    <div className="text-start">
-                      <div className="weather-temp-large text-white">{weather.temp}°C</div>
-                      <div className="weather-label text-white/60">Forecast</div>
-                    </div>
-                  </div>
-                </motion.div>
-              )}
-              <MapExplorer locations={filteredItems} category={category} userCoords={userCoords} />
-            </motion.div>
-          )}
-
-          {viewMode === 'timeline' && (
-            <motion.div key="timeline" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="timeline-wrapper">
-              <div className="timeline-track d-none d-md-block"><motion.div className="timeline-progress" style={{ scaleY }} /></div>
-              {filteredItems.map((item, index) => {
-                const isLeft = index % 2 === 0;
-                const dist = item.coordinates ? calculateDistance(item.coordinates.lat, item.coordinates.lng) : null;
-                const currentId = item.urlId || item.id;
-                return (
-                  <React.Fragment key={item.id}>
-                    {index > 0 && index % 3 === 0 && (
-                      <div className="row justify-content-center mb-5" data-aos="fade-up">
-                        <div className="col-lg-8"><NativeAd slot="4165467790" /></div>
-                      </div>
-                    )}
-                    <div className={`timeline-row d-flex w-100 mb-5 align-items-center ${isLeft ? 'flex-row' : 'flex-row-reverse'}`}>
-                      <div className="col-12 col-md-5">
-                        <motion.div className="luxury-card shadow-xl rounded-5 overflow-hidden" onMouseEnter={() => setHoveredIndex(index)} onMouseLeave={() => setHoveredIndex(null)}>
-                          <Image
-                            src={item.bannerImage || '/assets/images/placeholder.jpg'}
-                            // ✅ FIX: Use descriptive alt text, not empty string
-                            alt={`${item.title} - ${item.subtitle || category + ' in Maharashtra'}`}
-                            fill
-                            className={`object-fit-cover transition-all duration-1000 ${hoveredIndex === index ? 'scale-110' : ''}`}
-                          />
-                          <div className="card-overlay" />
-                          <div className="card-actions">
-                            <button onClick={(e) => toggleFavorite(e, currentId)} className={`action-btn ${favorites.includes(currentId) ? 'active' : ''}`}><i className="fas fa-heart"></i></button>
-                            {dist && <span className="dist-badge">{dist} km away</span>}
-                            <button onClick={(e) => handleShare(e, item)} className="action-btn"><i className="fas fa-share-alt"></i></button>
-                          </div>
-                          <div className="card-content text-white p-4">
-                            <h3 className="fw-bold h4 mb-1">{item.title}</h3>
-                            <div className={`hover-reveal-grid ${hoveredIndex === index ? 'show' : ''}`}>
-                              <div className="overflow-hidden">
-                                <p className="small mb-3 opacity-80 line-clamp-2">{item.subtitle}</p>
-                                <Link href={`/${category}/${currentId}`} className="btn-luxury-action">EXPLORE GUIDE</Link>
-                              </div>
-                            </div>
-                            <motion.div animate={{ width: hoveredIndex === index ? '100%' : '40px' }} className="h-1 bg-warning mt-3 rounded-full" />
-                          </div>
-                        </motion.div>
-                      </div>
-                      <div className="col-md-2 d-none d-md-flex justify-content-center">
-                        <div className="timeline-node"><div className="timeline-dot" /></div>
-                      </div>
-                      <div className="col-md-5"></div>
-                    </div>
-                  </React.Fragment>
-                );
-              })}
-            </motion.div>
-          )}
-
-          {viewMode === 'grid' && (
-            <motion.div key="grid" initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} className="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
-              {filteredItems.map((item, index) => (
-                <React.Fragment key={item.id}>
-                  {index > 0 && index % 3 === 0 && (
-                    <div className="col-12 mb-4" data-aos="fade-up"><NativeAd slot="4165467790" /></div>
-                  )}
-                  <div className="col">
-                    <div className="luxury-card rounded-5 overflow-hidden shadow-sm position-relative" style={{ height: '400px' }} onMouseEnter={() => setHoveredIndex(index)} onMouseLeave={() => setHoveredIndex(null)}>
-                      <Image
-                        src={item.bannerImage}
-                        alt={`${item.title} - ${item.subtitle || category + ' in Maharashtra'}`}
-                        fill
-                        className="object-fit-cover transition-transform duration-700"
-                        style={{ transform: hoveredIndex === index ? 'scale(1.1)' : 'scale(1)' }}
-                      />
-                      <div className="card-overlay" />
-                      <div className="card-content position-absolute bottom-0 w-100 p-4 text-white z-10">
-                        <h4 className="fw-bold h5 mb-1">{item.title}</h4>
-                        <div className={`hover-reveal-grid ${hoveredIndex === index ? 'show' : ''}`}>
-                          <div className="overflow-hidden">
-                            <p className="small opacity-75 mb-3 line-clamp-2">{item.subtitle}</p>
-                            <div className="d-flex gap-2">
-                              <Link href={`/${category}/${item.urlId || item.id}`} className="btn-luxury-action flex-grow-1">DETAILS</Link>
-                              <button onClick={(e) => handleShare(e, item)} className="action-btn"><i className="fas fa-share-alt"></i></button>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </React.Fragment>
-              ))}
-            </motion.div>
-          )}
-
-          {viewMode === 'list' && (
-            <motion.div key="list" initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0 }} className="d-flex flex-column gap-3">
-              {filteredItems.map((item, index) => {
-                const dist = item.coordinates ? calculateDistance(item.coordinates.lat, item.coordinates.lng) : null;
-                return (
-                  <React.Fragment key={item.id}>
-                    {index > 0 && index % 6 === 0 && (
-                      <div className="w-100 my-2" data-aos="fade-up"><NativeAd slot="4165467790" /></div>
-                    )}
-                    <motion.div whileHover={{ x: 10 }} className="list-card-premium d-flex align-items-center gap-3 p-2 bg-white rounded-4 shadow-sm border border-light">
-                      <div className="position-relative rounded-3 overflow-hidden shadow-sm" style={{ width: '110px', height: '75px', flexShrink: 0 }}>
-                        <Image
-                          src={item.bannerImage}
-                          alt={item.title}
-                          fill
-                          className="object-fit-cover"
-                        />
-                      </div>
-                      <div className="flex-grow-1 min-w-0 text-start">
-                        <div className="d-flex align-items-center gap-2 mb-1">
-                          <h6 className="mb-0 fw-bold text-dark text-truncate">{item.title}</h6>
-                          {dist && <span className="badge bg-light text-dark border small">{dist} km</span>}
-                        </div>
-                        <p className="text-muted small mb-0 line-clamp-1 opacity-75">{item.subtitle}</p>
-                      </div>
-                      <div className="pe-2">
-                        <Link href={`/${category}/${item.urlId || item.id}`} className="btn-view-premium">VIEW</Link>
-                      </div>
-                    </motion.div>
-                  </React.Fragment>
-                );
-              })}
-            </motion.div>
-          )}
-        </AnimatePresence>
       </section>
 
       {/* Styles kept exactly as original */}
@@ -393,6 +259,24 @@ export default function CategoryPageClient({ category, initialItems }: Props) {
         .hover-reveal-grid.show { grid-template-rows: 1fr; opacity: 1; margin-top: 12px; }
         .list-card-premium { border-left: 5px solid #ff5722 !important; transition: 0.3s; }
         .btn-view-premium { background: #111; color: #fff; border-radius: 100px; padding: 7px 18px; font-size: 0.7rem; font-weight: 800; text-decoration: none; display: flex; align-items: center; }
+        .category-editorial-intro { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(28px, 5vw, 72px); align-items: center; margin-bottom: clamp(36px, 5vw, 64px); padding: clamp(24px, 4vw, 52px); background: linear-gradient(120deg, #fff8ed, #fffdf9); border: 1px solid #ece2d4; border-radius: 24px; position: relative; }
+        .category-editorial-eyebrow { display: flex; align-items: center; gap: 10px; margin: 0 0 18px; color: #94502c; font-size: 0.7rem; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; }
+        .category-editorial-eyebrow > span { width: 24px; height: 2px; background: #c16a3c; flex-shrink: 0; }
+        .category-editorial-intro .category-editorial-title { margin: 0; padding: 0; text-align: left; color: #243d32; font-size: clamp(1.9rem, 3.4vw, 3rem); line-height: 1.15; font-weight: 700; letter-spacing: -0.04em; text-wrap: balance; }
+        .category-editorial-title > span { display: block; color: #a85530; }
+        .category-editorial-copy { min-width: 0; padding-left: clamp(24px, 3vw, 40px); border-left: 1px solid #e5d8c6; }
+        .category-editorial-label { margin: 0 0 12px; color: #283e33; font-size: 0.95rem; font-weight: 700; }
+        .category-editorial-description { margin: 0; color: #565e58; font-size: 1rem; line-height: 1.85; max-width: 65ch; }
+        .category-editorial-meta { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 24px; color: #5c6259; font-size: 0.75rem; font-weight: 600; }
+        .category-editorial-meta > span { display: inline-flex; align-items: center; gap: 8px; }
+        .category-editorial-meta i { color: #a85530; }
+        .timeline-wrapper { position: relative; }
+        @media (max-width: 767px) {
+          .category-editorial-intro { grid-template-columns: minmax(0, 1fr); gap: 24px; border-radius: 20px; }
+          .category-editorial-copy { padding: 24px 0 0; border-left: 0; border-top: 1px solid #e5d8c6; }
+          .category-editorial-description { font-size: 0.95rem; line-height: 1.75; }
+          .category-editorial-meta { gap: 12px 20px; margin-top: 20px; }
+        }
         .timeline-track { position: absolute; left: 50%; top: 0; bottom: 0; transform: translateX(-50%); width: 2px; background: #e9ecef; }
         .timeline-progress { width: 100%; height: 100%; background: #ff5722; transform-origin: top; }
         .timeline-dot { width: 22px; height: 22px; border-radius: 50%; background: white; border: 4px solid #ff5722; }

@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/12.jpg",
   "insideBannerImage": "/assets/images/religious/12/bannerimg.jpg",
   "color": "#d9c6a5",
-  "coordinates": { "lat": 19.3989, "lng": 74.8219 },
+  "coordinates": {
+    "lat": 19.3989,
+    "lng": 74.8219
+  },
   "overview": [
     "Shani Shingnapur, located in Ahmednagar district, is one of Maharashtra’s most mystical and unique religious sites. Dedicated to Lord Shani, the village is renowned for its faith-driven tradition where houses have no doors or locks — a testament to the villagers’ belief in Lord Shani’s protection.",
     "The open-air temple houses a large black stone symbolizing Lord Shani. Devotees from across India visit here to seek blessings for justice, protection, and prosperity."
@@ -27,17 +30,43 @@
     "image": "/images/religious/shani-shingnapur/map.jpg",
     "intro": "Situated near Ahmednagar, the temple is surrounded by serene rural landscapes and farmlands that reflect peace and devotion.",
     "details": [
-      { "icon": "fas fa-map-marker-alt", "label": "Location", "value": "Ahmednagar District, Maharashtra" },
-      { "icon": "fas fa-mountain", "label": "Elevation", "value": "558 m above sea level" },
-      { "icon": "fas fa-tree", "label": "Environment", "value": "Rural and peaceful" },
-      { "icon": "fas fa-water", "label": "Nearest River", "value": "Pravara River" },
-      { "icon": "fas fa-city", "label": "Nearest City", "value": "Ahmednagar (35 km)" }
+      {
+        "icon": "fas fa-map-marker-alt",
+        "label": "Location",
+        "value": "Ahmednagar District, Maharashtra"
+      },
+      {
+        "icon": "fas fa-mountain",
+        "label": "Elevation",
+        "value": "558 m above sea level"
+      },
+      {
+        "icon": "fas fa-tree",
+        "label": "Environment",
+        "value": "Rural and peaceful"
+      },
+      {
+        "icon": "fas fa-water",
+        "label": "Nearest River",
+        "value": "Pravara River"
+      },
+      {
+        "icon": "fas fa-city",
+        "label": "Nearest City",
+        "value": "Ahmednagar (35 km)"
+      }
     ],
     "climate": {
       "description": "The area experiences moderate weather, with cool winters and warm summers.",
       "seasons": [
-        { "icon": "fas fa-sun", "text": "Best visited between October and February" },
-        { "icon": "fas fa-cloud-sun", "text": "Avoid peak summer afternoons" }
+        {
+          "icon": "fas fa-sun",
+          "text": "Best visited between October and February"
+        },
+        {
+          "icon": "fas fa-cloud-sun",
+          "text": "Avoid peak summer afternoons"
+        }
       ]
     },
     "conclusion": "The temple’s divine aura and the villagers’ unwavering faith make Shani Shingnapur one of the most spiritually charged destinations in Maharashtra."
@@ -89,17 +118,6 @@
       "value": "Religious Spot"
     }
   ],
-  "marineLife": {
-    "intro": "Though not a coastal location, the temple’s essence lies in its spiritual energy and the simplicity of rural life.",
-    "items": [
-      { "icon": "fas fa-hands-helping", "title": "Faith & Trust", "description": "A society built purely on trust and belief in divine justice." },
-      { "icon": "fas fa-heart", "title": "Devotion", "description": "Unwavering faith of villagers has made this site a symbol of spiritual purity." }
-    ],
-    "conclusion": [
-      "The open-air temple design symbolizes transparency and faith.",
-      "Visitors leave inspired by the harmony between spirituality and community life."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-car",
@@ -126,8 +144,36 @@
     }
   ],
   "bookingTips": [
-    { "icon": "fas fa-calendar-check", "description": "Visit on Saturdays or Amavasya for special rituals and large gatherings." },
-    { "icon": "fas fa-water-bottle", "description": "Carry water and an umbrella during summer visits." },
-    { "icon": "fas fa-user-shield", "description": "Dress modestly and follow temple traditions respectfully." }
-  ]
+    {
+      "icon": "fas fa-calendar-check",
+      "description": "Visit on Saturdays or Amavasya for special rituals and large gatherings."
+    },
+    {
+      "icon": "fas fa-water-bottle",
+      "description": "Carry water and an umbrella during summer visits."
+    },
+    {
+      "icon": "fas fa-user-shield",
+      "description": "Dress modestly and follow temple traditions respectfully."
+    }
+  ],
+  "ecology": {
+    "intro": "Though not a coastal location, the temple’s essence lies in its spiritual energy and the simplicity of rural life.",
+    "items": [
+      {
+        "icon": "fas fa-hands-helping",
+        "title": "Faith & Trust",
+        "description": "A society built purely on trust and belief in divine justice."
+      },
+      {
+        "icon": "fas fa-heart",
+        "title": "Devotion",
+        "description": "Unwavering faith of villagers has made this site a symbol of spiritual purity."
+      }
+    ],
+    "conclusion": [
+      "The open-air temple design symbolizes transparency and faith.",
+      "Visitors leave inspired by the harmony between spirituality and community life."
+    ]
+  }
 }

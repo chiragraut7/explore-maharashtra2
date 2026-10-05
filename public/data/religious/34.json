@@ -124,25 +124,6 @@
       "value": "Nearby Shrine"
     }
   ],
-  "marineLife": {
-    "intro": "Alandi’s spiritual setting by the Indrayani River nurtures a calm river ecosystem.",
-    "items": [
-      {
-        "icon": "fa-solid fa-fish",
-        "title": "River Species",
-        "description": "The Indrayani supports freshwater fish and aquatic plants, adding to its serenity."
-      },
-      {
-        "icon": "fa-solid fa-droplet",
-        "title": "Eco Conservation",
-        "description": "Local volunteers and devotees often organize cleanliness drives to protect the holy river."
-      }
-    ],
-    "conclusion": [
-      "The Indrayani’s gentle flow mirrors the peaceful teachings of Saint Dnyaneshwar.",
-      "Its sacred waters symbolize purity and devotion."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-train",
@@ -188,5 +169,24 @@
       "icon": "fa-solid fa-book",
       "description": "Participate in morning Bhajans or read excerpts from Dnyaneshwari for spiritual upliftment."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Alandi’s spiritual setting by the Indrayani River nurtures a calm river ecosystem.",
+    "items": [
+      {
+        "icon": "fa-solid fa-fish",
+        "title": "River Species",
+        "description": "The Indrayani supports freshwater fish and aquatic plants, adding to its serenity."
+      },
+      {
+        "icon": "fa-solid fa-droplet",
+        "title": "Eco Conservation",
+        "description": "Local volunteers and devotees often organize cleanliness drives to protect the holy river."
+      }
+    ],
+    "conclusion": [
+      "The Indrayani’s gentle flow mirrors the peaceful teachings of Saint Dnyaneshwar.",
+      "Its sacred waters symbolize purity and devotion."
+    ]
+  }
 }

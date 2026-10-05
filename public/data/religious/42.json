@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/42.jpg",
   "insideBannerImage": "/assets/images/religious/42/bannerimg.jpg",
   "color": "#8B0000",
-  "coordinates": { "lat": 16.6853, "lng": 74.6044 },
+  "coordinates": {
+    "lat": 16.6853,
+    "lng": 74.6044
+  },
   "overview": [
     "Narsobachi Wadi, located near Sangli in Maharashtra, is a revered pilgrimage site dedicated to Shri Nrusinha Saraswati, an incarnation of Lord Dattatreya.",
     "It is believed that Shri Nrusinha Saraswati lived here for 12 years, performing miracles and guiding his disciples. The temple, situated on the confluence of the Krishna and Panchganga rivers, radiates divine peace and spiritual energy.",
@@ -116,25 +119,6 @@
       "value": "Sacred River Ghat"
     }
   ],
-  "marineLife": {
-    "intro": "Being a riverside pilgrimage, Narsobachi Wadi holds natural and spiritual significance rather than marine life.",
-    "items": [
-      {
-        "icon": "fas fa-hands-helping",
-        "title": "Spiritual Healing",
-        "description": "The peaceful atmosphere and sacred rituals offer inner healing and calm."
-      },
-      {
-        "icon": "fas fa-dove",
-        "title": "Symbol of Peace",
-        "description": "The confluence of rivers represents harmony between nature and divinity."
-      }
-    ],
-    "conclusion": [
-      "Narsobachi Wadi offers a divine blend of spirituality and nature.",
-      "It remains one of the most sacred Datta pilgrimage centers in Maharashtra."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-train",
@@ -173,5 +157,23 @@
       "icon": "fas fa-hands-praying",
       "description": "Maintain silence and devotion inside temple premises."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fas fa-hands-helping",
+        "title": "Spiritual Healing",
+        "description": "The peaceful atmosphere and sacred rituals offer inner healing and calm."
+      },
+      {
+        "icon": "fas fa-dove",
+        "title": "Symbol of Peace",
+        "description": "The confluence of rivers represents harmony between nature and divinity."
+      }
+    ],
+    "conclusion": [
+      "Narsobachi Wadi offers a divine blend of spirituality and nature.",
+      "It remains one of the most sacred Datta pilgrimage centers in Maharashtra."
+    ]
+  }
 }

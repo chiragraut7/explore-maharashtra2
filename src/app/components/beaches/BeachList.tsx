@@ -1,6 +1,6 @@
 'use client'
 
-import React, { useEffect, useState } from 'react'
+import React from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
 import { motion, useScroll, useTransform } from 'framer-motion'
@@ -10,8 +10,8 @@ import ParallaxBanner from '../commonComponents/ParallaxBanner'
 import Translator from '../commonComponents/Translator'
 import { useLanguage } from '../context/LanguageContext'
 
-const BeachList: React.FC = () => {
-  const [beaches, setBeaches] = useState<any[]>([])
+const BeachList = ({ initialItems = [] }: { initialItems?: any[] }) => {
+  const beaches = initialItems
   const { language } = useLanguage()
   const { scrollYProgress } = useScroll()
 
@@ -19,18 +19,6 @@ const BeachList: React.FC = () => {
   const yImage = useTransform(scrollYProgress, [0, 1], [0, -100])
   const yText = useTransform(scrollYProgress, [0, 1], [0, 50])
 
-  useEffect(() => {
-    const fetchBeaches = async () => {
-      try {
-        const res = await fetch('/api/beaches')
-        const json = await res.json()
-        if (json.success) setBeaches(json.data.slice(0, 5))
-      } catch (err) {
-        console.error('Failed to fetch beaches', err)
-      }
-    }
-    fetchBeaches()
-  }, [])
 
   const generateSlug = (id?: string) =>
     (id || '').toLowerCase().replace(/\s+/g, '-').replace(/[^\w-]+/g, '')

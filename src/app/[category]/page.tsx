@@ -1,3 +1,4 @@
+import { notFound } from "next/navigation";
 // src/app/[category]/page.tsx
 // ✅ FIX: Converted from 'use client' + useEffect fetch → Server Component with generateStaticParams
 // This makes Google crawl real content instead of an empty shell.
@@ -21,6 +22,7 @@ export async function generateMetadata({
   params: Promise<{ category: string }>;
 }): Promise<Metadata> {
   const { category } = await params;
+  if (!VALID_CATEGORIES.includes(category)) notFound();
   const title = category.charAt(0).toUpperCase() + category.slice(1);
 
   const descriptions: Record<string, string> = {
@@ -36,12 +38,12 @@ export async function generateMetadata({
     title: `${title} of Maharashtra | Ultimate Heritage & Travel Guide`,
     description: descriptions[category] || `Explore the best ${category} across Maharashtra.`,
     alternates: {
-      canonical: `https://goexploremaharashtra.in/${category}`,
+      canonical: `https://www.goexploremaharashtra.in/${category}`,
     },
     openGraph: {
       title: `${title} - GoExploreMaharashtra`,
       description: descriptions[category] || `Hand-crafted guides for ${category} in Maharashtra.`,
-      url: `https://goexploremaharashtra.in/${category}`,
+      url: `https://www.goexploremaharashtra.in/${category}`,
       siteName: 'GoExploreMaharashtra',
       images: [
         {
@@ -64,7 +66,8 @@ export default async function CategoryPage({
   params: Promise<{ category: string }>;
 }) {
   const { category } = await params;
+  if (!VALID_CATEGORIES.includes(category)) notFound();
   const items = await getCategoryItems(category);
 
-  return <CategoryPageClient category={category} initialItems={items} />;
+  return <CategoryPageClient key={category} category={category} initialItems={items} />;
 }

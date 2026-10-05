@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/05.jpg",
   "insideBannerImage": "/assets/images/religious/05/bannerimg.jpg",
   "color": "#c9b9a6",
-  "coordinates": { "lat": 19.9325, "lng": 73.5308 },
+  "coordinates": {
+    "lat": 19.9325,
+    "lng": 73.5308
+  },
   "overview": [
     "Trimbakeshwar Temple, located near Nashik, is one of the holiest shrines dedicated to Lord Shiva and one of the twelve Jyotirlingas in India.",
     "Nestled at the foothills of the Brahmagiri range, the temple is also the origin of the sacred Godavari River, known as the Ganga of the South. The temple’s unique Shiva Lingam represents Lord Brahma, Vishnu, and Mahesh — symbolizing the trinity of divine forces."
@@ -27,17 +30,43 @@
     "image": "/images/religious/trimbakeshwar/map.jpg",
     "intro": "Situated at the base of Brahmagiri Hills, Trimbakeshwar is surrounded by lush green forests and scenic mountain terrain.",
     "details": [
-      { "icon": "fas fa-map-marker-alt", "label": "Location", "value": "Nashik District, Maharashtra" },
-      { "icon": "fas fa-mountain", "label": "Elevation", "value": "732 m above sea level" },
-      { "icon": "fas fa-tree", "label": "Terrain", "value": "Hilly and forested" },
-      { "icon": "fas fa-tint", "label": "River Origin", "value": "Godavari River" },
-      { "icon": "fas fa-city", "label": "Nearest City", "value": "Nashik (28 km)" }
+      {
+        "icon": "fas fa-map-marker-alt",
+        "label": "Location",
+        "value": "Nashik District, Maharashtra"
+      },
+      {
+        "icon": "fas fa-mountain",
+        "label": "Elevation",
+        "value": "732 m above sea level"
+      },
+      {
+        "icon": "fas fa-tree",
+        "label": "Terrain",
+        "value": "Hilly and forested"
+      },
+      {
+        "icon": "fas fa-tint",
+        "label": "River Origin",
+        "value": "Godavari River"
+      },
+      {
+        "icon": "fas fa-city",
+        "label": "Nearest City",
+        "value": "Nashik (28 km)"
+      }
     ],
     "climate": {
       "description": "Trimbakeshwar experiences pleasant weather throughout the year, ideal for temple visits and pilgrimages.",
       "seasons": [
-        { "icon": "fas fa-sun", "text": "Best time to visit: October to March" },
-        { "icon": "fas fa-cloud-showers-heavy", "text": "Avoid heavy rains during monsoon (June–September)" }
+        {
+          "icon": "fas fa-sun",
+          "text": "Best time to visit: October to March"
+        },
+        {
+          "icon": "fas fa-cloud-showers-heavy",
+          "text": "Avoid heavy rains during monsoon (June–September)"
+        }
       ]
     },
     "conclusion": "The spiritual and natural aura of Trimbakeshwar makes it a must-visit for seekers of divine energy and peace."
@@ -89,17 +118,6 @@
       "value": "Religious Area"
     }
   ],
-  "marineLife": {
-    "intro": "Though not coastal, the divine flow of the Godavari River gives Trimbakeshwar a sacred aquatic significance.",
-    "items": [
-      { "icon": "fas fa-tint", "title": "Godavari River", "description": "Regarded as a purifying and life-giving force in Hindu mythology." },
-      { "icon": "fas fa-water", "title": "Holy Rituals", "description": "Several important Hindu ceremonies are performed on the riverbanks." }
-    ],
-    "conclusion": [
-      "The sacred connection between water and divinity is evident throughout Trimbakeshwar.",
-      "The temple’s tranquil setting enhances its spiritual energy."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-car",
@@ -126,8 +144,36 @@
     }
   ],
   "bookingTips": [
-    { "icon": "fas fa-calendar-alt", "description": "Visit during Maha Shivratri or Shravan month for major celebrations." },
-    { "icon": "fas fa-clock", "description": "Temple opens from 5:30 AM to 9:00 PM; early morning is ideal for darshan." },
-    { "icon": "fas fa-water-bottle", "description": "Carry water and footwear for the Brahmagiri Hill trek." }
-  ]
+    {
+      "icon": "fas fa-calendar-alt",
+      "description": "Visit during Maha Shivratri or Shravan month for major celebrations."
+    },
+    {
+      "icon": "fas fa-clock",
+      "description": "Temple opens from 5:30 AM to 9:00 PM; early morning is ideal for darshan."
+    },
+    {
+      "icon": "fas fa-water-bottle",
+      "description": "Carry water and footwear for the Brahmagiri Hill trek."
+    }
+  ],
+  "ecology": {
+    "intro": "Though not coastal, the divine flow of the Godavari River gives Trimbakeshwar a sacred aquatic significance.",
+    "items": [
+      {
+        "icon": "fas fa-tint",
+        "title": "Godavari River",
+        "description": "Regarded as a purifying and life-giving force in Hindu mythology."
+      },
+      {
+        "icon": "fas fa-water",
+        "title": "Holy Rituals",
+        "description": "Several important Hindu ceremonies are performed on the riverbanks."
+      }
+    ],
+    "conclusion": [
+      "The sacred connection between water and divinity is evident throughout Trimbakeshwar.",
+      "The temple’s tranquil setting enhances its spiritual energy."
+    ]
+  }
 }

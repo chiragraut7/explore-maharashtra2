@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/nature/24.jpg",
   "insideBannerImage": "/assets/images/nature/24/bannerimg.jpg",
   "color": "#2e7d32",
-  "coordinates": { "lat": 21.6558, "lng": 79.2242 },
+  "coordinates": {
+    "lat": 21.6558,
+    "lng": 79.2242
+  },
   "overview": [
     "Pench National Park, straddling the borders of Maharashtra and Madhya Pradesh, is one of India's premier tiger reserves. It is renowned for its dense teak forests, rich biodiversity, and as the setting that inspired Rudyard Kipling’s ‘The Jungle Book’.",
     "Covering an area of about 758 square kilometers, the Pench Tiger Reserve offers visitors an unforgettable experience of wildlife, adventure, and serenity in nature."
@@ -115,25 +118,6 @@
       "value": "Best seen during post-monsoon."
     }
   ],
-  "marineLife": {
-    "intro": "Although Pench is a terrestrial forest, its lakes and rivers support diverse aquatic and amphibian life.",
-    "items": [
-      {
-        "icon": "fas fa-fish",
-        "title": "Aquatic Fauna",
-        "description": "The Pench River hosts several freshwater fish species and supports a balanced ecosystem."
-      },
-      {
-        "icon": "fas fa-frog",
-        "title": "Amphibians and Reptiles",
-        "description": "The park shelters pythons, cobras, lizards, and a variety of frogs that thrive during the monsoon."
-      }
-    ],
-    "conclusion": [
-      "Pench’s ecology thrives on the harmonious balance of forest and water systems.",
-      "Visitors can explore both forest and aquatic life on a single trip."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-plane",
@@ -180,5 +164,24 @@
       "icon": "fas fa-bed",
       "description": "Stay near Sillari or Khursapar gates for best safari access."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Although Pench is a terrestrial forest, its lakes and rivers support diverse aquatic and amphibian life.",
+    "items": [
+      {
+        "icon": "fas fa-fish",
+        "title": "Aquatic Fauna",
+        "description": "The Pench River hosts several freshwater fish species and supports a balanced ecosystem."
+      },
+      {
+        "icon": "fas fa-frog",
+        "title": "Amphibians and Reptiles",
+        "description": "The park shelters pythons, cobras, lizards, and a variety of frogs that thrive during the monsoon."
+      }
+    ],
+    "conclusion": [
+      "Pench’s ecology thrives on the harmonious balance of forest and water systems.",
+      "Visitors can explore both forest and aquatic life on a single trip."
+    ]
+  }
 }

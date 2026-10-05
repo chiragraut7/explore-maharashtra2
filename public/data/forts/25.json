@@ -4,9 +4,12 @@
   "title": "Tung Fort (Kathingad)",
   "subtitle": "The Needle-Shaped Fort Overlooking Pawna Lake",
   "bannerImage": "/assets/images/forts/25.png",
-  "insideBannerImage": "/assets/images/forts/25/bannerimg.jpg", 
+  "insideBannerImage": "/assets/images/forts/25/bannerimg.jpg",
   "color": "#6b4f3f",
-  "coordinates": { "lat": 18.6564, "lng": 73.4406 },
+  "coordinates": {
+    "lat": 18.6564,
+    "lng": 73.4406
+  },
   "overview": [
     "Tung Fort, also known as Kathingad, is a stunning conical hill fort located near Pawna Lake in Maharashtra. Its name 'Kathingad' literally means 'difficult fort,' owing to its steep and narrow ascent.",
     "Built during the Adil Shahi dynasty, Tung later came under the control of the Marathas. Despite its small size, it served as a watchtower fort due to its commanding view of the surrounding valleys and nearby forts like Lohagad, Tikona, and Visapur."
@@ -115,25 +118,6 @@
       "value": "Religious Spot"
     }
   ],
-  "marineLife": {
-    "intro": "Tung Fort has no marine life, but its natural surroundings are rich in flora and fauna typical of the Western Ghats.",
-    "items": [
-      {
-        "icon": "fa-solid fa-leaf",
-        "title": "Western Ghats Biodiversity",
-        "description": "Home to several bird species and monsoon flora that thrive around Pawna Lake."
-      },
-      {
-        "icon": "fa-solid fa-fish",
-        "title": "Pawna Lake Ecosystem",
-        "description": "The lake below supports freshwater fish and attracts migratory birds."
-      }
-    ],
-    "conclusion": [
-      "The eco-diversity around Tung enhances its charm for nature lovers and photographers.",
-      "Visitors can enjoy both adventure and serenity in one place."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-train",
@@ -172,5 +156,23 @@
       "icon": "fa-solid fa-umbrella",
       "description": "Carry rain gear during monsoon; trail becomes slippery."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fa-solid fa-leaf",
+        "title": "Western Ghats Biodiversity",
+        "description": "Home to several bird species and monsoon flora that thrive around Pawna Lake."
+      },
+      {
+        "icon": "fa-solid fa-fish",
+        "title": "Pawna Lake Ecosystem",
+        "description": "The lake below supports freshwater fish and attracts migratory birds."
+      }
+    ],
+    "conclusion": [
+      "The eco-diversity around Tung enhances its charm for nature lovers and photographers.",
+      "Visitors can enjoy both adventure and serenity in one place."
+    ]
+  }
 }

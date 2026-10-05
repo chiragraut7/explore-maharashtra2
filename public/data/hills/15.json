@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/hills/15.jpg",
   "insideBannerImage": "/assets/images/hills/15/bannerimg.jpg",
   "color": "#1a4c36",
-  "coordinates": {"lat": 21.8833, "lng": 74.4667},
+  "coordinates": {
+    "lat": 21.8833,
+    "lng": 74.4667
+  },
   "overview": [
     "Toranmal is a tranquil hill station nestled in the Satpura ranges of Nandurbar district, Maharashtra.",
     "Surrounded by lush forests, serene lakes, and ancient temples, it is one of the lesser-known yet most beautiful hill destinations in the state.",
@@ -133,25 +136,6 @@
       "value": "Religious site"
     }
   ],
-  "marineLife": {
-    "intro": "Being a hill station, Toranmal doesn’t have marine life, but it hosts a variety of freshwater fish species in Yashavant Lake.",
-    "items": [
-      {
-        "icon": "fa-solid fa-fish",
-        "title": "Freshwater Fish",
-        "description": "Several species inhabit Yashavant Lake, adding to its natural ecosystem."
-      },
-      {
-        "icon": "fa-solid fa-leaf",
-        "title": "Flora & Fauna",
-        "description": "The surrounding forests are rich in medicinal plants and wildlife."
-      }
-    ],
-    "conclusion": [
-      "The biodiversity of Toranmal’s surroundings enhances its natural beauty.",
-      "It remains one of the least commercialized ecological zones in Maharashtra."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-train",
@@ -208,5 +192,23 @@
       "icon": "fa-solid fa-camera",
       "description": "Carry a camera — the misty mornings and lake reflections are mesmerizing."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fa-solid fa-fish",
+        "title": "Freshwater Fish",
+        "description": "Several species inhabit Yashavant Lake, adding to its natural ecosystem."
+      },
+      {
+        "icon": "fa-solid fa-leaf",
+        "title": "Flora & Fauna",
+        "description": "The surrounding forests are rich in medicinal plants and wildlife."
+      }
+    ],
+    "conclusion": [
+      "The biodiversity of Toranmal’s surroundings enhances its natural beauty.",
+      "It remains one of the least commercialized ecological zones in Maharashtra."
+    ]
+  }
 }

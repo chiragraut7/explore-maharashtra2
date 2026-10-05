@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/nature/23.jpg",
   "insideBannerImage": "/assets/images/nature/23/bannerimg.jpg",
   "color": "#4caf50",
-  "coordinates": { "lat": 18.9850, "lng": 73.2678 },
+  "coordinates": {
+    "lat": 18.985,
+    "lng": 73.2678
+  },
   "overview": [
     "Matheran, meaning ‘Forest on the Forehead’, is a serene hill station located near Mumbai and Pune. It’s one of the few places in India where vehicles are banned, making it a pollution-free natural haven.",
     "Famous for its red soil paths, viewpoints, dense forest cover, and toy train, Matheran offers peace and stunning panoramic views of the Western Ghats.",
@@ -116,25 +119,6 @@
       "value": "Sunrise and valley views"
     }
   ],
-  "marineLife": {
-    "intro": "Being a hill forest, Matheran doesn’t have marine life but hosts diverse flora and fauna.",
-    "items": [
-      {
-        "icon": "fa-solid fa-paw",
-        "title": "Wildlife",
-        "description": "Home to bonnet macaques, Malabar giant squirrels, and various bird species."
-      },
-      {
-        "icon": "fa-solid fa-leaf",
-        "title": "Flora",
-        "description": "Rich in evergreen species, creepers, and medicinal plants."
-      }
-    ],
-    "conclusion": [
-      "The biodiversity here makes it an important ecological hotspot of Maharashtra.",
-      "Ideal for eco-tourism and nature photography."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-train",
@@ -173,5 +157,23 @@
       "icon": "fa-solid fa-shoe-prints",
       "description": "Wear comfortable footwear as all sightseeing involves walking."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fa-solid fa-paw",
+        "title": "Wildlife",
+        "description": "Home to bonnet macaques, Malabar giant squirrels, and various bird species."
+      },
+      {
+        "icon": "fa-solid fa-leaf",
+        "title": "Flora",
+        "description": "Rich in evergreen species, creepers, and medicinal plants."
+      }
+    ],
+    "conclusion": [
+      "The biodiversity here makes it an important ecological hotspot of Maharashtra.",
+      "Ideal for eco-tourism and nature photography."
+    ]
+  }
 }

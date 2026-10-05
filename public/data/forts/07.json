@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/forts/07.jpg",
   "insideBannerImage": "/assets/images/forts/07/bannerimg.jpg",
   "color": "#166534",
-  "coordinates": { "lat": 18.8286, "lng": 73.3953 },
+  "coordinates": {
+    "lat": 18.8286,
+    "lng": 73.3953
+  },
   "overview": [
     "Rajmachi Fort, located near Lonavala in the Sahyadri mountain ranges, is a popular trekking and historical destination in Maharashtra. The fort comprises two fortified peaks — Shrivardhan and Manaranjan — built to protect the Bor Ghat trade route between Mumbai and Pune.",
     "Surrounded by lush greenery, waterfalls, and ancient caves, Rajmachi offers a perfect mix of adventure, nature, and history. It is especially popular during the monsoon season for its misty hills and scenic beauty."
@@ -118,25 +121,6 @@
       "value": "Historic Site"
     }
   ],
-  "marineLife": {
-    "intro": "Although not located by the sea, Rajmachi’s ecosystem includes rich forest biodiversity with birds, insects, and flora typical of the Western Ghats.",
-    "items": [
-      {
-        "icon": "fa-solid fa-leaf",
-        "title": "Flora",
-        "description": "Dense green cover of teak, bamboo, and wildflowers during the monsoon."
-      },
-      {
-        "icon": "fa-solid fa-dove",
-        "title": "Fauna",
-        "description": "Home to birds like bulbuls, hornbills, and butterflies, along with small reptiles."
-      }
-    ],
-    "conclusion": [
-      "Rajmachi’s biodiversity adds to its natural charm.",
-      "The monsoon season brings out its full ecological richness."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-car",
@@ -183,5 +167,24 @@
       "icon": "fa-solid fa-campground",
       "description": "Pre-book local homestays or camping spots during weekends."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Although not located by the sea, Rajmachi’s ecosystem includes rich forest biodiversity with birds, insects, and flora typical of the Western Ghats.",
+    "items": [
+      {
+        "icon": "fa-solid fa-leaf",
+        "title": "Flora",
+        "description": "Dense green cover of teak, bamboo, and wildflowers during the monsoon."
+      },
+      {
+        "icon": "fa-solid fa-dove",
+        "title": "Fauna",
+        "description": "Home to birds like bulbuls, hornbills, and butterflies, along with small reptiles."
+      }
+    ],
+    "conclusion": [
+      "Rajmachi’s biodiversity adds to its natural charm.",
+      "The monsoon season brings out its full ecological richness."
+    ]
+  }
 }

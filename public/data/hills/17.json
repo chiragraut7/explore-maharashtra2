@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/hills/17.jpg",
   "insideBannerImage": "/assets/images/hills/17/bannerimg.jpg",
   "color": "#33691e",
-  "coordinates": {"lat": 19.3400, "lng": 73.7700},
+  "coordinates": {
+    "lat": 19.34,
+    "lng": 73.77
+  },
   "overview": [
     "Malshej Ghat, nestled in the Western Ghats of Maharashtra, is a mountain pass and hill station renowned for its misty valleys, roaring waterfalls, and rich flora and fauna.",
     "Located in the Pune district, it stands at an altitude of 700 meters and is surrounded by rugged hills that come alive with vibrant greenery during the monsoon season.",
@@ -33,11 +36,31 @@
     "image": "/assets/images/hills/17/info2.jpg",
     "intro": "Malshej Ghat is situated on the Kalyan–Ahmednagar Road (NH 61), about 130 km from Mumbai and 120 km from Pune. It lies in the Western Ghats at around 700 meters above sea level.",
     "details": [
-      { "icon": "fa-solid fa-location-dot", "label": "Location", "value": "Pune District, Maharashtra" },
-      { "icon": "fa-solid fa-mountain", "label": "Altitude", "value": "700 meters" },
-      { "icon": "fa-solid fa-tree", "label": "Region", "value": "Sahyadri Ranges (Western Ghats)" },
-      { "icon": "fa-solid fa-temperature-low", "label": "Average Temperature", "value": "12°C - 30°C" },
-      { "icon": "fa-solid fa-cloud-rain", "label": "Annual Rainfall", "value": "3,000 mm (approx.)" }
+      {
+        "icon": "fa-solid fa-location-dot",
+        "label": "Location",
+        "value": "Pune District, Maharashtra"
+      },
+      {
+        "icon": "fa-solid fa-mountain",
+        "label": "Altitude",
+        "value": "700 meters"
+      },
+      {
+        "icon": "fa-solid fa-tree",
+        "label": "Region",
+        "value": "Sahyadri Ranges (Western Ghats)"
+      },
+      {
+        "icon": "fa-solid fa-temperature-low",
+        "label": "Average Temperature",
+        "value": "12°C - 30°C"
+      },
+      {
+        "icon": "fa-solid fa-cloud-rain",
+        "label": "Annual Rainfall",
+        "value": "3,000 mm (approx.)"
+      }
     ],
     "climate": {
       "description": "Malshej Ghat has a pleasant and cool climate year-round, with misty monsoons being its most beautiful phase.",
@@ -117,25 +140,6 @@
       "value": "Mythological site"
     }
   ],
-  "marineLife": {
-    "intro": "As a high-altitude mountain region, Malshej Ghat doesn’t have marine life but boasts incredible biodiversity and forest species.",
-    "items": [
-      {
-        "icon": "fa-solid fa-leaf",
-        "title": "Flora",
-        "description": "Dense forests filled with teak, wildflowers, ferns, and moss-covered rocks."
-      },
-      {
-        "icon": "fa-solid fa-paw",
-        "title": "Fauna",
-        "description": "Home to leopards, peacocks, monkeys, and various species of migratory birds."
-      }
-    ],
-    "conclusion": [
-      "Malshej Ghat is a biodiversity hotspot, especially during monsoon.",
-      "Perfect for eco-tourism and photography lovers."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-train",
@@ -197,5 +201,23 @@
       "icon": "fa-solid fa-car",
       "description": "Carry rain gear, wear good shoes, and drive carefully — roads get slippery in rain."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fa-solid fa-leaf",
+        "title": "Flora",
+        "description": "Dense forests filled with teak, wildflowers, ferns, and moss-covered rocks."
+      },
+      {
+        "icon": "fa-solid fa-paw",
+        "title": "Fauna",
+        "description": "Home to leopards, peacocks, monkeys, and various species of migratory birds."
+      }
+    ],
+    "conclusion": [
+      "Malshej Ghat is a biodiversity hotspot, especially during monsoon.",
+      "Perfect for eco-tourism and photography lovers."
+    ]
+  }
 }

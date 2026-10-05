@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/hills/03.jpg",
   "insideBannerImage": "/assets/images/hills/03/bannerimg.jpg",
   "color": "#2e7d32",
-  "coordinates": {"lat": 18.7481, "lng": 73.4072},
+  "coordinates": {
+    "lat": 18.7481,
+    "lng": 73.4072
+  },
   "overview": [
     "Lonavala, located between Mumbai and Pune, is one of Maharashtra’s most visited hill stations. Known for its lush green valleys, stunning waterfalls, ancient caves, and pleasant climate, it is rightly called the 'Jewel of the Sahyadris.'",
     "Perched at an altitude of 624 meters, Lonavala transforms into a paradise during the monsoon when mist covers the hills, and streams gush through the dense forests."
@@ -32,11 +35,31 @@
     "image": "/assets/images/hills/03/info2.jpg",
     "intro": "Situated in the Western Ghats of Maharashtra, Lonavala is surrounded by hills, valleys, and dams. It lies 64 km from Pune and 96 km from Mumbai.",
     "details": [
-      { "icon": "fa-solid fa-location-dot", "label": "Location", "value": "Pune District, Maharashtra" },
-      { "icon": "fa-solid fa-mountain", "label": "Altitude", "value": "624 meters above sea level" },
-      { "icon": "fa-solid fa-tree", "label": "Region", "value": "Western Ghats (Sahyadri Ranges)" },
-      { "icon": "fa-solid fa-temperature-low", "label": "Average Temperature", "value": "12°C - 30°C" },
-      { "icon": "fa-solid fa-cloud-rain", "label": "Annual Rainfall", "value": "4000 mm (approx.)" }
+      {
+        "icon": "fa-solid fa-location-dot",
+        "label": "Location",
+        "value": "Pune District, Maharashtra"
+      },
+      {
+        "icon": "fa-solid fa-mountain",
+        "label": "Altitude",
+        "value": "624 meters above sea level"
+      },
+      {
+        "icon": "fa-solid fa-tree",
+        "label": "Region",
+        "value": "Western Ghats (Sahyadri Ranges)"
+      },
+      {
+        "icon": "fa-solid fa-temperature-low",
+        "label": "Average Temperature",
+        "value": "12°C - 30°C"
+      },
+      {
+        "icon": "fa-solid fa-cloud-rain",
+        "label": "Annual Rainfall",
+        "value": "4000 mm (approx.)"
+      }
     ],
     "climate": {
       "description": "Lonavala has a tropical monsoon climate with heavy rainfall and cool breezes, making it a year-round destination.",
@@ -116,24 +139,6 @@
       "value": "Scenic viewpoint"
     }
   ],
-  "marineLife": {
-    "intro": "Lonavala does not have marine life due to its inland location, but it is home to rich flora and fauna within its dense forests and valleys.",
-    "items": [
-      {
-        "icon": "fa-solid fa-leaf",
-        "title": "Flora",
-        "description": "The area is abundant in dense forests, ferns, and flowering plants, especially during the monsoon."
-      },
-      {
-        "icon": "fa-solid fa-paw",
-        "title": "Fauna",
-        "description": "Wildlife such as monkeys, deer, peacocks, and various bird species inhabit the region."
-      }
-    ],
-    "conclusion": [
-      "Lonavala’s natural diversity makes it ideal for eco-tourism and nature photography."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-train",
@@ -195,5 +200,22 @@
       "icon": "fa-solid fa-car",
       "description": "Carry rain gear and drive cautiously during the monsoon due to slippery roads."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fa-solid fa-leaf",
+        "title": "Flora",
+        "description": "The area is abundant in dense forests, ferns, and flowering plants, especially during the monsoon."
+      },
+      {
+        "icon": "fa-solid fa-paw",
+        "title": "Fauna",
+        "description": "Wildlife such as monkeys, deer, peacocks, and various bird species inhabit the region."
+      }
+    ],
+    "conclusion": [
+      "Lonavala’s natural diversity makes it ideal for eco-tourism and nature photography."
+    ]
+  }
 }

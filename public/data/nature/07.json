@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/nature/07.png",
   "insideBannerImage": "/assets/images/nature/07/bannerimg.jpg",
   "color": "#3c8d40",
-  "coordinates": { "lat": 19.3400, "lng": 73.7700 },
+  "coordinates": {
+    "lat": 19.34,
+    "lng": 73.77
+  },
   "overview": [
     "Malshej Ghat, nestled in the Western Ghats of Maharashtra, is a stunning mountain pass known for its misty peaks, lush valleys, and enchanting waterfalls. Located near Junnar in Pune district, it is one of the most scenic getaways for nature lovers and trekkers alike.",
     "During the monsoon, Malshej transforms into a paradise with cascading waterfalls, cool breezes, and a blanket of green that makes it an unforgettable experience."
@@ -115,25 +118,6 @@
       "value": "One of Maharashtra’s most historic forts."
     }
   ],
-  "marineLife": {
-    "intro": "Though Malshej is a highland region, its water bodies support vibrant birdlife and local fauna.",
-    "items": [
-      {
-        "icon": "fas fa-dove",
-        "title": "Flamingos and Migratory Birds",
-        "description": "Pimpalgaon Lake attracts flamingos, storks, and herons during the rainy season."
-      },
-      {
-        "icon": "fas fa-frog",
-        "title": "Amphibians and Insects",
-        "description": "Monsoon brings life to frogs, crickets, and other small creatures that thrive in the wet climate."
-      }
-    ],
-    "conclusion": [
-      "Malshej Ghat’s natural ecosystem thrives with monsoon moisture.",
-      "Birdwatchers find it one of the best natural habitats in Western Maharashtra."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-train",
@@ -172,5 +156,24 @@
       "icon": "fas fa-camera",
       "description": "Carry waterproof covers for your electronics during monsoon."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Though Malshej is a highland region, its water bodies support vibrant birdlife and local fauna.",
+    "items": [
+      {
+        "icon": "fas fa-dove",
+        "title": "Flamingos and Migratory Birds",
+        "description": "Pimpalgaon Lake attracts flamingos, storks, and herons during the rainy season."
+      },
+      {
+        "icon": "fas fa-frog",
+        "title": "Amphibians and Insects",
+        "description": "Monsoon brings life to frogs, crickets, and other small creatures that thrive in the wet climate."
+      }
+    ],
+    "conclusion": [
+      "Malshej Ghat’s natural ecosystem thrives with monsoon moisture.",
+      "Birdwatchers find it one of the best natural habitats in Western Maharashtra."
+    ]
+  }
 }

@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/24.jpg",
   "insideBannerImage": "/assets/images/religious/24/bannerimg.jpg",
   "color": "#e07b39",
-  "coordinates": { "lat": 18.3333, "lng": 74.8333 },
+  "coordinates": {
+    "lat": 18.3333,
+    "lng": 74.8333
+  },
   "overview": [
     "Siddhivinayak Temple at Siddhatek, located on the banks of the Bhima River in Ahmednagar district, is the second temple in the Ashtavinayak pilgrimage circuit.",
     "It is believed that Lord Vishnu performed penance here to seek Lord Ganesha’s blessings before battling demons, earning this temple its name — Siddhivinayak, the Giver of Success.",
@@ -117,25 +120,6 @@
       "value": "Historical Site"
     }
   ],
-  "marineLife": {
-    "intro": "Being an inland shrine, Siddhatek does not have marine life, but its surroundings brim with divine calmness and rural biodiversity.",
-    "items": [
-      {
-        "icon": "fa-solid fa-dove",
-        "title": "Spiritual Vibration",
-        "description": "The temple radiates peace and contentment, enhancing the devotee’s focus and devotion."
-      },
-      {
-        "icon": "fa-solid fa-seedling",
-        "title": "Natural Harmony",
-        "description": "The riverside and surrounding farmlands create a refreshing spiritual environment."
-      }
-    ],
-    "conclusion": [
-      "Siddhatek’s sanctity and natural charm make it an integral part of Maharashtra’s Ashtavinayak circuit.",
-      "The temple unites spirituality and simplicity in perfect balance."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-plane",
@@ -174,5 +158,23 @@
       "icon": "fa-solid fa-utensils",
       "description": "Simple vegetarian meals and prasad are available near the temple complex."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fa-solid fa-dove",
+        "title": "Spiritual Vibration",
+        "description": "The temple radiates peace and contentment, enhancing the devotee’s focus and devotion."
+      },
+      {
+        "icon": "fa-solid fa-seedling",
+        "title": "Natural Harmony",
+        "description": "The riverside and surrounding farmlands create a refreshing spiritual environment."
+      }
+    ],
+    "conclusion": [
+      "Siddhatek’s sanctity and natural charm make it an integral part of Maharashtra’s Ashtavinayak circuit.",
+      "The temple unites spirituality and simplicity in perfect balance."
+    ]
+  }
 }

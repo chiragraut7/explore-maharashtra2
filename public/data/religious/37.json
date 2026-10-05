@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/37.jpg",
   "insideBannerImage": "/assets/images/religious/37/bannerimg.jpg",
   "color": "#9C27B0",
-  "coordinates": { "lat": 20.0075, "lng": 73.7919 },
+  "coordinates": {
+    "lat": 20.0075,
+    "lng": 73.7919
+  },
   "overview": [
     "The Kalaram Temple, located in Panchavati, Nashik, is one of the most revered temples dedicated to Lord Rama. Built in black stone, it derives its name 'Kalaram' meaning 'Black Rama' from the striking black idol of Lord Rama housed within.",
     "This temple holds immense spiritual and historical importance as it stands close to sites associated with Lord Rama’s exile described in the Ramayana. It was constructed in the 18th century by Sardar Rangarao Odhekar after he dreamt of the idol being found in the Godavari River.",
@@ -116,25 +119,6 @@
       "value": "Sacred Riverbank"
     }
   ],
-  "marineLife": {
-    "intro": "Although Nashik is inland, the Kalaram Temple area radiates deep spiritual energy that nourishes the soul.",
-    "items": [
-      {
-        "icon": "fas fa-heart",
-        "title": "Spiritual Energy",
-        "description": "Devotees feel a divine connection while chanting near the black idol of Lord Rama."
-      },
-      {
-        "icon": "fas fa-dove",
-        "title": "Harmony and Devotion",
-        "description": "The temple stands as a symbol of faith, equality, and devotion across all communities."
-      }
-    ],
-    "conclusion": [
-      "The vibrations of the temple encourage inner peace and devotion.",
-      "A visit to Kalaram Temple rejuvenates both spirit and faith."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-plane",
@@ -173,5 +157,24 @@
       "icon": "fas fa-camera",
       "description": "Photography inside the sanctum is restricted — follow temple rules."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Although Nashik is inland, the Kalaram Temple area radiates deep spiritual energy that nourishes the soul.",
+    "items": [
+      {
+        "icon": "fas fa-heart",
+        "title": "Spiritual Energy",
+        "description": "Devotees feel a divine connection while chanting near the black idol of Lord Rama."
+      },
+      {
+        "icon": "fas fa-dove",
+        "title": "Harmony and Devotion",
+        "description": "The temple stands as a symbol of faith, equality, and devotion across all communities."
+      }
+    ],
+    "conclusion": [
+      "The vibrations of the temple encourage inner peace and devotion.",
+      "A visit to Kalaram Temple rejuvenates both spirit and faith."
+    ]
+  }
 }

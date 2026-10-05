@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/04.jpg",
   "insideBannerImage": "/assets/images/religious/04/bannerimg.jpg",
   "color": "#B91C1C",
-  "coordinates": { "lat": 16.6944, "lng": 74.2239 },
+  "coordinates": {
+    "lat": 16.6944,
+    "lng": 74.2239
+  },
   "overview": [
     "The Mahalaxmi Temple in Kolhapur, also known as Ambabai Temple, is one of the most revered Shakti Peethas in India. It is believed that the temple marks the spot where the eyes of Goddess Sati fell, making it a sacred place of immense spiritual power.",
     "Built in the 7th century by the Chalukya rulers, the temple features exquisite Hemadpanti architecture and intricate stone carvings. Devotees believe that visiting the temple brings prosperity, health, and spiritual fulfillment.",
@@ -116,25 +119,6 @@
       "value": "Nearby Pilgrimage"
     }
   ],
-  "marineLife": {
-    "intro": "Kolhapur is inland, but its spiritual and cultural richness forms the essence of life here.",
-    "items": [
-      {
-        "icon": "fas fa-heart",
-        "title": "Spiritual Prosperity",
-        "description": "Devotees believe visiting the temple ensures wealth, happiness, and spiritual growth."
-      },
-      {
-        "icon": "fas fa-dove",
-        "title": "Peaceful Devotion",
-        "description": "The temple exudes a tranquil aura that calms the mind and soul."
-      }
-    ],
-    "conclusion": [
-      "The Mahalaxmi Temple symbolizes divine power, grace, and abundance.",
-      "It stands as a beacon of faith and prosperity for devotees worldwide."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-plane",
@@ -173,5 +157,24 @@
       "icon": "fas fa-shoe-prints",
       "description": "Footwear and cameras are not allowed inside the temple premises."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Kolhapur is inland, but its spiritual and cultural richness forms the essence of life here.",
+    "items": [
+      {
+        "icon": "fas fa-heart",
+        "title": "Spiritual Prosperity",
+        "description": "Devotees believe visiting the temple ensures wealth, happiness, and spiritual growth."
+      },
+      {
+        "icon": "fas fa-dove",
+        "title": "Peaceful Devotion",
+        "description": "The temple exudes a tranquil aura that calms the mind and soul."
+      }
+    ],
+    "conclusion": [
+      "The Mahalaxmi Temple symbolizes divine power, grace, and abundance.",
+      "It stands as a beacon of faith and prosperity for devotees worldwide."
+    ]
+  }
 }

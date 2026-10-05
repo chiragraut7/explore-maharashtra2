@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/39.jpg",
   "insideBannerImage": "/assets/images/religious/39/bannerimg.jpg",
   "color": "#b48a3b",
-  "coordinates": { "lat": 19.0225, "lng": 73.0186 },
+  "coordinates": {
+    "lat": 19.0225,
+    "lng": 73.0186
+  },
   "overview": [
     "Balaji Temple in Nerul, Navi Mumbai, is a serene South Indian-style temple dedicated to Lord Venkateswara (Balaji).",
     "Built as a smaller replica of the famous Tirumala Tirupati Temple, it reflects the architectural brilliance of Dravidian culture.",
@@ -117,25 +120,6 @@
       "value": "Leisure spot"
     }
   ],
-  "marineLife": {
-    "intro": "While not a coastal temple, its proximity to Navi Mumbai’s seashore allows visitors to explore nearby natural beauty.",
-    "items": [
-      {
-        "icon": "fa-solid fa-water",
-        "title": "Nearby Waterfronts",
-        "description": "Palm Beach Road offers stunning sunset views over Thane Creek."
-      },
-      {
-        "icon": "fa-solid fa-ship",
-        "title": "Seaside Calm",
-        "description": "The area’s fresh sea breeze adds to the temple’s serene atmosphere."
-      }
-    ],
-    "conclusion": [
-      "Although not directly by the sea, the surrounding environment offers peace and natural beauty.",
-      "Perfect for combining spiritual visits with scenic relaxation."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-train-subway",
@@ -174,5 +158,24 @@
       "icon": "fa-solid fa-camera",
       "description": "Photography may be restricted inside sanctum; check local guidelines."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "While not a coastal temple, its proximity to Navi Mumbai’s seashore allows visitors to explore nearby natural beauty.",
+    "items": [
+      {
+        "icon": "fa-solid fa-water",
+        "title": "Nearby Waterfronts",
+        "description": "Palm Beach Road offers stunning sunset views over Thane Creek."
+      },
+      {
+        "icon": "fa-solid fa-ship",
+        "title": "Seaside Calm",
+        "description": "The area’s fresh sea breeze adds to the temple’s serene atmosphere."
+      }
+    ],
+    "conclusion": [
+      "Although not directly by the sea, the surrounding environment offers peace and natural beauty.",
+      "Perfect for combining spiritual visits with scenic relaxation."
+    ]
+  }
 }

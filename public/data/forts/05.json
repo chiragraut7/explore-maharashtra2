@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/forts/05.png",
   "insideBannerImage": "/assets/images/forts/05/bannerimg.jpg",
   "color": "#8b4513",
-  "coordinates": { "lat": 18.2750, "lng": 73.9750 },
+  "coordinates": {
+    "lat": 18.275,
+    "lng": 73.975
+  },
   "overview": [
     "Purandar Fort, located about 50 km southeast of Pune, is one of the most prominent hill forts in Maharashtra’s Deccan plateau. Standing tall at 4,472 feet, it offers panoramic views of the surrounding countryside and holds immense historical importance.",
     "It is famous as the birthplace of Chhatrapati Sambhaji Maharaj, the son of Chhatrapati Shivaji Maharaj, and as the site of the 1665 Treaty of Purandar between the Marathas and the Mughals."
@@ -123,25 +126,6 @@
       "value": "Historic Site"
     }
   ],
-  "marineLife": {
-    "intro": "Being a hill fort, Purandar doesn’t have marine life but supports a variety of mountain flora and fauna.",
-    "items": [
-      {
-        "icon": "fa-solid fa-leaf",
-        "title": "Flora",
-        "description": "Covered with seasonal grasses, wildflowers, and small shrubs during monsoon."
-      },
-      {
-        "icon": "fa-solid fa-crow",
-        "title": "Fauna",
-        "description": "Commonly spotted species include peacocks, eagles, monkeys, and parakeets."
-      }
-    ],
-    "conclusion": [
-      "Purandar’s ecosystem comes alive in monsoon with fresh greenery and colorful birds.",
-      "Ideal for eco-tourism and weekend treks."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-car",
@@ -188,5 +172,23 @@
       "icon": "fa-solid fa-water-bottle",
       "description": "Bring sufficient water and snacks as facilities are limited at the top."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fa-solid fa-leaf",
+        "title": "Flora",
+        "description": "Covered with seasonal grasses, wildflowers, and small shrubs during monsoon."
+      },
+      {
+        "icon": "fa-solid fa-crow",
+        "title": "Fauna",
+        "description": "Commonly spotted species include peacocks, eagles, monkeys, and parakeets."
+      }
+    ],
+    "conclusion": [
+      "Purandar’s ecosystem comes alive in monsoon with fresh greenery and colorful birds.",
+      "Ideal for eco-tourism and weekend treks."
+    ]
+  }
 }

@@ -105,7 +105,7 @@ const Activities: React.FC<ActivitiesProps> = ({ activities = [], color = "#00aa
               return (
                 <motion.div 
                   key={idx}
-                  initial={{ opacity: 0, x: -10 }}
+                  initial={false}
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: idx * 0.05 }}

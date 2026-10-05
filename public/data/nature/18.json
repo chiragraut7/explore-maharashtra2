@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/nature/18.jpg",
   "insideBannerImage": "/assets/images/nature/18/bannerimg.jpg",
   "color": "#1B5E20",
-  "coordinates": { "lat": 16.3683, "lng": 73.9317 },
+  "coordinates": {
+    "lat": 16.3683,
+    "lng": 73.9317
+  },
   "overview": [
     "Radhanagari Wildlife Sanctuary, also known as Dajipur Sanctuary, is one of Maharashtra’s most scenic and biodiverse protected areas, nestled in the Sahyadri ranges of the Western Ghats.",
     "Spread over 351 square kilometers in Kolhapur district, the sanctuary is famed for its population of the Indian Bison (Gaur), lush green forests, and picturesque landscapes.",
@@ -116,25 +119,6 @@
       "value": "Viewpoint"
     }
   ],
-  "marineLife": {
-    "intro": "Though the sanctuary is landlocked, its aquatic systems support a range of freshwater species.",
-    "items": [
-      {
-        "icon": "fas fa-fish",
-        "title": "Freshwater Fish",
-        "description": "Numerous fish species inhabit the reservoirs and rivers within the sanctuary."
-      },
-      {
-        "icon": "fas fa-dove",
-        "title": "Birdlife",
-        "description": "Home to hornbills, kingfishers, and herons that thrive near water bodies."
-      }
-    ],
-    "conclusion": [
-      "Radhanagari’s ecosystem sustains a rich web of aquatic and terrestrial life.",
-      "It is a key conservation site for Western Ghats biodiversity."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-road",
@@ -173,5 +157,24 @@
       "icon": "fas fa-leaf",
       "description": "Avoid visiting during heavy monsoon due to slippery trails and leeches."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Though the sanctuary is landlocked, its aquatic systems support a range of freshwater species.",
+    "items": [
+      {
+        "icon": "fas fa-fish",
+        "title": "Freshwater Fish",
+        "description": "Numerous fish species inhabit the reservoirs and rivers within the sanctuary."
+      },
+      {
+        "icon": "fas fa-dove",
+        "title": "Birdlife",
+        "description": "Home to hornbills, kingfishers, and herons that thrive near water bodies."
+      }
+    ],
+    "conclusion": [
+      "Radhanagari’s ecosystem sustains a rich web of aquatic and terrestrial life.",
+      "It is a key conservation site for Western Ghats biodiversity."
+    ]
+  }
 }

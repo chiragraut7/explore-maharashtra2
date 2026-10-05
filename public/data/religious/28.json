@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/28.jpg",
   "insideBannerImage": "/assets/images/religious/28/bannerimg.jpg",
   "color": "#d97706",
-  "coordinates": { "lat": 19.2417, "lng": 73.8875 },
+  "coordinates": {
+    "lat": 19.2417,
+    "lng": 73.8875
+  },
   "overview": [
     "The Girijatmaj Temple at Lenyadri, near Junnar in Pune district, is one of the eight revered Ashtavinayak Temples of Maharashtra. This temple holds a unique place as it is carved into a mountain cave complex and symbolizes divine motherhood.",
     "According to legend, Goddess Parvati performed penance here and was blessed with Lord Ganesha as her son—hence the name ‘Girijatmaj’, meaning ‘Son of the Mountain Goddess’.",
@@ -125,25 +128,6 @@
       "value": "Scenic Viewpoint"
     }
   ],
-  "marineLife": {
-    "intro": "Lenyadri’s ecosystem consists mainly of hilly terrain and dry deciduous vegetation with local fauna.",
-    "items": [
-      {
-        "icon": "fa-solid fa-feather-pointed",
-        "title": "Hill Birds and Wildlife",
-        "description": "Peacocks, partridges, and various small mammals are often spotted during the climb."
-      },
-      {
-        "icon": "fa-solid fa-seedling",
-        "title": "Sacred Natural Setting",
-        "description": "The cave’s environment supports a tranquil atmosphere perfect for meditation."
-      }
-    ],
-    "conclusion": [
-      "The Girijatmaj Temple is not just a shrine but a symbol of divine motherhood and devotion.",
-      "Its ancient setting makes it one of the most scenic and spiritually significant Ashtavinayak temples."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-plane",
@@ -190,5 +174,24 @@
       "icon": "fa-solid fa-camera",
       "description": "Photography is allowed around the cave complex, but respect temple premises."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Lenyadri’s ecosystem consists mainly of hilly terrain and dry deciduous vegetation with local fauna.",
+    "items": [
+      {
+        "icon": "fa-solid fa-feather-pointed",
+        "title": "Hill Birds and Wildlife",
+        "description": "Peacocks, partridges, and various small mammals are often spotted during the climb."
+      },
+      {
+        "icon": "fa-solid fa-seedling",
+        "title": "Sacred Natural Setting",
+        "description": "The cave’s environment supports a tranquil atmosphere perfect for meditation."
+      }
+    ],
+    "conclusion": [
+      "The Girijatmaj Temple is not just a shrine but a symbol of divine motherhood and devotion.",
+      "Its ancient setting makes it one of the most scenic and spiritually significant Ashtavinayak temples."
+    ]
+  }
 }

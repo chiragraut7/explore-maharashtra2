@@ -1,9 +1,12 @@
 import { promises as fs } from "fs";
 import path from "path";
 
+import { CATEGORIES } from './site';
+
 const dataRoot = path.join(process.cwd(), "public", "data");
 
 export async function getCategoryItems(category: string): Promise<any[]> {
+  if (!(CATEGORIES as readonly string[]).includes(category)) return [];
   try {
     const categoryPath = path.join(dataRoot, category);
     const files = await fs.readdir(categoryPath);

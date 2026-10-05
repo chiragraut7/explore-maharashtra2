@@ -1,66 +1,7 @@
-'use client'
-
-import { useEffect, useState } from 'react'
-import Link from 'next/link'
-
-interface Product {
-  id: number
-  name: string
-  category: string
-  price_range: string
-  image_gallery: string[]
-}
-
-export default function ProductListPage() {
-  const [products, setProducts] = useState<Product[]>([])
-
-  useEffect(() => {
-    fetch('/data/products.json')
-      .then(res => res.json())
-      .then((data: Product[]) => setProducts(data))
-  }, [])
-
-  return (
-    <section className="product-list-container">
-      <div className="container">
-        {/* Page Title */}
-        <h1 className="product-title">Hotel Products</h1>
-
-        {/* Product Grid */}
-        <div className="product-grid">
-          {products.map((product) => (
-            <div key={product.id} className="product-card">
-              <div className="image-wrapper">
-                <img
-                  src={product.image_gallery?.[0] || '/images/noimage.jpg'}
-                  alt={product.name}
-                />
-              </div>
-
-              <div className="product-info">
-                <h3>{product.name}</h3>
-                <p className="category">{product.category}</p>
-                <p className="price">{product.price_range}</p>
-
-                {/* View More Link below each card */}
-                <Link
-                  href={`/products/productList/${product.id}`}
-                  className="view-more-link"
-                >
-                  View Details →
-                </Link>
-              </div>
-            </div>
-          ))}
-        </div>
-
-        {/* Bottom Back Link */}
-        <div className="back-link-wrapper">
-          <Link href="/" className="back-link">
-            ← Back to Home
-          </Link>
-        </div>
-      </div>
-    </section>
-  )
+import Link from 'next/link';
+import JournalIntro from '../components/commonComponents/JournalIntro';
+import products from '../../../public/data/products.json';
+export const metadata = { title: 'Hotel supplies catalogue', robots: { index: false, follow: true } };
+export default function Products() {
+ return <section className="catalog-page container"><JournalIntro eyebrow="The hospitality collection" title={<>Small details.<br /><em>A thoughtful stay.</em></>} description="Browse guest essentials, product specifications and indicative prices. Contact us to confirm availability and current details before making arrangements." /><div className="catalog-grid">{products.map((product, index) => <article className="catalog-card" key={product.id}><span className="catalog-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span><p className="site-eyebrow">{product.category}</p><h2>{product.name}</h2><p>{product.description}</p><p className="catalog-price">{product.price_range}</p><Link className="site-button secondary" href={`/products/productList/${product.id}`}>View specifications <span aria-hidden="true">↗</span></Link></article>)}</div></section>;
 }

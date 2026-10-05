@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/forts/19.jpg",
   "insideBannerImage": "/assets/images/forts/19/bannerimg.jpg",
   "color": "#0a3d62",
-  "coordinates": { "lat": 17.0108, "lng": 73.2708 },
+  "coordinates": {
+    "lat": 17.0108,
+    "lng": 73.2708
+  },
   "overview": [
     "Ratnagiri Fort, also known as Bhagwati Fort, stands majestically on a hill along the Arabian Sea coast in the Ratnagiri district. This historic fort is an enduring symbol of the Konkan’s maritime heritage and strategic importance.",
     "The fort was built during the Bahmani period and later fortified by the Marathas and the British. Overlooking the vast sea, it served as a crucial watchpoint for naval movements and coastal trade.",
@@ -116,25 +119,6 @@
       "value": "Relaxation & Scenery"
     }
   ],
-  "marineLife": {
-    "intro": "Although Ratnagiri Fort itself isn’t a marine site, its proximity to the coast offers glimpses of the rich Konkan marine ecosystem.",
-    "items": [
-      {
-        "icon": "fa-solid fa-fish",
-        "title": "Konkan Marine Biodiversity",
-        "description": "Home to diverse fish species and vibrant coastal flora."
-      },
-      {
-        "icon": "fa-solid fa-water",
-        "title": "Nearby Beaches",
-        "description": "Mandavi and Bhatye beaches nearby offer opportunities to spot coastal birds and crabs."
-      }
-    ],
-    "conclusion": [
-      "Enjoy the fresh sea breeze and scenic landscapes.",
-      "Maintain cleanliness to preserve the coastal ecosystem."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-train",
@@ -173,5 +157,22 @@
       "icon": "fa-solid fa-camera-retro",
       "description": "Don’t forget your camera — the panoramic coastal shots are stunning."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fa-solid fa-fish",
+        "description": "Home to diverse fish species and vibrant coastal flora."
+      },
+      {
+        "icon": "fa-solid fa-water",
+        "title": "Nearby Beaches",
+        "description": "Mandavi and Bhatye beaches nearby offer opportunities to spot coastal birds and crabs."
+      }
+    ],
+    "conclusion": [
+      "Enjoy the fresh sea breeze and scenic landscapes.",
+      "Maintain cleanliness to preserve the coastal ecosystem."
+    ]
+  }
 }

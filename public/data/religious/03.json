@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/03.jpg",
   "insideBannerImage": "/assets/images/religious/03/bannerimg.jpg",
   "color": "#C2410C",
-  "coordinates": { "lat": 18.0114, "lng": 76.1256 },
+  "coordinates": {
+    "lat": 18.0114,
+    "lng": 76.1256
+  },
   "overview": [
     "The Tulja Bhavani Temple in Tuljapur, Osmanabad district, is one of the most revered Shakti Peethas in Maharashtra. Dedicated to Goddess Bhavani, the temple holds immense significance as the kuldevi (family deity) of the Bhosale Royal family, including Chhatrapati Shivaji Maharaj.",
     "The goddess is worshipped as a manifestation of Shakti (divine energy), known for protecting her devotees and bestowing courage and prosperity. The temple draws thousands of devotees daily, especially during Navratri, when grand festivities are held."
@@ -124,25 +127,6 @@
       "value": "Holy Site"
     }
   ],
-  "marineLife": {
-    "intro": "Though Tuljapur is inland, the temple symbolizes divine energy that flows like a river of faith through its devotees.",
-    "items": [
-      {
-        "icon": "fas fa-heart",
-        "title": "Goddess as Shakti",
-        "description": "The goddess represents power, nurturing, and protection — sustaining spiritual life."
-      },
-      {
-        "icon": "fas fa-fire",
-        "title": "Symbol of Purity",
-        "description": "Rituals performed here are believed to cleanse the mind and awaken inner strength."
-      }
-    ],
-    "conclusion": [
-      "The goddess’s blessings flow eternally through the hearts of her devotees.",
-      "Visiting Tuljapur is believed to bring courage, wisdom, and prosperity."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-plane",
@@ -189,5 +173,24 @@
       "icon": "fas fa-utensils",
       "description": "Free prasad meals are served near the temple; visitors should maintain cleanliness and respect rituals."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Though Tuljapur is inland, the temple symbolizes divine energy that flows like a river of faith through its devotees.",
+    "items": [
+      {
+        "icon": "fas fa-heart",
+        "title": "Goddess as Shakti",
+        "description": "The goddess represents power, nurturing, and protection — sustaining spiritual life."
+      },
+      {
+        "icon": "fas fa-fire",
+        "title": "Symbol of Purity",
+        "description": "Rituals performed here are believed to cleanse the mind and awaken inner strength."
+      }
+    ],
+    "conclusion": [
+      "The goddess’s blessings flow eternally through the hearts of her devotees.",
+      "Visiting Tuljapur is believed to bring courage, wisdom, and prosperity."
+    ]
+  }
 }

@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/nature/06.jpg",
   "insideBannerImage": "/assets/images/nature/06/bannerimg.jpg",
   "color": "#2e7d32",
-  "coordinates": { "lat": 21.2100, "lng": 77.7200 },
+  "coordinates": {
+    "lat": 21.21,
+    "lng": 77.72
+  },
   "overview": [
     "Chikhaldara, located in the Amravati district, is the only hill station in the Vidarbha region of Maharashtra. Nestled at an altitude of about 1118 meters, it offers a rare combination of lush forests, wildlife, waterfalls, and panoramic viewpoints.",
     "The Chikhaldara Wildlife Sanctuary, part of the Melghat Tiger Reserve, is home to tigers, leopards, sloth bears, and a rich variety of flora and fauna.",
@@ -116,25 +119,6 @@
       "value": "Echo point and viewpoint"
     }
   ],
-  "marineLife": {
-    "intro": "Chikhaldara is a landlocked hill forest region, so it has no marine life. However, it’s rich in terrestrial biodiversity.",
-    "items": [
-      {
-        "icon": "fa-solid fa-dove",
-        "title": "Avian Diversity",
-        "description": "Over 200 species of birds, including peafowl, owls, and eagles."
-      },
-      {
-        "icon": "fa-solid fa-paw",
-        "title": "Wild Animals",
-        "description": "Home to tigers, leopards, sloth bears, and Indian gaurs."
-      }
-    ],
-    "conclusion": [
-      "A key part of Maharashtra’s tiger conservation zone.",
-      "Perfect destination for eco-tourism and nature education."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-train",
@@ -173,5 +157,24 @@
       "icon": "fa-solid fa-jacket",
       "description": "Nights can be chilly, so pack light woolens."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "However, it’s rich in terrestrial biodiversity.",
+    "items": [
+      {
+        "icon": "fa-solid fa-dove",
+        "title": "Avian Diversity",
+        "description": "Over 200 species of birds, including peafowl, owls, and eagles."
+      },
+      {
+        "icon": "fa-solid fa-paw",
+        "title": "Wild Animals",
+        "description": "Home to tigers, leopards, sloth bears, and Indian gaurs."
+      }
+    ],
+    "conclusion": [
+      "A key part of Maharashtra’s tiger conservation zone.",
+      "Perfect destination for eco-tourism and nature education."
+    ]
+  }
 }

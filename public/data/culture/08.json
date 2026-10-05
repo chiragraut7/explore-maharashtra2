@@ -72,19 +72,28 @@
       "icon": "fas fa-dance",
       "title": "Live Performances",
       "description": "Enjoy Lavani shows in cultural festivals like Pune Festival and Maharashtra Day celebrations.",
-      "info": ["Watch live at local theatres or cultural stages.", "Performed by renowned Lavani troupes."]
+      "info": [
+        "Watch live at local theatres or cultural stages.",
+        "Performed by renowned Lavani troupes."
+      ]
     },
     {
       "icon": "fas fa-graduation-cap",
       "title": "Workshops",
       "description": "Participate in Lavani workshops that teach dance techniques and storytelling.",
-      "info": ["Conducted by folk art academies.", "Open for all age groups."]
+      "info": [
+        "Conducted by folk art academies.",
+        "Open for all age groups."
+      ]
     },
     {
       "icon": "fas fa-video",
       "title": "Film & Media",
       "description": "Lavani has featured in Marathi cinema, promoting the art globally.",
-      "info": ["Popular movies: Pinjara, Natarang.", "Fusion Lavani gaining modern recognition."]
+      "info": [
+        "Popular movies: Pinjara, Natarang.",
+        "Fusion Lavani gaining modern recognition."
+      ]
     }
   ],
   "attractions": [
@@ -105,35 +114,22 @@
       "value": "State Events"
     }
   ],
-  "marineLife": {
-    "intro": "While Lavani is not linked to marine life, it represents the cultural rhythm of Maharashtra’s inland traditions.",
-    "items": [
-      {
-        "icon": "fas fa-heart",
-        "title": "Cultural Emotion",
-        "description": "Reflects joy, sorrow, and devotion through dance and music."
-      },
-      {
-        "icon": "fas fa-drum",
-        "title": "Folk Harmony",
-        "description": "A living bridge between ancient Marathi poetry and performing arts."
-      }
-    ],
-    "conclusion": [
-      "Lavani unites people through rhythm and storytelling.",
-      "A must-experience cultural gem of Maharashtra."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-bus",
       "title": "By Road",
-      "details": ["Easily accessible from Pune, Kolhapur, and Mumbai by road.", "Frequent buses to festival venues."]
+      "details": [
+        "Easily accessible from Pune, Kolhapur, and Mumbai by road.",
+        "Frequent buses to festival venues."
+      ]
     },
     {
       "icon": "fas fa-train",
       "title": "By Train",
-      "details": ["Major performances happen in Pune and Kolhapur, both well connected by rail.", "Cabs available from nearby stations."]
+      "details": [
+        "Major performances happen in Pune and Kolhapur, both well connected by rail.",
+        "Cabs available from nearby stations."
+      ]
     }
   ],
   "gallery": [
@@ -156,5 +152,23 @@
       "icon": "fas fa-ticket-alt",
       "description": "Purchase tickets from official cultural event portals."
     }
-  ]
+  ],
+  "culturalContext": {
+    "items": [
+      {
+        "icon": "fas fa-heart",
+        "title": "Cultural Emotion",
+        "description": "Reflects joy, sorrow, and devotion through dance and music."
+      },
+      {
+        "icon": "fas fa-drum",
+        "title": "Folk Harmony",
+        "description": "A living bridge between ancient Marathi poetry and performing arts."
+      }
+    ],
+    "conclusion": [
+      "Lavani unites people through rhythm and storytelling.",
+      "A must-experience cultural gem of Maharashtra."
+    ]
+  }
 }

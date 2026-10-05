@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/16.jpg",
   "insideBannerImage": "/assets/images/religious/16/bannerimg.jpg",
   "color": "#6b4226",
-  "coordinates": { "lat": 17.1856, "lng": 76.2625 },
+  "coordinates": {
+    "lat": 17.1856,
+    "lng": 76.2625
+  },
   "overview": [
     "Dattatreya Temple in Gangapur, located near Gulbarga (Karnataka-Maharashtra border), is one of the most revered pilgrimage sites dedicated to Lord Dattatreya.",
     "The temple marks the place where Sri Narasimha Saraswati — the second incarnation of Lord Dattatreya — lived and performed miracles during the 14th century.",
@@ -117,25 +120,6 @@
       "value": "Spiritual Landmark"
     }
   ],
-  "marineLife": {
-    "intro": "Though located inland, the temple’s proximity to the Bhima River sustains local aquatic life.",
-    "items": [
-      {
-        "icon": "fa-solid fa-fish",
-        "title": "Freshwater Species",
-        "description": "The river supports fish, turtles, and small crabs, enriching the natural setting."
-      },
-      {
-        "icon": "fa-solid fa-droplet",
-        "title": "River Ecosystem",
-        "description": "Devotees are encouraged to keep the holy river clean during rituals."
-      }
-    ],
-    "conclusion": [
-      "The flowing Bhima River enhances the divine aura of Gangapur.",
-      "Its sacred waters symbolize spiritual purification and peace."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-train",
@@ -174,5 +158,24 @@
       "icon": "fa-solid fa-book",
       "description": "Reading or listening to 'Guru Charitra' enhances the spiritual experience."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Though located inland, the temple’s proximity to the Bhima River sustains local aquatic life.",
+    "items": [
+      {
+        "icon": "fa-solid fa-fish",
+        "title": "Freshwater Species",
+        "description": "The river supports fish, turtles, and small crabs, enriching the natural setting."
+      },
+      {
+        "icon": "fa-solid fa-droplet",
+        "title": "River Ecosystem",
+        "description": "Devotees are encouraged to keep the holy river clean during rituals."
+      }
+    ],
+    "conclusion": [
+      "The flowing Bhima River enhances the divine aura of Gangapur.",
+      "Its sacred waters symbolize spiritual purification and peace."
+    ]
+  }
 }

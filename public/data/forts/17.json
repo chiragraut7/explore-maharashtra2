@@ -26,17 +26,43 @@
     "image": "/images/forts/sindhudurg/gallery1.jpg",
     "intro": "Located on the Kurte island in the Malvan region of Sindhudurg district, the fort is completely surrounded by the Arabian Sea.",
     "details": [
-      { "icon": "fa-solid fa-location-dot", "label": "Location", "value": "Malvan, Sindhudurg, Maharashtra" },
-      { "icon": "fa-solid fa-mountain", "label": "Area", "value": "48 Acres" },
-      { "icon": "fa-solid fa-ruler-combined", "label": "Wall Height", "value": "9 Meters (30 feet)" },
-      { "icon": "fa-solid fa-landmark", "label": "Built By", "value": "Chhatrapati Shivaji Maharaj" },
-      { "icon": "fa-solid fa-clock", "label": "Best Time to Visit", "value": "October to March" }
+      {
+        "icon": "fa-solid fa-location-dot",
+        "label": "Location",
+        "value": "Malvan, Sindhudurg, Maharashtra"
+      },
+      {
+        "icon": "fa-solid fa-mountain",
+        "label": "Area",
+        "value": "48 Acres"
+      },
+      {
+        "icon": "fa-solid fa-ruler-combined",
+        "label": "Wall Height",
+        "value": "9 Meters (30 feet)"
+      },
+      {
+        "icon": "fa-solid fa-landmark",
+        "label": "Built By",
+        "value": "Chhatrapati Shivaji Maharaj"
+      },
+      {
+        "icon": "fa-solid fa-clock",
+        "label": "Best Time to Visit",
+        "value": "October to March"
+      }
     ],
     "climate": {
       "description": "The Malvan coast features a tropical climate with high humidity. Monsoons are intense, making the fort inaccessible during peak rainy months.",
       "seasons": [
-        { "icon": "fa-solid fa-sun", "text": "Best season: Winter (Nov–Feb) for calm boat rides." },
-        { "icon": "fa-solid fa-cloud-showers-heavy", "text": "Closed during Monsoon (Jun–Sep) due to rough sea conditions." }
+        {
+          "icon": "fa-solid fa-sun",
+          "text": "Best season: Winter (Nov–Feb) for calm boat rides."
+        },
+        {
+          "icon": "fa-solid fa-cloud-showers-heavy",
+          "text": "Closed during Monsoon (Jun–Sep) due to rough sea conditions."
+        }
       ]
     },
     "conclusion": "The fort's strategic island location provided the Marathas a dominant view of the naval routes along the Western Ghats."
@@ -88,25 +114,6 @@
       "value": "Scenic Beach Destination"
     }
   ],
-  "marineLife": {
-    "intro": "The waters surrounding Sindhudurg Fort are part of a protected marine zone, home to diverse aquatic species and coral formations.",
-    "items": [
-      {
-        "icon": "fa-solid fa-fish-fins",
-        "title": "Coral Reefs",
-        "description": "Fringing reefs around the fort host colorful fish, sea anemones, and sponges."
-      },
-      {
-        "icon": "fa-solid fa-feather",
-        "title": "Coastal Avifauna",
-        "description": "Spot seagulls, terns, and plovers that inhabit the rocky outcrops of the fort walls."
-      }
-    ],
-    "conclusion": [
-      "The rocky seabed creates a perfect natural habitat for marine biodiversity.",
-      "Considered a top destination for underwater exploration in Maharashtra."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-car",
@@ -149,5 +156,22 @@
   "coordinates": {
     "lat": 16.04279,
     "lng": 73.4600899
+  },
+  "ecology": {
+    "items": [
+      {
+        "icon": "fa-solid fa-fish-fins",
+        "title": "Coral Reefs",
+        "description": "Fringing reefs around the fort host colorful fish, sea anemones, and sponges."
+      },
+      {
+        "icon": "fa-solid fa-feather",
+        "title": "Coastal Avifauna",
+        "description": "Spot seagulls, terns, and plovers that inhabit the rocky outcrops of the fort walls."
+      }
+    ],
+    "conclusion": [
+      "Considered a top destination for underwater exploration in Maharashtra."
+    ]
   }
 }

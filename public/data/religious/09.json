@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/09.jpg",
   "insideBannerImage": "/assets/images/religious/09/bannerimg.jpg",
   "color": "#f4b400",
-  "coordinates": { "lat": 19.0169, "lng": 72.8303 },
+  "coordinates": {
+    "lat": 19.0169,
+    "lng": 72.8303
+  },
   "overview": [
     "The Siddhivinayak Temple, located in Prabhadevi, Mumbai, is one of the most famous and revered temples dedicated to Lord Ganesha in India.",
     "Built in 1801 by Laxman Vithu and Deubai Patil, the temple has become a spiritual landmark attracting millions of devotees from all walks of life.",
@@ -117,25 +120,6 @@
       "value": "Seaside Viewpoint"
     }
   ],
-  "marineLife": {
-    "intro": "While Siddhivinayak Temple is a religious landmark rather than a coastal site, the nearby Arabian Sea adds a soothing charm to the environment.",
-    "items": [
-      {
-        "icon": "fas fa-water",
-        "title": "Coastal Serenity",
-        "description": "The temple’s proximity to the sea gives a calm and rejuvenating ambiance."
-      },
-      {
-        "icon": "fas fa-umbrella-beach",
-        "title": "Nearby Beaches",
-        "description": "Visit Girgaon Chowpatty or Dadar Beach for sunset views after your darshan."
-      }
-    ],
-    "conclusion": [
-      "Enjoy the coastal charm of Mumbai alongside your spiritual visit.",
-      "Ideal for travelers seeking both peace and city exploration."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-train",
@@ -174,5 +158,24 @@
       "icon": "fas fa-globe",
       "description": "Use the official temple website for online darshan and donation."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "While Siddhivinayak Temple is a religious landmark rather than a coastal site, the nearby Arabian Sea adds a soothing charm to the environment.",
+    "items": [
+      {
+        "icon": "fas fa-water",
+        "title": "Coastal Serenity",
+        "description": "The temple’s proximity to the sea gives a calm and rejuvenating ambiance."
+      },
+      {
+        "icon": "fas fa-umbrella-beach",
+        "title": "Nearby Beaches",
+        "description": "Visit Girgaon Chowpatty or Dadar Beach for sunset views after your darshan."
+      }
+    ],
+    "conclusion": [
+      "Enjoy the coastal charm of Mumbai alongside your spiritual visit.",
+      "Ideal for travelers seeking both peace and city exploration."
+    ]
+  }
 }

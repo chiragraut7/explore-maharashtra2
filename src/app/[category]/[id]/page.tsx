@@ -1,138 +1,44 @@
-// src/app/[category]/[id]/page.tsx
-// ✅ Already a server component — good!
-// FIXES APPLIED:
-//   1. Richer generateMetadata (description uses full overview text, not just first paragraph)
-//   2. Added OpenGraph image from bannerImage
-//   3. Added JSON-LD structured data for TouristAttraction schema
-//   4. generateStaticParams to pre-build all destination pages at deploy time
+import type { Metadata } from 'next';
+import { notFound, permanentRedirect } from 'next/navigation';
+import { getCategoryItems, getTravelItem } from '@/lib/travelData';
+import { CATEGORIES, SITE_URL } from '@/lib/site';
+import { buildGuide } from '@/lib/guideContent';
+import { guideSchema } from '@/lib/guideSchema';
+import GuideArticle from '../../components/guides/GuideArticle';
 
-import type { Metadata } from "next";
-import Script from "next/script";
-import ItemPageClient from "./ItemPageClient";
-import { getCategoryItems, getTravelItem } from "@/lib/travelData";
-
-const BASE_URL = "https://www.goexploremaharashtra.in";
-const VALID_CATEGORIES = ['forts', 'beaches', 'hills', 'nature', 'religious', 'culture'];
-
-type Props = {
-  params: Promise<{
-    category: string;
-    id: string;
-  }>;
-};
-
-// ✅ FIX: Pre-build every destination page at deploy time
-// This is the single biggest performance + SEO win
+type Props = { params: Promise<{ category: string; id: string }> };
+async function getGuide(category: string, id: string) {
+  if (!(CATEGORIES as readonly string[]).includes(category)) notFound();
+  const data = await getTravelItem(category, id);
+  if (!data) notFound();
+  return buildGuide(data, category);
+}
 export async function generateStaticParams() {
-  const allParams: { category: string; id: string }[] = [];
-
-  for (const category of VALID_CATEGORIES) {
-    const items = await getCategoryItems(category);
-    items.forEach((item: any) => {
-      allParams.push({ category, id: item.urlId || item.id });
-    });
-  }
-
-  return allParams;
+  const entries = await Promise.all(CATEGORIES.map(async category =>
+    (await getCategoryItems(category)).map(item => ({ category, id: item.urlId || item.id }))));
+  return entries.flat();
 }
-
-// ✅ Shared data fetcher (same as before, kept for reuse)
-async function getData(category: string, id: string) {
-  return getTravelItem(category, id);
-}
-
-// ✅ FIX: Much richer metadata for AdSense "low value content" fix
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { category, id } = await params;
-  const data = await getData(category, id);
-
-  const name = data?.title || id?.replace(/-/g, " ") || "Explore Maharashtra";
-
-  // Use multiple overview paragraphs for a richer description
-  const overviewText = Array.isArray(data?.overview)
-    ? data.overview.join(" ")
-    : data?.overview || "";
-  const description = overviewText.slice(0, 160) ||
-    `Complete travel guide for ${name}, Maharashtra. History, activities, how to reach, and visitor tips.`;
-
-  const bannerImage = data?.bannerImage
-    ? `${BASE_URL}${data.bannerImage}`
-    : `${BASE_URL}/assets/images/bannerImages/forts.jpg`;
-
+  const guide = await getGuide(category, id);
+  const url = `${SITE_URL}/${category}/${guide.slug}`;
+  const description = (guide.sections.find(section => section.id === 'overview')?.paragraphs.join(' ') || guide.subtitle).slice(0, 160);
   return {
-    title: `${name}, Maharashtra | Explore Maharashtra`,
-    description,
-    alternates: {
-      canonical: `${BASE_URL}/${category}/${id}`,
+    title: `${guide.title}, Maharashtra`, description,
+    alternates: { canonical: url },
+    openGraph: { title: guide.title, description, url, type: 'article',
+      ...(guide.image ? { images: [{ url: new URL(guide.image, SITE_URL).href, alt: guide.title }] } : {}),
+      ...(guide.publishedAt ? { publishedTime: guide.publishedAt } : {}),
+      ...(guide.updatedAt ? { modifiedTime: guide.updatedAt } : {}),
     },
-    openGraph: {
-      title: `${name} — Complete Travel Guide`,
-      description,
-      url: `${BASE_URL}/${category}/${id}`,
-      siteName: "GoExploreMaharashtra",
-      images: [{ url: bannerImage, width: 1200, height: 630, alt: name }],
-      type: "article",
-    },
-    // ✅ FIX: Keywords help AdSense match relevant ads
-    keywords: [
-      name,
-      `${name} Maharashtra`,
-      `${name} travel guide`,
-      `${name} how to reach`,
-      `${name} history`,
-      "Maharashtra tourism",
-      category,
-    ].filter(Boolean),
   };
 }
-
-// ✅ FIX: JSON-LD structured data for Google rich results
-function generateStructuredData(data: any, category: string, id: string) {
-  if (!data) return null;
-
-  return {
-    "@context": "https://schema.org",
-    "@type": "TouristAttraction",
-    "name": data.title,
-    "description": Array.isArray(data.overview) ? data.overview[0] : data.overview,
-    "url": `${BASE_URL}/${category}/${id}`,
-    "image": data.bannerImage ? `${BASE_URL}${data.bannerImage}` : undefined,
-    "geo": data.coordinates ? {
-      "@type": "GeoCoordinates",
-      "latitude": data.coordinates.lat,
-      "longitude": data.coordinates.lng,
-    } : undefined,
-    "address": {
-      "@type": "PostalAddress",
-      "addressRegion": "Maharashtra",
-      "addressCountry": "IN",
-    },
-    "touristType": category,
-    // Activities as amenity features
-    "amenityFeature": data.activities?.map((a: any) => ({
-      "@type": "LocationFeatureSpecification",
-      "name": a.title,
-      "description": a.description,
-    })),
-  };
-}
-
 export default async function Page({ params }: Props) {
   const { category, id } = await params;
-  const data = await getData(category, id);
-  const structuredData = generateStructuredData(data, category, id);
-
-  return (
-    <>
-      {/* ✅ FIX: JSON-LD for Google rich results — helps AdSense understand page topic */}
-      {structuredData && (
-        <Script
-          id={`structured-data-${id}`}
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
-        />
-      )}
-      <ItemPageClient params={{ category, id }} data={data} />
-    </>
-  );
+  const guide = await getGuide(category, id);
+  if (id !== guide.slug) permanentRedirect(`/${category}/${guide.slug}`);
+  return <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideSchema(guide)).replace(/</g, '\\u003c') }} />
+    <GuideArticle guide={guide} />
+  </>;
 }

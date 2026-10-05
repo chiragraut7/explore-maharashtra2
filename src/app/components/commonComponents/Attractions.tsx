@@ -117,7 +117,7 @@ const Attractions: React.FC<AttractionsProps> = ({ items = [], color = "#00aaff"
               return (
                 <motion.div 
                   key={idx}
-                  initial={{ opacity: 0, x: 10 }}
+                  initial={false}
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: idx * 0.05 }}

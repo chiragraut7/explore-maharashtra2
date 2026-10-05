@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/nature/02.png",
   "insideBannerImage": "/assets/images/nature/02/bannerimg.jpg",
   "color": "#4a90e2",
-  "coordinates": { "lat": 19.5447, "lng": 73.7706 },
+  "coordinates": {
+    "lat": 19.5447,
+    "lng": 73.7706
+  },
   "overview": [
     "Bhandardara, located in the Ahmednagar district of Maharashtra, is a tranquil hill station nestled on the banks of the Pravara River. Surrounded by lush greenery, waterfalls, and misty mountains, it is often called the 'Hidden Paradise of Maharashtra.'",
     "This charming retreat offers a mix of natural beauty, historical significance, and adventure activities, making it a perfect getaway for nature lovers and trekkers alike."
@@ -115,25 +118,6 @@
       "value": "Popular for monsoon photography."
     }
   ],
-  "marineLife": {
-    "intro": "Though Bhandardara is a freshwater region, it supports a variety of aquatic and avian life.",
-    "items": [
-      {
-        "icon": "fas fa-fish",
-        "title": "Freshwater Fish",
-        "description": "Species such as mahseer and catfish thrive in Arthur Lake and the Pravara River."
-      },
-      {
-        "icon": "fas fa-dove",
-        "title": "Birdlife",
-        "description": "The region attracts kingfishers, herons, and migratory birds during winter."
-      }
-    ],
-    "conclusion": [
-      "Bhandardara’s balanced ecosystem supports rich biodiversity.",
-      "It is a haven for birdwatchers and eco-tourism enthusiasts."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-train",
@@ -172,5 +156,24 @@
       "icon": "fas fa-leaf",
       "description": "Maintain cleanliness and avoid plastic waste around the lakeside."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Though Bhandardara is a freshwater region, it supports a variety of aquatic and avian life.",
+    "items": [
+      {
+        "icon": "fas fa-fish",
+        "title": "Freshwater Fish",
+        "description": "Species such as mahseer and catfish thrive in Arthur Lake and the Pravara River."
+      },
+      {
+        "icon": "fas fa-dove",
+        "title": "Birdlife",
+        "description": "The region attracts kingfishers, herons, and migratory birds during winter."
+      }
+    ],
+    "conclusion": [
+      "Bhandardara’s balanced ecosystem supports rich biodiversity.",
+      "It is a haven for birdwatchers and eco-tourism enthusiasts."
+    ]
+  }
 }

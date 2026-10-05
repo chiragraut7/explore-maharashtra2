@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/nature/03.png",
   "insideBannerImage": "/assets/images/nature/03/bannerimg.jpg",
   "color": "#1B4D3E",
-  "coordinates": { "lat": 19.0721, "lng": 73.5358 },
+  "coordinates": {
+    "lat": 19.0721,
+    "lng": 73.5358
+  },
   "overview": [
     "Bhimashankar Wildlife Sanctuary, located in the Pune district of Maharashtra, is a part of the Western Ghats and is known for its rich biodiversity, dense forests, and sacred environment surrounding the Bhimashankar Temple — one of the twelve Jyotirlingas of Lord Shiva.",
     "Spread across 131 square kilometers, the sanctuary protects the habitat of the Indian Giant Squirrel, locally known as 'Shekru', the state animal of Maharashtra.",
@@ -116,25 +119,6 @@
       "value": "Hidden Natural Spot"
     }
   ],
-  "marineLife": {
-    "intro": "Although primarily terrestrial, Bhimashankar’s streams and rivers sustain small aquatic species vital to the ecosystem.",
-    "items": [
-      {
-        "icon": "fas fa-fish",
-        "title": "Stream Fishes",
-        "description": "Home to small freshwater species that thrive in the crystal-clear streams."
-      },
-      {
-        "icon": "fas fa-frog",
-        "title": "Amphibian Life",
-        "description": "Monsoon season brings various frogs and toads, adding to the sanctuary’s vibrant ecosystem."
-      }
-    ],
-    "conclusion": [
-      "Bhimashankar’s biodiversity reflects the ecological richness of the Western Ghats.",
-      "Its delicate ecosystem is protected under multiple conservation initiatives."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-road",
@@ -173,5 +157,24 @@
       "icon": "fas fa-tree",
       "description": "Avoid littering and respect the sacred natural surroundings."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Although primarily terrestrial, Bhimashankar’s streams and rivers sustain small aquatic species vital to the ecosystem.",
+    "items": [
+      {
+        "icon": "fas fa-fish",
+        "title": "Stream Fishes",
+        "description": "Home to small freshwater species that thrive in the crystal-clear streams."
+      },
+      {
+        "icon": "fas fa-frog",
+        "title": "Amphibian Life",
+        "description": "Monsoon season brings various frogs and toads, adding to the sanctuary’s vibrant ecosystem."
+      }
+    ],
+    "conclusion": [
+      "Bhimashankar’s biodiversity reflects the ecological richness of the Western Ghats.",
+      "Its delicate ecosystem is protected under multiple conservation initiatives."
+    ]
+  }
 }

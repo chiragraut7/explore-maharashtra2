@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/20.jpg",
   "insideBannerImage": "/assets/images/religious/20/bannerimg.jpg",
   "color": "#B91C1C",
-  "coordinates": { "lat": 18.8486, "lng": 76.5367 },
+  "coordinates": {
+    "lat": 18.8486,
+    "lng": 76.5367
+  },
   "overview": [
     "Parli Vaijnath Temple, situated in the Beed district of Maharashtra, is one of the twelve revered Jyotirlingas of Lord Shiva. It is said that worshipping here brings healing, peace, and liberation from worldly suffering.",
     "The temple uniquely enshrines Lord Shiva and Goddess Parvati together, symbolizing divine balance and harmony. The site is also associated with mythological events from the Ramayana and Mahabharata eras.",
@@ -116,25 +119,6 @@
       "value": "Scenic Hill Point"
     }
   ],
-  "marineLife": {
-    "intro": "Parli Vaijnath is far from the coast but deeply enriched with spiritual and mythological essence.",
-    "items": [
-      {
-        "icon": "fas fa-hands-helping",
-        "title": "Healing Energy",
-        "description": "Devotees believe prayers here can heal ailments and bring peace."
-      },
-      {
-        "icon": "fas fa-heart",
-        "title": "Spiritual Purification",
-        "description": "Bathing in the Amrit Kund is said to purify both body and soul."
-      }
-    ],
-    "conclusion": [
-      "The temple’s divinity uplifts every visitor spiritually and emotionally.",
-      "Parli Vaijnath represents faith, health, and devotion in perfect harmony."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-plane",
@@ -173,5 +157,24 @@
       "icon": "fas fa-shoe-prints",
       "description": "Footwear must be removed before entering the temple premises."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Parli Vaijnath is far from the coast but deeply enriched with spiritual and mythological essence.",
+    "items": [
+      {
+        "icon": "fas fa-hands-helping",
+        "title": "Healing Energy",
+        "description": "Devotees believe prayers here can heal ailments and bring peace."
+      },
+      {
+        "icon": "fas fa-heart",
+        "title": "Spiritual Purification",
+        "description": "Bathing in the Amrit Kund is said to purify both body and soul."
+      }
+    ],
+    "conclusion": [
+      "The temple’s divinity uplifts every visitor spiritually and emotionally.",
+      "Parli Vaijnath represents faith, health, and devotion in perfect harmony."
+    ]
+  }
 }

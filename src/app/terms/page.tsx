@@ -1,7 +1,7 @@
 "use client";
 
 import React from 'react';
-import Image from 'next/image';
+import JournalIntro from '../components/commonComponents/JournalIntro';
 import { motion } from 'framer-motion';
 import Translator from '../components/commonComponents/Translator';
 import { useLanguage } from '../components/context/LanguageContext';
@@ -10,52 +10,16 @@ export default function TermsAndConditions() {
   const { language } = useLanguage();
 
   return (
-    <div className="min-vh-100 bg-[#fcfcfc]">
+    <div className="policy-journal info-page min-vh-100 bg-[#fcfcfc]">
       
-      {/* --- PREMIUM HERO SECTION --- */}
-      <div className="position-relative w-100 overflow-hidden" style={{ height: '60vh' }}>
-        <Image 
-          src="/assets/images/bannerImages/terms_banner.jpg" 
-          alt="Maharashtra Heritage"
-          fill
-          priority
-          className="object-fit-cover scale-110" // Slight zoom for depth
-        />
-        {/* Dynamic Gradient Overlay */}
-        <div 
-          className="position-absolute inset-0 d-flex align-items-center justify-content-center"
-          style={{ 
-            background: 'linear-gradient(to bottom, rgba(15, 23, 42, 0.2) 0%, rgba(15, 23, 42, 0.8) 100%)',
-            width: '100%',
-            height: '100%'
-          }}
-        >
-          <motion.div 
-            initial={{ opacity: 0, scale: 0.9 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.8 }}
-            className="text-center text-white px-3"
-          >
-            <h6 className="text-uppercase ls-4 fw-bold text-warning mb-3">
-               <Translator text="Legal Framework" targetLang={language} />
-            </h6>
-            <h1 className="display-1 fw-bold tracking-tighter mb-0">
-              <Translator text="Terms & Conditions" targetLang={language} />
-            </h1>
-            <div className="h-1 bg-warning mx-auto rounded-pill my-4" style={{ width: '120px' }}></div>
-            <p className="lead fs-4 opacity-75 italic">
-              <Translator text="Effective Date: January 29, 2026" targetLang={language} />
-            </p>
-          </motion.div>
-        </div>
-      </div>
+      <div className="container"><JournalIntro eyebrow={<Translator text="Using this website" targetLang={language} />} title={<Translator text="Terms & Conditions" targetLang={language} />} description={<Translator text="Effective Date: January 29, 2026" targetLang={language} />} /></div>
 
       {/* --- FLOATING CONTENT SECTION --- */}
       <div className="container py-5" style={{ marginTop: '-100px' }}>
         <div className="row justify-content-center">
           <div className="col-lg-9 col-xl-8">
             <motion.div 
-              initial={{ opacity: 0, y: 40 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3, duration: 0.6 }}
               className="bg-white p-5 p-md-5 rounded-5 shadow-2xl border border-light position-relative z-2"

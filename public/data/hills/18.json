@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/hills/18.jpg",
   "insideBannerImage": "/assets/images/hills/18/bannerimg.jpg",
   "color": "#2e5c2c",
-  "coordinates": {"lat": 19.0721, "lng": 73.5358},
+  "coordinates": {
+    "lat": 19.0721,
+    "lng": 73.5358
+  },
   "overview": [
     "Bhimashankar, nestled deep in the Sahyadri ranges of Maharashtra, is a serene hill destination renowned both as a wildlife sanctuary and one of the 12 Jyotirlinga shrines of Lord Shiva.",
     "Located about 110 km from Pune, it is a paradise for trekkers, pilgrims, and nature enthusiasts alike.",
@@ -116,25 +119,6 @@
       "value": "A peaceful lakeside spot for visitors."
     }
   ],
-  "marineLife": {
-    "intro": "Being a forested highland, Bhimashankar does not have marine life but features exceptional biodiversity.",
-    "items": [
-      {
-        "icon": "fa-solid fa-dove",
-        "title": "Avian Life",
-        "description": "Home to over 200 species of birds including Malabar Whistling Thrush and Paradise Flycatcher."
-      },
-      {
-        "icon": "fa-solid fa-squirrel",
-        "title": "Indian Giant Squirrel",
-        "description": "The state animal of Maharashtra, seen gliding across tall trees in the sanctuary."
-      }
-    ],
-    "conclusion": [
-      "Bhimashankar is a biodiversity treasure with dense forest ecosystems.",
-      "Its wildlife sanctuary is part of the Western Ghats — a UNESCO World Heritage site."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-car",
@@ -178,5 +162,23 @@
       "icon": "fa-solid fa-camera-retro",
       "description": "Carry a camera and rain cover — Bhimashankar offers stunning foggy landscapes."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fa-solid fa-dove",
+        "title": "Avian Life",
+        "description": "Home to over 200 species of birds including Malabar Whistling Thrush and Paradise Flycatcher."
+      },
+      {
+        "icon": "fa-solid fa-squirrel",
+        "title": "Indian Giant Squirrel",
+        "description": "The state animal of Maharashtra, seen gliding across tall trees in the sanctuary."
+      }
+    ],
+    "conclusion": [
+      "Bhimashankar is a biodiversity treasure with dense forest ecosystems.",
+      "Its wildlife sanctuary is part of the Western Ghats — a UNESCO World Heritage site."
+    ]
+  }
 }

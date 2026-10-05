@@ -1,4 +1,21 @@
 /** @type {import('next').NextConfig} */
+import { readFileSync, readdirSync } from 'node:fs';
+import path from 'node:path';
+
+// Resolve legacy numeric links before rendering. This also avoids duplicate
+// Location headers from on-demand cached App Router redirect responses.
+function destinationRedirects() {
+  return ['forts', 'beaches', 'hills', 'nature', 'religious', 'culture'].flatMap(category => {
+    const directory = path.join(process.cwd(), 'public', 'data', category);
+    return readdirSync(directory).filter(file => file.endsWith('.json') && file !== 'index.json').flatMap(file => {
+      const data = JSON.parse(readFileSync(path.join(directory, file), 'utf8'));
+      const records = Array.isArray(data) ? data : [data];
+      return records.filter(item => item.id && item.urlId && item.id !== item.urlId).map(item => ({
+        source: `/${category}/${item.id}`, destination: `/${category}/${item.urlId}`, permanent: true,
+      }));
+    });
+  });
+}
 
 const securityHeaders = [
   { key: 'X-DNS-Prefetch-Control', value: 'on' },
@@ -13,7 +30,7 @@ const securityHeaders = [
     default-src 'self';
     script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://www.google-analytics.com https://tpc.googlesyndication.com https://ep2.adtrafficquality.google;
     style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com;
-    img-src 'self' blob: data: https://*.basemaps.cartocdn.com https://www.goexploremaharashtra.in https://*.googleapis.com https://*.gstatic.com https://pagead2.googlesyndication.com https://ad.doubleclick.net https://*.google-analytics.com https://ep1.adtrafficquality.google;
+    img-src 'self' blob: data: https://tile.openstreetmap.org https://www.goexploremaharashtra.in https://*.googleapis.com https://*.gstatic.com https://pagead2.googlesyndication.com https://ad.doubleclick.net https://*.google-analytics.com https://ep1.adtrafficquality.google;
     font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com;
     connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://api.open-meteo.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google;
     frame-src 'self' https://www.googletagmanager.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com https://ep2.adtrafficquality.google;
@@ -60,7 +77,8 @@ const nextConfig = {
         has: [{ type: 'host', value: 'www.goexploremaharashtra.com' }],
         destination: 'https://www.goexploremaharashtra.in/:path*',
         permanent: true,
-      }
+      },
+      ...destinationRedirects(),
     ];
   },
 };

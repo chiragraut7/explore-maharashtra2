@@ -1,5 +1,7 @@
 'use client'
 
+import { MAP_TILE_URL, MAP_ATTRIBUTION } from '@/lib/mapTiles';
+
 import React, { useState, useEffect } from 'react'
 import Link from 'next/link'
 import 'leaflet/dist/leaflet.css' // Import Leaflet CSS
@@ -126,8 +128,8 @@ const InteractiveMap = () => {
         >
           {/* HD Voyager Tiles */}
           <TileLayer 
-            url="https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png"
-            attribution='&copy; OpenStreetMap'
+            url={MAP_TILE_URL}
+            attribution={MAP_ATTRIBUTION}
           />
           
           <ZoomControl position="bottomright" />

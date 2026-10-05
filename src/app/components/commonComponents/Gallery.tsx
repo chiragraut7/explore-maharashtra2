@@ -95,7 +95,7 @@ const Gallery: React.FC<GalleryProps> = ({ images = [], color = "#00aaff" }) => 
     <AnimatePresence>
       {selectedImageIndex !== null && validImages[selectedImageIndex] && (
         <motion.div
-          initial={{ opacity: 0 }}
+          initial={false}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.2 }}
@@ -122,7 +122,7 @@ const Gallery: React.FC<GalleryProps> = ({ images = [], color = "#00aaff" }) => 
             <div className="lb-image-wrapper" onClick={(e) => e.stopPropagation()}>
               <motion.div
                 key={selectedImageIndex}
-                initial={{ opacity: 0 }}
+                initial={false}
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.3 }}
                 className="img-container"

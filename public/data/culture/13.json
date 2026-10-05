@@ -114,25 +114,6 @@
       "value": "Raigad & Pune"
     }
   ],
-  "marineLife": {
-    "intro": "Although not linked to marine heritage, Powada represents the spiritual and emotional waves of Maharashtra’s culture.",
-    "items": [
-      {
-        "icon": "fas fa-fire",
-        "title": "Spirit of Bravery",
-        "description": "Every Powada kindles the flame of courage and self-respect among listeners."
-      },
-      {
-        "icon": "fas fa-book-open",
-        "title": "Living History",
-        "description": "These oral narratives keep history alive through the power of rhythm and poetry."
-      }
-    ],
-    "conclusion": [
-      "Powada is not just a performance — it’s a movement of Marathi pride.",
-      "It continues to shape Maharashtra’s cultural and literary identity."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-train",
@@ -171,5 +152,23 @@
       "icon": "fas fa-headphones",
       "description": "Use headphones when listening to recorded Powadas for best experience."
     }
-  ]
+  ],
+  "culturalContext": {
+    "items": [
+      {
+        "icon": "fas fa-fire",
+        "title": "Spirit of Bravery",
+        "description": "Every Powada kindles the flame of courage and self-respect among listeners."
+      },
+      {
+        "icon": "fas fa-book-open",
+        "title": "Living History",
+        "description": "These oral narratives keep history alive through the power of rhythm and poetry."
+      }
+    ],
+    "conclusion": [
+      "Powada is not just a performance — it’s a movement of Marathi pride.",
+      "It continues to shape Maharashtra’s cultural and literary identity."
+    ]
+  }
 }

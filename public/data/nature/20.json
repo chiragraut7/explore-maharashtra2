@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/nature/20.jpg",
   "insideBannerImage": "/assets/images/nature/20/bannerimg.jpg",
   "color": "#3baea0",
-  "coordinates": { "lat": 18.4261, "lng": 73.3422 },
+  "coordinates": {
+    "lat": 18.4261,
+    "lng": 73.3422
+  },
   "overview": [
     "Devkund Waterfall, located near Bhira village in the Raigad district, is one of Maharashtra’s most enchanting natural spots. Hidden deep within the forest, this plunge waterfall forms a turquoise pool at its base, making it a favorite among trekkers and photographers.",
     "Known as the origin point of the Kundalika River, Devkund offers a serene and refreshing experience surrounded by lush greenery and misty hills."
@@ -115,25 +118,6 @@
       "value": "Perfect weekend adventure destination."
     }
   ],
-  "marineLife": {
-    "intro": "Though Devkund is a freshwater waterfall, the surrounding ecosystem is rich in biodiversity.",
-    "items": [
-      {
-        "icon": "fas fa-frog",
-        "title": "Amphibians and Reptiles",
-        "description": "Tree frogs, lizards, and small snakes can be spotted around the moist forest floor."
-      },
-      {
-        "icon": "fas fa-dove",
-        "title": "Birdlife",
-        "description": "Species like hornbills, drongos, and kingfishers are commonly seen."
-      }
-    ],
-    "conclusion": [
-      "The Devkund forest region offers a serene habitat for wildlife.",
-      "Visitors are encouraged to maintain cleanliness and avoid disturbing the ecosystem."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-train",
@@ -172,5 +156,24 @@
       "icon": "fas fa-leaf",
       "description": "Avoid littering and maintain the natural sanctity of the place."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Though Devkund is a freshwater waterfall, the surrounding ecosystem is rich in biodiversity.",
+    "items": [
+      {
+        "icon": "fas fa-frog",
+        "title": "Amphibians and Reptiles",
+        "description": "Tree frogs, lizards, and small snakes can be spotted around the moist forest floor."
+      },
+      {
+        "icon": "fas fa-dove",
+        "title": "Birdlife",
+        "description": "Species like hornbills, drongos, and kingfishers are commonly seen."
+      }
+    ],
+    "conclusion": [
+      "The Devkund forest region offers a serene habitat for wildlife.",
+      "Visitors are encouraged to maintain cleanliness and avoid disturbing the ecosystem."
+    ]
+  }
 }

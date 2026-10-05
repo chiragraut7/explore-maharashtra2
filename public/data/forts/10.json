@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/forts/10.jpg",
   "insideBannerImage": "/assets/images/forts/10/bannerimg.jpg",
   "color": "#4b3621",
-  "coordinates": { "lat": 19.1983, "lng": 73.8617 },
+  "coordinates": {
+    "lat": 19.1983,
+    "lng": 73.8617
+  },
   "overview": [
     "Shivneri Fort, located near Junnar in Pune district, holds immense historical importance as the birthplace of Chhatrapati Shivaji Maharaj in 1630. It stands as a symbol of Maratha pride, courage, and the beginnings of the Swarajya movement.",
     "The fort, known for its strong defensive architecture and spiritual significance, features several ancient structures, water reservoirs, and scenic views of the surrounding Sahyadri ranges."
@@ -115,25 +118,6 @@
       "value": "Spiritual significance"
     }
   ],
-  "marineLife": {
-    "intro": "While not coastal, Shivneri Fort’s ecosystem includes dry deciduous vegetation and occasional sightings of birds and small animals.",
-    "items": [
-      {
-        "icon": "fa-solid fa-dove",
-        "title": "Birdlife",
-        "description": "Commonly spotted species include mynas, bulbuls, and eagles."
-      },
-      {
-        "icon": "fa-solid fa-leaf",
-        "title": "Fort Vegetation",
-        "description": "Sparse dry shrubs and grasses typical of the Deccan plateau."
-      }
-    ],
-    "conclusion": [
-      "The natural environment around Shivneri adds to the beauty of the fort.",
-      "Visitors are encouraged to keep the fort premises clean."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-road",
@@ -172,5 +156,24 @@
       "icon": "fa-solid fa-shoe-prints",
       "description": "Wear comfortable shoes for climbing the stone steps leading up to the fort."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "While not coastal, Shivneri Fort’s ecosystem includes dry deciduous vegetation and occasional sightings of birds and small animals.",
+    "items": [
+      {
+        "icon": "fa-solid fa-dove",
+        "title": "Birdlife",
+        "description": "Commonly spotted species include mynas, bulbuls, and eagles."
+      },
+      {
+        "icon": "fa-solid fa-leaf",
+        "title": "Fort Vegetation",
+        "description": "Sparse dry shrubs and grasses typical of the Deccan plateau."
+      }
+    ],
+    "conclusion": [
+      "The natural environment around Shivneri adds to the beauty of the fort.",
+      "Visitors are encouraged to keep the fort premises clean."
+    ]
+  }
 }

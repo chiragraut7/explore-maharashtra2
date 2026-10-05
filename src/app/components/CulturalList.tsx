@@ -1,6 +1,6 @@
 'use client'
 
-import React, { useEffect, useState } from 'react'
+import React from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
 import { motion, useScroll, useTransform } from 'framer-motion'
@@ -18,8 +18,8 @@ interface Cultural {
   color?: string
 }
 
-const CulturalList: React.FC = () => {
-  const [items, setItems] = useState<Cultural[]>([])
+const CulturalList = ({ initialItems = [] }: { initialItems?: any[] }) => {
+  const items = initialItems
   const { language } = useLanguage()
   const { scrollYProgress } = useScroll()
 
@@ -27,18 +27,6 @@ const CulturalList: React.FC = () => {
   const yImage = useTransform(scrollYProgress, [0, 1], [0, -110])
   const yText = useTransform(scrollYProgress, [0, 1], [0, 70])
 
-  useEffect(() => {
-    const fetchItems = async () => {
-      try {
-        const res = await fetch('/api/culture')
-        const json = await res.json()
-        if (json.success) setItems(json.data.slice(0, 5))
-      } catch (err) {
-        console.error('Failed to fetch culture data', err)
-      }
-    }
-    fetchItems()
-  }, [])
 
   const generateSlug = (id?: string) =>
     (id || '').toLowerCase().replace(/\s+/g, '-').replace(/[^\w-]+/g, '')

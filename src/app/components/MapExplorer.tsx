@@ -1,13 +1,33 @@
 "use client";
 
-import { MapContainer, TileLayer, Marker, Popup, useMap } from 'react-leaflet';
-import { useState, useEffect } from 'react';
+import { MAP_TILE_URL, MAP_ATTRIBUTION } from '@/lib/mapTiles';
+
+import { MapContainer, TileLayer, Marker, Popup, ZoomControl, useMap } from 'react-leaflet';
+import { useEffect } from 'react';
 import 'leaflet/dist/leaflet.css';
 import L from 'leaflet';
 import Link from 'next/link';
 
-export default function MapExplorer({ locations, category }: any) {
-  const [userPos, setUserPos] = useState<[number, number] | null>(null);
+function RecenterMap({ coordinates, locations }: { coordinates?: { lat: number; lng: number }; locations: { coordinates?: { lat: number; lng: number } }[] }) {
+  const map = useMap();
+  useEffect(() => {
+    const frame = () => {
+      map.invalidateSize();
+      if (coordinates) map.setView([coordinates.lat, coordinates.lng], 10);
+      else {
+        const points = locations.flatMap(location => location.coordinates && Number.isFinite(location.coordinates.lat) && Number.isFinite(location.coordinates.lng) ? [[location.coordinates.lat, location.coordinates.lng] as [number, number]] : []);
+        if (points.length) map.fitBounds(points, { padding: [40, 40], maxZoom: 11 });
+      }
+    };
+    frame();
+    const observer = new ResizeObserver(frame);
+    observer.observe(map.getContainer());
+    return () => observer.disconnect();
+  }, [map, coordinates, locations]);
+  return null;
+}
+export default function MapExplorer({ locations, category, userCoords }: any) {
+  const userPos: [number, number] | null = userCoords ? [userCoords.lat, userCoords.lng] : null;
   const position: [number, number] = [19.7515, 75.7139]; // Maharashtra Center
 
   // ✅ Premium Radar Marker
@@ -26,39 +46,20 @@ export default function MapExplorer({ locations, category }: any) {
     });
   };
 
-  function LocationButton() {
-    const map = useMap();
-    const handleLocate = () => {
-      map.locate().on("locationfound", (e) => {
-        setUserPos([e.latlng.lat, e.latlng.lng]);
-        map.flyTo(e.latlng, 12, { animate: true });
-      });
-    };
-
-    return (
-      <div className="leaflet-bottom leaflet-right mb-5 me-3">
-        <div className="leaflet-control">
-          <button onClick={handleLocate} className="premium-gps-btn">
-            <i className="fas fa-location-arrow"></i>
-          </button>
-        </div>
-      </div>
-    );
-  }
-
   const openGoogleMaps = (lat: number, lng: number) => {
-    window.open(`https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}`, '_blank');
+    window.open(`https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}`, '_blank', 'noopener,noreferrer');
   };
 
   return (
     <div className="w-100 h-100 map-luxury-container">
       <MapContainer center={position} zoom={7} zoomControl={false} style={{ height: "100%", width: "100%", background: '#0a0a0a' }}>
+        <ZoomControl position="topright" />
         <TileLayer
-          url="https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png"
-          attribution='&copy; CARTO'
+          url={MAP_TILE_URL}
+          attribution={MAP_ATTRIBUTION}
         />
         
-        <LocationButton />
+        <RecenterMap coordinates={userCoords} locations={locations} />
 
         {locations.map((loc: any) => (
           loc.coordinates && (
@@ -82,7 +83,7 @@ export default function MapExplorer({ locations, category }: any) {
                         <Link href={`/${category}/${loc.urlId || loc.id}`} className="flex-grow-1 popup-btn-guide">
                            GUIDE <i className="fas fa-book-open ms-1"></i>
                         </Link>
-                        <button onClick={() => openGoogleMaps(loc.coordinates.lat, loc.coordinates.lng)} className="popup-btn-nav">
+                        <button aria-label={`Get directions to ${loc.title}`} onClick={() => openGoogleMaps(loc.coordinates.lat, loc.coordinates.lng)} className="popup-btn-nav">
                            <i className="fas fa-directions"></i>
                         </button>
                     </div>

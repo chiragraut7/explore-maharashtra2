@@ -1,197 +1,102 @@
-"use client";
+﻿"use client";
 
-import React, { useEffect, useState } from "react";
-import AOS from "aos";
-import "aos/dist/aos.css";
 import Link from "next/link";
 import Image from "next/image";
 import dynamic from "next/dynamic";
-import { motion } from "framer-motion";
-
-// Context & Components
+import { useState } from "react";
+import type { Item } from "./types";
 import { useLanguage } from "./components/context/LanguageContext";
-import BeachList from "./components/beaches/BeachList";
-import HillList from "./components/HillList";
-import FortList from "./components/FortList";
-import NatureList from "./components/NatureList";
-import ReligiousList from "./components/ReligiousList";
-import CulturalList from "./components/CulturalList";
 import Translator from "./components/commonComponents/Translator";
 
-import type { Metadata } from 'next'
-
-export const metadata: Metadata = {
-  // 'absolute' ensures the title ignores the "%s | Explore Maharashtra" template
-  // This prevents it from looking like "Home | Explore Maharashtra"
-  title: {
-    absolute: "Explore Maharashtra: The Ultimate Heritage & Travel Guide" 
-  },
-  
-  description: "Your complete guide to Maharashtra tourism. Discover hidden Konkan beaches, trek the majestic Sahyadri forts, explore misty hill stations like Mahabaleshwar, and experience the divine spiritual journeys of Shirdi and Ashtavinayak.",
-  
-  keywords: [
-    "Maharashtra Tourism", 
-    "Konkan Beaches", 
-    "Shivaji Maharaj Forts", 
-    "Mahabaleshwar", 
-    "Lonavala", 
-    "Shirdi", 
-    "Tarkarli", 
-    "Western Ghats"
-  ],
-
-  // Open Graph (For how it looks when shared on WhatsApp/Facebook)
-  openGraph: {
-    title: "Explore Maharashtra | Land of Saints & Warriors",
-    description: "Plan your perfect trip. From 720km of coastline to the highest peaks of the Sahyadris.",
-    url: "https://goexploremaharashtra.in",
-    siteName: "Explore Maharashtra",
-    locale: "en_IN",
-    type: "website",
-    images: [
-      {
-        url: "/assets/images/bannerImages/beaches.jpg", // Uses your best banner image
-        width: 1200,
-        height: 630,
-        alt: "Sunset over the Konkan Coast",
-      },
-    ],
-  },
-
-};
-// Animated Counter Hook/Component
-const CountingNumber = ({ value }: { value: number }) => {
-  const [displayValue, setDisplayValue] = useState(0);
-  useEffect(() => {
-    let start = 0;
-    if (value === 0) return;
-    const duration = 1500;
-    const incrementTime = Math.max(duration / value, 30);
-    const timer = setInterval(() => {
-      start += 1;
-      setDisplayValue(start);
-      if (start >= value) {
-        setDisplayValue(value);
-        clearInterval(timer);
-      }
-    }, incrementTime);
-    return () => clearInterval(timer);
-  }, [value]);
-  return <>{displayValue}</>;
+const InteractiveMap = dynamic(() => import("./components/InteractiveMap"), {
+  ssr: false,
+  loading: () => <div className="atlas-loading" role="status">Loading your Maharashtra map…</div>,
+});
+const interests = [
+  { id: "beaches", title: "Coastal escapes", subtitle: "A little closer to the sea", link: "/beaches", image: "beaches.jpg", icon: "fa-umbrella-beach" },
+  { id: "hill-stations", title: "Into the hills", subtitle: "Take the scenic route", link: "/hills", image: "hill_stations.jpg", icon: "fa-mountain-sun" },
+  { id: "forts", title: "Stories in stone", subtitle: "Walk through history", link: "/forts", image: "forts.jpg", icon: "fa-chess-rook" },
+  { id: "wildlife", title: "The wild side", subtitle: "Find your quieter world", link: "/nature", image: "wildlife_nature.jpg", icon: "fa-paw" },
+  { id: "religious", title: "Sacred journeys", subtitle: "Places that move you", link: "/religious", image: "religious_places.jpg", icon: "fa-gopuram" },
+  { id: "culture", title: "Living traditions", subtitle: "Meet Maharashtra’s soul", link: "/culture", image: "cultural_unique.jpg", icon: "fa-masks-theater" },
+];
+const collectionNames: Record<string, string> = {
+  beaches: "Beaches", hills: "Hill stations", forts: "Forts",
+  nature: "Nature", religious: "Sacred places", culture: "Culture",
 };
 
-const InteractiveMap = dynamic(() => import("./components/InteractiveMap"), { ssr: false });
-import useFastParallax from "@/hooks/useFastParallax";
-
-export default function Home({ categoryData = {} }: { categoryData?: any }) {
+export default function Home({ categoryData = {}, collections = {} }: {
+  categoryData?: Record<string, { count: number }>;
+  collections?: Record<string, Item[]>;
+}) {
   const { language } = useLanguage();
+  const [selectedCollection, setSelectedCollection] = useState("beaches");
+  const selectedInterest = interests.find(interest => interest.link === `/${selectedCollection}`)!;
+  const featuredItems = (collections[selectedCollection] || []).slice(0, 3);
+  const total = Object.values(categoryData).reduce((sum, item) => sum + item.count, 0);
+  const t = (text: string) => <Translator text={text} targetLang={language} />;
 
-  useEffect(() => {
-    AOS.init({ duration: 1000, once: true });
-  }, []);
-
-  useFastParallax({ multiplier: 1.6, disableBelow: 768 });
-
-  const sections = [
-    { id: "beaches", title: "Beaches", icon: "fa-umbrella-beach", link: "/beaches", color: "#00aaff" },
-    { id: "hill-stations", title: "Hill Stations", icon: "fa-mountain-sun", link: "/hills", color: "#4caf50" },
-    { id: "forts", title: "Forts", icon: "fa-chess-rook", link: "/forts", color: "#795548" },
-    { id: "wildlife", title: "Wildlife", icon: "fa-paw", link: "/nature", color: "#ff9800" },
-    { id: "religious", title: "Religious", icon: "fa-gopuram", link: "/religious", color: "#e91e63" },
-    { id: "culture", title: "Culture", icon: "fa-masks-theater", link: "/culture", color: "#673ab7" },
-  ];
-
-  return (
-    <main className="bg-light-soft">
-      {/* 1. HERO SECTION */}
-      <header className="hero-editorial">
-        <div className="hero-visual-pane">
-          <div className="hero-bg-zoom">
-            <Image src="/assets/images/maharashtra-hero.jpg" alt="Hero" fill priority className="object-cover" />
-            <div className="hero-vignette"></div>
-          </div>
+  return <div className="discovery-home">
+    <header className="discovery-hero">
+      <Image src="/assets/images/maharashtra-hero.jpg" alt="Maharashtra’s mountain landscape and historic architecture" fill priority sizes="100vw" className="discovery-hero-image" />
+      <div className="discovery-hero-shade" />
+      <div className="container discovery-hero-content">
+        <p className="discovery-eyebrow"><span />{t("Many worlds. One Maharashtra.")}</p>
+        <h1>{t("A place for your")}<br /><em>{t("next great story.")}</em></h1>
+        <p className="discovery-hero-copy">{t("Misty Sahyadri mornings. Unhurried Konkan afternoons. Forts with a thousand stories. Discover the Maharashtra that stays with you.")}</p>
+        <div className="discovery-actions">
+          <a className="discovery-button" href="#discover">{t("Find your escape")}<span aria-hidden="true">↗</span></a>
+          <a className="discovery-button discovery-button-ghost" href="#explore-map"><i className="fas fa-map" aria-hidden="true" />{t("Explore the map")}</a>
         </div>
-        <div className="hero-content-pane">
-          <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} className="content-wrapper">
-            <div className="editorial-badge">
-              <span className="dot"></span>
-              <Translator text="The Great State" targetLang={language} />
-            </div>
-            <h1 className="display-1 fw-900 text-white mb-4">Explore <br /> <span className="text-outline">Maharashtra</span></h1>
-          </motion.div>
-        </div>
-      </header>
-
-      {/* 2. BENTO CATEGORY GRID */}
-      <section className="container py-5 position-relative" id="overview" style={{ zIndex: 2 }}>
-        <div className="text-center mb-5" data-aos="fade-up">
-            <span className="badge bg-white border text-dark px-3 py-2 rounded-pill text-uppercase letter-spacing-2 fw-bold mb-3 shadow-sm">
-                <Translator text="Discover by Interest" targetLang={language} />
-            </span>
-            <h2 className="display-5 fw-bold mt-2"><Translator text="Choose Your Adventure" targetLang={language} /></h2>
-        </div>
-
-        <div className="row row-cols-2 row-cols-md-3 row-cols-lg-6 g-3">
-          {sections.map((section, idx) => (
-            <div key={section.id} data-aos="fade-up" data-aos-delay={idx * 100}>
-              <Link href={section.link} className="text-decoration-none">
-                <motion.div whileHover={{ y: -10, scale: 1.02 }} className="category-card h-100">
-                  <div className="card-blob" style={{ background: section.color }}></div>
-                  <div className="card-content">
-                      <div className="icon-squircle mb-2" style={{ backgroundColor: `${section.color}15`, color: section.color }}>
-                        <i className={`fas ${section.icon} fs-4`}></i>
-                      </div>
-
-                      <div className="d-flex flex-column align-items-center mb-1">
-                        <span className="fw-900 lh-1" style={{ color: section.color, fontSize: '2.4rem', letterSpacing: '-1.5px' }}>
-                           <CountingNumber value={categoryData[section.id]?.count || 0} />
-                        </span>
-                        <span className="text-muted fw-bold text-uppercase" style={{ fontSize: '0.6rem', letterSpacing: '1px' }}>
-                          <Translator text="Places" targetLang={language} />
-                        </span>
-                      </div>
-                      
-                      <h3 className="h6 fw-bold text-dark mb-1"><Translator text={section.title} targetLang={language} /></h3>
-
-                      <div className="mt-2 d-flex align-items-center gap-1" style={{ opacity: 0.5 }}>
-                        <i className="far fa-clock" style={{ fontSize: '0.5rem' }}></i>
-                        <span style={{ fontSize: '0.55rem', fontWeight: 600 }}>
-                          Updated {categoryData[section.id]?.lastUpdated || 'Recently'}
-                        </span>
-                      </div>
-                  </div>
-                </motion.div>
-              </Link>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* 3. MAP & LISTS */}
-      <section className="container mb-5"><InteractiveMap /></section>
-      <div className="content-staggered">
-        <BeachList /> <HillList /> <FortList /> <NatureList /> <ReligiousList /> <CulturalList />
       </div>
-
-      <style jsx global>{`
-        .bg-light-soft { background-color: #f9f9f9; }
-        .fw-900 { font-weight: 900; }
-        .hero-editorial { position: relative; height: 100vh; display: flex; background: #0a0a0a; overflow: hidden; }
-        .hero-visual-pane { position: absolute; inset: 0; width: 100%; z-index: 1; }
-        .hero-bg-zoom { position: absolute; inset: 0; animation: slowZoom 40s infinite alternate linear; }
-        .hero-vignette { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0) 50%, rgba(0,0,0,0.8) 100%); z-index: 2; }
-        @keyframes slowZoom { from { transform: scale(1); } to { transform: scale(1.15); } }
-        .hero-content-pane { position: relative; z-index: 3; width: 100%; display: flex; align-items: center; justify-content: center; padding: 0 10%; }
-        .editorial-badge { display: inline-flex; align-items: center; gap: 10px; background: rgba(255, 255, 255, 0.15); backdrop-filter: blur(10px); padding: 8px 20px; border-radius: 100px; color: #fff; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; font-size: 0.75rem; border: 1px solid rgba(255,255,255,0.2); margin-bottom: 2rem; }
-        .dot { width: 6px; height: 6px; background: #00aaff; border-radius: 50%; }
-        .text-outline { color: transparent; -webkit-text-stroke: 1px rgba(255,255,255,0.9); font-style: italic; font-family: serif; }
-        .category-card { position: relative; background: #ffffff; border-radius: 24px; padding: 1.5rem; text-align: center; border: 1px solid rgba(0,0,0,0.04); box-shadow: 0 10px 30px rgba(0,0,0,0.02); overflow: hidden; transition: all 0.4s ease; display: flex; flex-direction: column; align-items: center; justify-content: center; }
-        .category-card:hover { box-shadow: 0 20px 40px rgba(0,0,0,0.08); border-color: transparent; }
-        .card-blob { position: absolute; top: -20%; right: -20%; width: 120px; height: 120px; border-radius: 50%; opacity: 0.15; filter: blur(40px); transition: transform 0.5s ease; }
-        .category-card:hover .card-blob { transform: scale(1.5); }
-        .icon-squircle { width: 64px; height: 64px; border-radius: 20px; display: flex; align-items: center; justify-content: center; margin-bottom: 0.5rem; transition: transform 0.4s ease; }
-        .category-card:hover .icon-squircle { transform: rotate(-10deg) scale(1.1); }
-      `}</style>
-    </main>
-  );
+      <div className="discovery-hero-bottom container"><span>{t("Explore Maharashtra • India")}</span><a href="#discover">{t("A little curiosity goes a long way")} <span aria-hidden="true">↓</span></a></div>
+    </header>
+    <div className="discovery-intro-strip"><div className="container">
+      <p><strong>{total || "Six collections of"}</strong> {t("guides to get you going")}</p>
+      <span>{t("Coastlines & mountain trails")}</span><span>{t("Heritage & living traditions")}</span><span>{t("Your next adventure starts here")}</span>
+    </div></div>
+    <section className="container discovery-section" id="discover" aria-labelledby="discover-title">
+      <div className="discovery-section-heading"><div><p className="site-eyebrow">{t("Follow your curiosity")}</p><h2 id="discover-title">{t("What’s your kind of escape?")}</h2></div><p>{t("From salt in the air to clouds at your feet, find a journey that feels like you.")}</p></div>
+      <div className="discovery-interest-grid">
+        {interests.map((interest, index) => <Link href={interest.link} className="discovery-interest" key={interest.id}>
+          <Image src={`/assets/images/${interest.image}`} alt="" fill sizes="(max-width: 575px) 100vw, (max-width: 991px) 50vw, 33vw" />
+          <div className="discovery-interest-shade" />
+          <span className="discovery-interest-number">0{index + 1} / <i className={`fas ${interest.icon}`} aria-hidden="true" /></span>
+          <span className="discovery-interest-count">{categoryData[interest.id]?.count || 0} {t("guides")}</span>
+          <div className="discovery-interest-copy"><p>{t(interest.subtitle)}</p><h3>{t(interest.title)}</h3></div>
+          <span className="discovery-interest-arrow" aria-hidden="true">↗</span>
+        </Link>)}
+      </div>
+    </section>
+    <section className="container discovery-story" aria-labelledby="story-title">
+      <div className="discovery-story-image"><Image src="/assets/images/hillsHomeImg.jpg" alt="Green hills of the Sahyadris" fill sizes="(max-width: 767px) 100vw, 50vw" /><span>{t("The Sahyadris, Maharashtra")}</span></div>
+      <div className="discovery-story-copy"><p className="site-eyebrow">{t("A change of scenery")}</p><h2 id="story-title">{t("Less rush.")}<br /><em>{t("More wonder.")}</em></h2><p>{t("You don’t always need to go far to feel a world away. Follow a winding hill road, linger in a coastal village, or see a familiar place with fresh eyes.")}</p><Link href="/hills" className="discovery-text-link">{t("Discover the hill country")} <span aria-hidden="true">↗</span></Link></div>
+    </section>
+    <section className="container discovery-section discovery-atlas" id="explore-map" aria-labelledby="atlas-title">
+      <div className="discovery-section-heading"><div><p className="site-eyebrow">{t("Let the map inspire you")}</p><h2 id="atlas-title">{t("Your next stop, somewhere here.")}</h2></div><p>{t("Explore destinations across Maharashtra and find the places you’d love to connect.")}</p></div>
+      <div className="discovery-map-frame"><InteractiveMap /></div>
+    </section>
+    <section className="container discovery-featured" aria-labelledby="featured-title">
+      <div className="discovery-section-heading">
+        <div><p className="site-eyebrow">{t("A few places to begin")}</p><h2 id="featured-title">{t("Find a place that calls to you.")}</h2></div>
+        <Link className="discovery-text-link" href={`/${selectedCollection}`}>{t(`View all ${collectionNames[selectedCollection].toLowerCase()}`)} <span aria-hidden="true">↗</span></Link>
+      </div>
+      <div className="discovery-collection-filters" role="group" aria-label="Choose a destination collection">
+        {interests.map(interest => {
+          const category = interest.link.slice(1);
+          return <button key={category} type="button" aria-pressed={selectedCollection === category} aria-controls="featured-destinations" onClick={() => setSelectedCollection(category)}>
+            <i className={`fas ${interest.icon}`} aria-hidden="true" />{t(collectionNames[category])}
+          </button>;
+        })}
+      </div>
+      <div id="featured-destinations" className="discovery-destination-grid" aria-live="polite" aria-atomic="true">
+        {featuredItems.map(item => <Link className="discovery-destination" href={`/${selectedCollection}/${item.urlId || item.id}`} key={`${selectedCollection}-${item.id}`}>
+          <div className="discovery-destination-image"><Image src={item.bannerImage || `/assets/images/${selectedInterest.image}`} alt={item.title || item.name || collectionNames[selectedCollection]} fill sizes="(max-width: 767px) 100vw, 33vw" onError={event => { event.currentTarget.srcset = ""; event.currentTarget.src = `/assets/images/${selectedInterest.image}`; }} /></div>
+          <div className="discovery-destination-copy"><span className="site-eyebrow">{t(collectionNames[selectedCollection])}</span><h3>{t(item.title || item.name || "Explore this destination")}</h3>{item.subtitle && <p>{t(item.subtitle)}</p>}<span className="discovery-destination-link">{t("Read the guide")} <span aria-hidden="true">↗</span></span></div>
+        </Link>)}
+        {featuredItems.length === 0 && <p>{t("Explore the full collection to find your next destination.")}</p>}
+      </div>
+    </section>
+    <section className="container discovery-food" aria-labelledby="food-title"><div><p className="site-eyebrow">{t("One more way to explore")}</p><h2 id="food-title">{t("Taste the stories of Maharashtra.")}</h2><p>{t("Discover regional dishes, familiar comforts, and the traditions behind every plate.")}</p><Link href="/cuisine" className="discovery-button">{t("Step into the heritage kitchen")} <span aria-hidden="true">↗</span></Link></div><span className="discovery-food-icon" aria-hidden="true"><i className="fas fa-utensils" /></span></section>
+  </div>;
 }

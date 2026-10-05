@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/nature/17.jpg",
   "insideBannerImage": "/assets/images/nature/17/bannerimg.jpg",
   "color": "#3A8D8E",
-  "coordinates": { "lat": 19.9761, "lng": 76.5072 },
+  "coordinates": {
+    "lat": 19.9761,
+    "lng": 76.5072
+  },
   "overview": [
     "Lonar Lake, located in the Buldhana district of Maharashtra, is one of the world’s only hyper-velocity impact crater lakes formed by a meteor strike about 52,000 years ago.",
     "This stunning natural wonder is surrounded by lush green forests, ancient temples, and unique biodiversity, making it both a geological and ecological treasure.",
@@ -116,25 +119,6 @@
       "value": "Religious Site"
     }
   ],
-  "marineLife": {
-    "intro": "Despite its saline and alkaline nature, Lonar Lake supports unique microbial life that thrives in extreme conditions.",
-    "items": [
-      {
-        "icon": "fas fa-bacterium",
-        "title": "Microbial Diversity",
-        "description": "The lake hosts rare bacteria and algae species adapted to its unusual chemistry."
-      },
-      {
-        "icon": "fas fa-frog",
-        "title": "Amphibians and Birds",
-        "description": "The surrounding forest shelters frogs, reptiles, and migratory birds that depend on the lake ecosystem."
-      }
-    ],
-    "conclusion": [
-      "Lonar Lake is an ecological wonder, balancing fragile biodiversity with geological history.",
-      "Visitors are advised to avoid disturbing the lake’s delicate ecosystem."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-train",
@@ -173,5 +157,24 @@
       "icon": "fas fa-ban",
       "description": "Avoid littering or entering the lake water—it is protected and scientifically sensitive."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Despite its saline and alkaline nature, Lonar Lake supports unique microbial life that thrives in extreme conditions.",
+    "items": [
+      {
+        "icon": "fas fa-bacterium",
+        "title": "Microbial Diversity",
+        "description": "The lake hosts rare bacteria and algae species adapted to its unusual chemistry."
+      },
+      {
+        "icon": "fas fa-frog",
+        "title": "Amphibians and Birds",
+        "description": "The surrounding forest shelters frogs, reptiles, and migratory birds that depend on the lake ecosystem."
+      }
+    ],
+    "conclusion": [
+      "Lonar Lake is an ecological wonder, balancing fragile biodiversity with geological history.",
+      "Visitors are advised to avoid disturbing the lake’s delicate ecosystem."
+    ]
+  }
 }

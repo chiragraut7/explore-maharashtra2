@@ -4,7 +4,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 
-const Footer = ({ color = "#E57717" }) => {
+const Footer = ({ color = "#efbb69" }) => {
   const navigationLinks = [
     { label: "Forts", href: "/forts" },
     { label: "Beaches", href: "/beaches" },
@@ -12,12 +12,14 @@ const Footer = ({ color = "#E57717" }) => {
     { label: "Wildlife", href: "/nature" },
     { label: "Religious", href: "/religious" },
     { label: "Culture", href: "/culture" },
+    { label: "Cuisine", href: "/cuisine" },
   ];
 
   // Essential for AdSense Approval
   const legalLinks = [
     { label: "About Us", href: "/about" },
     { label: "Contact Us", href: "/contact" },
+    { label: "Editorial Standards", href: "/editorial-policy" },
     { label: "Privacy Policy", href: "/privacy-policy" },
     { label: "Terms & Conditions", href: "/terms" },
   ];
@@ -36,9 +38,10 @@ const Footer = ({ color = "#E57717" }) => {
         <div className="row align-items-center justify-content-center g-4">
           <div className="col-lg-12 text-center">
             <h2 className="display-5 fw-bold text-white my-0 tracking-tight">
-              Begin your odyssey into the <br />
-              <span style={{ color }}>Great Deccan Plateau.</span>
+              There’s always more <br />
+              <span style={{ color }}>Maharashtra to discover.</span>
             </h2>
+            <Link href="/forts" className="discovery-button footer-cta">Find your next adventure <span aria-hidden="true">↗</span></Link>
           </div>
         </div>
       </div>
@@ -67,6 +70,7 @@ const Footer = ({ color = "#E57717" }) => {
                 {socialLinks.map((s) => (
                   <Link
                     key={s.icon}
+                    aria-label={`Explore Maharashtra on ${s.icon}`}
                     href={s.href}
                     className="social-neon"
                     // style={{ "--accent": color } as any}
@@ -129,8 +133,8 @@ const Footer = ({ color = "#E57717" }) => {
 
           {/* CREDITS */}
           <div className="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 pb-3">
-            <p className="mb-0 small text-secondary opacity-50 text-center">
-              © {new Date().getFullYear()} **Explore Maharashtra**. All rights reserved.
+            <p className="mb-0 small text-secondary text-center footer-credit">
+              © {new Date().getFullYear()} Explore Maharashtra. All rights reserved.
             </p>
           </div>
         </div>

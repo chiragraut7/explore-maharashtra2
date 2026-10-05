@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/nature/13.jpg",
   "insideBannerImage": "/assets/images/nature/13/bannerimg.jpg",
   "color": "#2E7D32",
-  "coordinates": { "lat": 16.3837, "lng": 73.8635 },
+  "coordinates": {
+    "lat": 16.3837,
+    "lng": 73.8635
+  },
   "overview": [
     "Nestled in the Sahyadri mountain ranges near Kolhapur, Dajipur Wildlife Sanctuary, also known as the Bison Sanctuary, is a lush forest reserve famous for its rich biodiversity and scenic beauty.",
     "The sanctuary is home to the Indian Bison (Gaur), leopards, deer, and a variety of birds and reptiles. Surrounded by dense forests, waterfalls, and serene hills, it offers a peaceful retreat for nature lovers.",
@@ -116,25 +119,6 @@
       "value": "Historical Site"
     }
   ],
-  "marineLife": {
-    "intro": "Though not a marine site, Dajipur supports a rich diversity of terrestrial and aquatic wildlife species across its forest streams and ponds.",
-    "items": [
-      {
-        "icon": "fas fa-frog",
-        "title": "Amphibians and Reptiles",
-        "description": "The region is home to frogs, lizards, and snakes that thrive in moist forest habitats."
-      },
-      {
-        "icon": "fas fa-dove",
-        "title": "Birdlife",
-        "description": "Species like Malabar whistling thrush, hornbills, and peafowls are commonly spotted here."
-      }
-    ],
-    "conclusion": [
-      "The biodiversity of Dajipur reflects the ecological richness of the Western Ghats.",
-      "Visitors are encouraged to respect wildlife and maintain silence during safaris."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-bus",
@@ -173,5 +157,23 @@
       "icon": "fas fa-leaf",
       "description": "Avoid plastic waste and maintain the ecological balance of the sanctuary."
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fas fa-frog",
+        "title": "Amphibians and Reptiles",
+        "description": "The region is home to frogs, lizards, and snakes that thrive in moist forest habitats."
+      },
+      {
+        "icon": "fas fa-dove",
+        "title": "Birdlife",
+        "description": "Species like Malabar whistling thrush, hornbills, and peafowls are commonly spotted here."
+      }
+    ],
+    "conclusion": [
+      "The biodiversity of Dajipur reflects the ecological richness of the Western Ghats.",
+      "Visitors are encouraged to respect wildlife and maintain silence during safaris."
+    ]
+  }
 }

@@ -1,6 +1,6 @@
 'use client'
 
-import React, { useEffect, useState } from 'react'
+import React from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
 
@@ -17,22 +17,10 @@ interface Hill {
   color?: string
 }
 
-const HillList: React.FC = () => {
-  const [hills, setHills] = useState<Hill[]>([])
+const HillList = ({ initialItems = [] }: { initialItems?: any[] }) => {
+  const hills = initialItems
   const { language } = useLanguage()
 
-  useEffect(() => {
-    const fetchHills = async () => {
-      try {
-        const res = await fetch('/api/hills')
-        const json = await res.json()
-        if (json.success) setHills(json.data.slice(0, 5))
-      } catch (err) {
-        console.error('Failed to fetch hills', err)
-      }
-    }
-    fetchHills()
-  }, [])
 
   const generateSlug = (id?: string) =>
     (id || '').toLowerCase().replace(/\s+/g, '-').replace(/[^\w-]+/g, '')

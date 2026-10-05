@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/religious/36.jpg",
   "insideBannerImage": "/assets/images/religious/36/bannerimg.jpg",
   "color": "#4b2e83",
-  "coordinates": { "lat": 16.5911, "lng": 74.6947 },
+  "coordinates": {
+    "lat": 16.5911,
+    "lng": 74.6947
+  },
   "overview": [
     "The Kopeshwar Temple, located in Khidrapur near Kolhapur, is one of Maharashtra’s finest examples of Chalukyan-style architecture dedicated to Lord Shiva and Lord Vishnu.",
     "Built around the 12th century by the Shilahara rulers, the temple features intricately carved stone pillars, sculptures, and panels depicting mythological scenes from the Puranas.",
@@ -125,25 +128,6 @@
       "value": "Cultural Hub"
     }
   ],
-  "marineLife": {
-    "intro": "Although inland, the Krishna River supports diverse aquatic and avian life around Khidrapur.",
-    "items": [
-      {
-        "icon": "fa-solid fa-fish",
-        "title": "Freshwater Species",
-        "description": "Local fish and aquatic birds frequent the calm waters near the temple."
-      },
-      {
-        "icon": "fa-solid fa-leaf",
-        "title": "Natural Harmony",
-        "description": "The temple surroundings host vibrant flora that complements its peaceful riverside setting."
-      }
-    ],
-    "conclusion": [
-      "Kopeshwar’s riverside location enhances its spiritual aura.",
-      "Visitors find solace in both the temple’s architecture and its natural serenity."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-train",
@@ -190,5 +174,24 @@
       "icon": "fa-solid fa-camera",
       "description": "Carry a camera to capture intricate carvings and temple details."
     }
-  ]
+  ],
+  "ecology": {
+    "intro": "Although inland, the Krishna River supports diverse aquatic and avian life around Khidrapur.",
+    "items": [
+      {
+        "icon": "fa-solid fa-fish",
+        "title": "Freshwater Species",
+        "description": "Local fish and aquatic birds frequent the calm waters near the temple."
+      },
+      {
+        "icon": "fa-solid fa-leaf",
+        "title": "Natural Harmony",
+        "description": "The temple surroundings host vibrant flora that complements its peaceful riverside setting."
+      }
+    ],
+    "conclusion": [
+      "Kopeshwar’s riverside location enhances its spiritual aura.",
+      "Visitors find solace in both the temple’s architecture and its natural serenity."
+    ]
+  }
 }

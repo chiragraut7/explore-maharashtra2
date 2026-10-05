@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/forts/15.jpg",
   "insideBannerImage": "/assets/images/forts/15/bannerimg.jpg",
   "color": "#4338ca",
-  "coordinates": { "lat": 19.3303, "lng": 72.7936 },
+  "coordinates": {
+    "lat": 19.3303,
+    "lng": 72.7936
+  },
   "overview": [
     "Vasai Fort, also known as Fort Bassein, is a massive coastal fort located in Vasai near Mumbai. Built by the Portuguese in the 16th century, it served as the northern capital of Portuguese India before falling to the Marathas under Chimaji Appa in 1739.",
     "Today, the fort stands as a picturesque ruin surrounded by palm groves and the Arabian Sea, offering a glimpse into the colonial era of India’s western coast."
@@ -115,25 +118,6 @@
       "value": "Scenic Points"
     }
   ],
-  "marineLife": {
-    "intro": "While Vasai is more historical than marine, its coastline supports a thriving coastal ecosystem.",
-    "items": [
-      {
-        "icon": "fa-solid fa-fish",
-        "title": "Coastal Biodiversity",
-        "description": "The nearby creeks are home to fish, crabs, and mangrove habitats."
-      },
-      {
-        "icon": "fa-solid fa-water",
-        "title": "Scenic Shoreline",
-        "description": "The coastal waters around Vasai provide a calm and scenic backdrop for the fort."
-      }
-    ],
-    "conclusion": [
-      "Vasai Fort offers a rare blend of nature and history by the Arabian Sea.",
-      "It remains a favorite weekend destination for Mumbaikars and history enthusiasts."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fa-solid fa-train",
@@ -172,5 +156,23 @@
       "icon": "fa-solid fa-camera",
       "description": "The fort is a photographer’s paradise — carry extra batteries!"
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fa-solid fa-fish",
+        "title": "Coastal Biodiversity",
+        "description": "The nearby creeks are home to fish, crabs, and mangrove habitats."
+      },
+      {
+        "icon": "fa-solid fa-water",
+        "title": "Scenic Shoreline",
+        "description": "The coastal waters around Vasai provide a calm and scenic backdrop for the fort."
+      }
+    ],
+    "conclusion": [
+      "Vasai Fort offers a rare blend of nature and history by the Arabian Sea.",
+      "It remains a favorite weekend destination for Mumbaikars and history enthusiasts."
+    ]
+  }
 }

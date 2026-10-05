@@ -6,7 +6,10 @@
   "bannerImage": "/assets/images/nature/12.jpg",
   "insideBannerImage": "/assets/images/nature/12/bannerimg.jpg",
   "color": "#1b3a2d",
-  "coordinates": { "lat": 18.4236, "lng": 72.9303 },
+  "coordinates": {
+    "lat": 18.4236,
+    "lng": 72.9303
+  },
   "overview": [
     "Phansad Wildlife Sanctuary, located between Murud and Roha in Raigad district, is a hidden ecological gem of the Konkan coast. Spread over 52 square kilometers, it preserves the semi-evergreen coastal forest ecosystem of the Western Ghats.",
     "This sanctuary shelters over 700 plant species, 150 bird species, 30 mammals, and a rich variety of butterflies and reptiles. It’s an ideal spot for nature lovers, photographers, and eco-tourists seeking peace away from city life.",
@@ -116,25 +119,6 @@
       "value": "Wildlife Spot"
     }
   ],
-  "marineLife": {
-    "intro": "Although inland, Phansad’s proximity to the Konkan coast creates a blend of marine and terrestrial ecosystems.",
-    "items": [
-      {
-        "icon": "fas fa-frog",
-        "title": "Amphibians & Reptiles",
-        "description": "Tree frogs, monitor lizards, and snakes thrive in the humid environment."
-      },
-      {
-        "icon": "fas fa-bug",
-        "title": "Butterflies & Insects",
-        "description": "Home to colorful butterflies like the Blue Mormon and Southern Birdwing."
-      }
-    ],
-    "conclusion": [
-      "Phansad forms an ecological bridge between marine and forest ecosystems.",
-      "It supports rare reptiles, insects, and birds vital to the Konkan biodiversity chain."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-car",
@@ -173,5 +157,22 @@
       "icon": "fas fa-camera",
       "description": "Photography permitted; separate charge for professional cameras"
     }
-  ]
+  ],
+  "ecology": {
+    "items": [
+      {
+        "icon": "fas fa-frog",
+        "title": "Amphibians & Reptiles",
+        "description": "Tree frogs, monitor lizards, and snakes thrive in the humid environment."
+      },
+      {
+        "icon": "fas fa-bug",
+        "title": "Butterflies & Insects",
+        "description": "Home to colorful butterflies like the Blue Mormon and Southern Birdwing."
+      }
+    ],
+    "conclusion": [
+      "It supports rare reptiles, insects, and birds vital to the Konkan biodiversity chain."
+    ]
+  }
 }

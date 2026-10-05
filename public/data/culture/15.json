@@ -114,25 +114,6 @@
       "value": "Western Maharashtra"
     }
   ],
-  "marineLife": {
-    "intro": "While not coastal, Tamasha flourishes in Maharashtra’s cultural heartland, symbolizing the flow of art and emotion across communities.",
-    "items": [
-      {
-        "icon": "fas fa-heart",
-        "title": "Folk Passion",
-        "description": "The performers’ dedication keeps this centuries-old art form vibrant and relevant."
-      },
-      {
-        "icon": "fas fa-music",
-        "title": "Cultural Rhythm",
-        "description": "Music and rhythm connect the audience to the soul of Maharashtra."
-      }
-    ],
-    "conclusion": [
-      "Tamasha embodies Maharashtra’s living cultural heritage.",
-      "It bridges rural traditions with modern performing arts."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-train",
@@ -171,5 +152,24 @@
       "icon": "fas fa-ticket-alt",
       "description": "Book festival passes early during major cultural events in Pune or Kolhapur."
     }
-  ]
+  ],
+  "culturalContext": {
+    "intro": "While not coastal, Tamasha flourishes in Maharashtra’s cultural heartland, symbolizing the flow of art and emotion across communities.",
+    "items": [
+      {
+        "icon": "fas fa-heart",
+        "title": "Folk Passion",
+        "description": "The performers’ dedication keeps this centuries-old art form vibrant and relevant."
+      },
+      {
+        "icon": "fas fa-music",
+        "title": "Cultural Rhythm",
+        "description": "Music and rhythm connect the audience to the soul of Maharashtra."
+      }
+    ],
+    "conclusion": [
+      "Tamasha embodies Maharashtra’s living cultural heritage.",
+      "It bridges rural traditions with modern performing arts."
+    ]
+  }
 }

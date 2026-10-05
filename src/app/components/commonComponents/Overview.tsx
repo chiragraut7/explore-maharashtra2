@@ -72,7 +72,7 @@ const Overview: React.FC<OverviewProps> = ({ content, color = "#00aaff" }) => {
           {paragraphs.map((para, i) => (
             <motion.div
               key={i}
-              initial={{ opacity: 0, y: 10 }}
+              initial={false}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: i * 0.1 }}

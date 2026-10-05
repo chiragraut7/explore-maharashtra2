@@ -114,25 +114,6 @@
       "value": "Golden Festival"
     }
   ],
-  "marineLife": {
-    "intro": "Though not related to marine life, the Jatra embodies a spiritual ecosystem — connecting faith, culture, and local livelihood.",
-    "items": [
-      {
-        "icon": "fas fa-leaf",
-        "title": "Sustainability and Tradition",
-        "description": "Jatras preserve folk art and rural craftsmanship across generations."
-      },
-      {
-        "icon": "fas fa-heart",
-        "title": "Cultural Harmony",
-        "description": "Unites diverse communities in shared devotion and celebration."
-      }
-    ],
-    "conclusion": [
-      "The Jatra is more than a fair — it is a vibrant reflection of Maharashtra’s soul.",
-      "Its traditions continue to keep rural culture alive and thriving."
-    ]
-  },
   "howToReach": [
     {
       "icon": "fas fa-train",
@@ -179,5 +160,23 @@
       "icon": "fas fa-camera",
       "description": "Photography is allowed in fairs, but avoid using flash during temple rituals."
     }
-  ]
+  ],
+  "culturalContext": {
+    "items": [
+      {
+        "icon": "fas fa-leaf",
+        "title": "Sustainability and Tradition",
+        "description": "Jatras preserve folk art and rural craftsmanship across generations."
+      },
+      {
+        "icon": "fas fa-heart",
+        "title": "Cultural Harmony",
+        "description": "Unites diverse communities in shared devotion and celebration."
+      }
+    ],
+    "conclusion": [
+      "The Jatra is more than a fair — it is a vibrant reflection of Maharashtra’s soul.",
+      "Its traditions continue to keep rural culture alive and thriving."
+    ]
+  }
 }
