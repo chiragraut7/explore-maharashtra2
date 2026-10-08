@@ -71,6 +71,12 @@ const ModalContent: React.FC<ModalContentProps> = ({ modal, image }) => {
                         <Translator text={section.text ?? ''} targetLang={language} />
                       </h4>
                     );
+                  case 'h5':
+                    return (
+                      <h5 key={index} className={`accent-heading ${section.class || ''}`}>
+                        <Translator text={section.text ?? ''} targetLang={language} />
+                      </h5>
+                    );
                   case 'p':
                     return (
                       <p key={index} className={`article-para ${section.class || ''}`}>

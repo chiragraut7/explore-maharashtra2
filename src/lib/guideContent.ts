@@ -103,6 +103,7 @@ export function buildGuide(raw: unknown, category: string): Guide {
   const overviewLines = paragraphs(typeof data.overview === 'object' && !Array.isArray(data.overview) ? overview.description : data.overview);
   const sections: GuideSection[] = [
     { ...buildSection('overview', 'Overview', undefined), paragraphs: overviewLines },
+    buildSection('history', 'History & heritage', data.history),
     buildSection('highlights', category === 'culture' ? 'Why it matters' : 'Highlights', data.highlights),
     buildSection('context', 'Cultural context', data.culturalContext),
     buildSection('geography', category === 'culture' ? 'Regions & traditions' : 'Location & landscape', geography),

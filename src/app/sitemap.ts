@@ -13,7 +13,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     });
   }));
   return [
-    ...['', '/about', '/contact', '/editorial-policy', '/privacy-policy', '/terms', '/cuisine', ...CATEGORIES.map(c => `/${c}`)]
+    ...['', '/about', '/history', '/contact', '/editorial-policy', '/privacy-policy', '/terms', '/cuisine', ...CATEGORIES.map(c => `/${c}`)]
       .map(path => ({ url: `${SITE_URL}${path}` })),
     ...destinations.flat(),
   ];

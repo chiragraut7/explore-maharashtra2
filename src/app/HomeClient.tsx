@@ -68,6 +68,21 @@ export default function Home({ categoryData = {}, collections = {} }: {
         </Link>)}
       </div>
     </section>
+    <section className="container discovery-section" aria-labelledby="video-title">
+      <div className="discovery-section-heading"><div><p className="site-eyebrow">{t("Watch and explore")}</p><h2 id="video-title">{t("See Maharashtra in motion.")}</h2></div></div>
+      <div className="discovery-video-frame">
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/I2-pvTJ-FqA?si=ax9wI6wnzWQV0Z0w"
+          title="Explore Maharashtra — featured YouTube video"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        />
+      </div>
+    </section>
     <section className="container discovery-story" aria-labelledby="story-title">
       <div className="discovery-story-image"><Image src="/assets/images/hillsHomeImg.jpg" alt="Green hills of the Sahyadris" fill sizes="(max-width: 767px) 100vw, 50vw" /><span>{t("The Sahyadris, Maharashtra")}</span></div>
       <div className="discovery-story-copy"><p className="site-eyebrow">{t("A change of scenery")}</p><h2 id="story-title">{t("Less rush.")}<br /><em>{t("More wonder.")}</em></h2><p>{t("You don’t always need to go far to feel a world away. Follow a winding hill road, linger in a coastal village, or see a familiar place with fresh eyes.")}</p><Link href="/hills" className="discovery-text-link">{t("Discover the hill country")} <span aria-hidden="true">↗</span></Link></div>

@@ -12,6 +12,7 @@ const Footer = ({ color = "#efbb69" }) => {
     { label: "Wildlife", href: "/nature" },
     { label: "Religious", href: "/religious" },
     { label: "Culture", href: "/culture" },
+    { label: "History", href: "/history" },
     { label: "Cuisine", href: "/cuisine" },
   ];
 

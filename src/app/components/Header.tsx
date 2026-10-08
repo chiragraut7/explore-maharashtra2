@@ -13,6 +13,7 @@ const destinations = [
   { title: 'Religious', href: '/religious' }, { title: 'Culture', href: '/culture' }, { title: 'Cuisine', href: '/cuisine' },
 ];
 const information = [
+  { title: 'History of Maharashtra', href: '/history' },
   { title: 'About Us', href: '/about' }, { title: 'Contact Us', href: '/contact' },
   { title: 'Editorial Standards', href: '/editorial-policy' },
   { title: 'Privacy Policy', href: '/privacy-policy' }, { title: 'Terms of Service', href: '/terms' },
