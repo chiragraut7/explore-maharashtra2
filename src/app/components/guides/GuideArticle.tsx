@@ -40,7 +40,7 @@ export default function GuideArticle({ guide }: { guide: Guide }) {
         {guide.subtitle && <p className="guide-subtitle"><GuideText text={guide.subtitle} /></p>}
         <div className="guide-hero-actions">
           <SaveDestination category={guide.category} slug={guide.slug} />
-          {isFeatureGuide && <a className="festival-hero-link" href="#overview">{isCulture ? 'Discover the tradition' : 'Explore this destination'} <span aria-hidden="true">↓</span></a>}
+          {isFeatureGuide && <a className="festival-hero-link" href="#overview"><span>{isCulture ? 'Discover the tradition' : 'Explore this destination'}</span><svg className="guide-action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v16m-6-6 6 6 6-6" /></svg></a>}
         </div>
       </div>
     </header>

@@ -2,7 +2,6 @@
   "id": "01",
   "urlId": "mahabaleshwar",
   "title": "Mahabaleshwar",
-  "subtitle": "The Queen of Hill Stations in Maharashtra",
   "bannerImage": "/assets/images/hills/01.jpg",
   "insideBannerImage": "/assets/images/hills/01/bannerimg.jpg",
   "color": "#3b7d5c",
@@ -10,149 +9,6 @@
     "lat": 17.9308,
     "lng": 73.6477
   },
-  "overview": [
-    "Mahabaleshwar, nestled in the Satara district, is the most popular hill station in Maharashtra. Located at an altitude of 1,353 meters, it offers a refreshing escape with its lush greenery, valleys, and misty landscapes.",
-    "This charming town served as the summer capital during British rule and still carries traces of colonial architecture and old-world charm.",
-    "Known for its strawberry farms, scenic viewpoints, ancient temples, and serene lakes, Mahabaleshwar promises an ideal mix of nature, history, and leisure."
-  ],
-  "highlights": [
-    {
-      "icon": "fa-solid fa-mountain-sun",
-      "title": "Picturesque Viewpoints",
-      "description": "Mahabaleshwar boasts over 30 viewpoints including Arthur’s Seat, Wilson Point, and Kate’s Point offering breathtaking views of valleys and rivers."
-    },
-    {
-      "icon": "fa-solid fa-ice-cream",
-      "title": "Strawberry Paradise",
-      "description": "Famous for its strawberry farms and the annual Strawberry Festival, Mahabaleshwar produces 85% of India’s strawberries."
-    }
-  ],
-  "geography": {
-    "image": "/assets/images/hills/01/info2.jpg",
-    "intro": "Located in the Western Ghats, Mahabaleshwar’s landscape features lush hills, cascading waterfalls, and dense evergreen forests.",
-    "details": [
-      {
-        "icon": "fa-solid fa-map-location-dot",
-        "label": "Location",
-        "value": "Satara District, Maharashtra"
-      },
-      {
-        "icon": "fa-solid fa-up-down",
-        "label": "Altitude",
-        "value": "1,353 meters above sea level"
-      },
-      {
-        "icon": "fa-solid fa-water",
-        "label": "River Origin",
-        "value": "Krishna River originates here"
-      },
-      {
-        "icon": "fa-solid fa-tree",
-        "label": "Terrain",
-        "value": "Hilly and forested"
-      },
-      {
-        "icon": "fa-solid fa-road",
-        "label": "Nearest City",
-        "value": "Pune (120 km)"
-      }
-    ],
-    "climate": {
-      "description": "Mahabaleshwar enjoys a pleasant climate throughout the year, with misty monsoons, cool winters, and mild summers.",
-      "seasons": [
-        {
-          "icon": "fa-solid fa-cloud-rain",
-          "text": "Monsoon: June to September – heavy rainfall and lush greenery"
-        },
-        {
-          "icon": "fa-solid fa-snowflake",
-          "text": "Winter: November to February – ideal for sightseeing and strawberry picking"
-        }
-      ]
-    },
-    "conclusion": "Its cool weather, fertile soil, and serene beauty make Mahabaleshwar one of the most scenic and peaceful destinations in Maharashtra."
-  },
-  "activities": [
-    {
-      "icon": "fa-solid fa-hiking",
-      "title": "Trekking & Nature Walks",
-      "description": "Explore forest trails and viewpoints offering stunning Sahyadri vistas.",
-      "info": [
-        "Popular treks: Arthur’s Seat Trail, Connaught Peak Trail",
-        "Carry water and wear good shoes for uneven terrain"
-      ]
-    },
-    {
-      "icon": "fa-solid fa-ship",
-      "title": "Boating at Venna Lake",
-      "description": "A serene lake perfect for paddle boating and photography.",
-      "info": [
-        "Boat rides available from 7 AM to 7 PM",
-        "Horse rides and food stalls nearby"
-      ]
-    },
-    {
-      "icon": "fa-solid fa-utensils",
-      "title": "Local Food & Strawberries",
-      "description": "Taste fresh strawberries, ice creams, and jams directly from the farms.",
-      "info": [
-        "Try Mapro Garden for desserts and juices",
-        "Visit farms between December and February"
-      ]
-    }
-  ],
-  "attractions": [
-    {
-      "image": "/assets/images/hills/01/img1.jpg",
-      "title": "Arthur’s Seat Point",
-      "description": "Known as the ‘Queen of All Points’, it offers panoramic views of the Savitri River valley.",
-      "distance": "7 km from Mahabaleshwar town",
-      "icon": "fa-solid fa-binoculars",
-      "value": "Major viewpoint"
-    },
-    {
-      "image": "/assets/images/hills/01/img2.jpg",
-      "title": "Venna Lake",
-      "description": "A picturesque man-made lake offering boating and horse rides.",
-      "distance": "2 km from bus stand",
-      "icon": "fa-solid fa-water",
-      "value": "Boating spot"
-    },
-    {
-      "image": "/assets/images/hills/01/img3.jpg",
-      "title": "Mapro Garden",
-      "description": "Famous for strawberry products, chocolates, and fresh juices with beautiful seating areas.",
-      "distance": "8 km from Mahabaleshwar",
-      "icon": "fa-solid fa-leaf",
-      "value": "Strawberry farm & café"
-    }
-  ],
-  "howToReach": [
-    {
-      "icon": "fa-solid fa-train",
-      "title": "By Train",
-      "details": [
-        "Nearest station: Wathar (60 km) and Pune (120 km).",
-        "Taxis and buses are available from these stations."
-      ]
-    },
-    {
-      "icon": "fa-solid fa-bus",
-      "title": "By Road",
-      "details": [
-        "Well-connected by road from Pune, Mumbai, and Satara.",
-        "MSRTC and private buses operate daily."
-      ]
-    },
-    {
-      "icon": "fa-solid fa-plane",
-      "title": "By Air",
-      "details": [
-        "Nearest airport: Pune International Airport (120 km).",
-        "Cabs and buses available to Mahabaleshwar."
-      ]
-    }
-  ],
   "gallery": [
     {
       "src": "/assets/images/hills/01/img1.jpg",
@@ -170,36 +26,95 @@
       "alt": "Strawberry Farm"
     }
   ],
-  "bookingTips": [
+  "subtitle": "Build a manageable hill-station visit around a few stops and realistic transfers.",
+  "overview": [
+    "Mahabaleshwar is a hill-station destination in Satara district. Maharashtra Tourism identifies Venna Lake, Arthur's Seat and Elephant's Head Point among its attractions. The practical choice is how to group your stops: a lake visit, a viewpoint outing and an excursion to Pratapgad involve different amounts of travel and walking.",
+    "For a first visit, use an overnight stay to separate arrival from sightseeing if your schedule allows. This is an itinerary suggestion, not a minimum stay requirement. A shorter trip can still work if you choose one main area instead of treating a long attraction list as a checklist."
+  ],
+  "highlights": [
     {
-      "icon": "fa-solid fa-calendar-check",
-      "description": "Book hotels early during peak season (Dec–Feb and May–June)."
+      "title": "Venna Lake",
+      "description": "The tourism department lists boating at the lake. Make a lakeside visit the basic plan and decide on a boat ride only after checking the operator's current availability, charge and instructions."
     },
     {
-      "icon": "fa-solid fa-cloud-sun",
-      "description": "Carry warm clothes during winter and rain gear during monsoon."
-    },
-    {
-      "icon": "fa-solid fa-car",
-      "description": "Hire a local cab for sightseeing to easily cover major attractions."
+      "title": "A selected viewpoint",
+      "description": "Arthur's Seat and Elephant's Head Point are listed by Maharashtra Tourism. Choose a viewpoint according to the day's visibility and your group's walking ability; there is little value in rushing between several obscured views."
     }
   ],
-  "ecology": {
+  "geography": {
+    "details": [
+      {
+        "label": "Region",
+        "value": "Satara district, Western Ghats."
+      }
+    ]
+  },
+  "bestTimeToVisit": [
+    {
+      "title": "October to February",
+      "description": "Maharashtra Tourism describes this as a cool period suited to sightseeing. Pack for changing conditions rather than expecting the same temperature at every stop."
+    },
+    {
+      "title": "Monsoon tradeoff",
+      "description": "Rain and mist can limit views and make paths slippery. Keep plans flexible, check local restrictions and choose a shorter outing when visibility is poor."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Suggested overnight structure",
+      "description": "On arrival, settle in and choose a nearby meal or lakeside outing. Use the next clear part of the day for one viewpoint circuit. Leave a buffer before checkout or your bus instead of making the farthest stop last."
+    },
+    {
+      "title": "Pratapgad as a separate outing",
+      "description": "If the fort is a priority, reserve a distinct part of the trip for it. Confirm the return transfer before leaving town rather than assuming it fits between two local sightseeing stops."
+    }
+  ],
+  "localTransit": [
+    {
+      "title": "Choose the arrival connection first",
+      "description": "The tourism department lists road connections from Pune and Mumbai and identifies Wathar and Pune as rail options. Compare the train arrival plus onward transfer, not just the railway distance. No current departures were checked."
+    },
+    {
+      "title": "Local sightseeing transport",
+      "description": "Give a driver the exact stops you want, ask about waiting time and check whether parking is included. A sightseeing package name alone does not tell you how much walking or time each stop allows."
+    }
+  ],
+  "practicalTips": [
+    {
+      "title": "Choose accommodation by location",
+      "description": "Before booking, check the property's distance from your arrival stop and intended outings, its parking arrangements and cancellation terms. Ask how you will reach it if arriving after dark."
+    },
+    {
+      "title": "Activities are optional",
+      "description": "Confirm boating or other paid activities directly on the day. For viewpoints, remain behind barriers and turn back if a path is closed. Carry water for the walking portions of the visit."
+    }
+  ],
+  "estimatedBudget": {
+    "intro": "No hotel, taxi, boating or municipal tariff was verified. Compare dated quotes for the same travel dates and group size.",
     "items": [
       {
-        "icon": "fa-solid fa-seedling",
-        "title": "Flora",
-        "description": "Evergreen forests with species like teak, bamboo, and wildflowers."
+        "title": "Overnight worksheet",
+        "description": "Add the room total including taxes, return intercity transport, local transfers and meals. Divide shared room and vehicle costs only among the people sharing them."
       },
       {
-        "icon": "fa-solid fa-dove",
-        "title": "Fauna",
-        "description": "Home to deer, langurs, peacocks, and various bird species."
+        "title": "Optional extras",
+        "description": "Add boating, parking and any site-specific charges only when applicable. Ask whether a local transport package already includes those costs, and keep a reserve for changes caused by weather."
       }
-    ],
-    "conclusion": [
-      "The biodiversity of Mahabaleshwar adds to its scenic beauty and ecological importance.",
-      "Visitors are encouraged to preserve the environment and avoid littering."
     ]
+  },
+  "sources": [
+    {
+      "title": "Maharashtra Tourism: Mahabaleshwar sights, seasons and transport gateways",
+      "url": "https://maharashtratourism.gov.in/nature/mahabaleshwar/"
+    },
+    {
+      "title": "Satara district: hill-station context",
+      "url": "https://www.satara.gov.in/en/tourist-places/"
+    }
+  ],
+  "research": {
+    "checkedAt": "2026-10-12",
+    "method": "Prepared with ChatGPT assistance from the references listed below. This is online source research, not a firsthand visit report or a completed human editorial review.",
+    "limitations": "Hotel availability, activity operation, local charges and transport schedules were not confirmed. Conflicting distance figures on the tourism page were not adopted as exact journey measurements. Existing coordinates and image assets were retained, not independently verified. Suggested itineraries and budgeting methods are planning advice, not measured journeys or quoted prices."
   }
 }

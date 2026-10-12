@@ -2,188 +2,13 @@
   "id": "01",
   "urlId": "alibaug-beach",
   "title": "Alibaug Beach",
-
+  "bannerImage": "/assets/images/beaches/alibaug-beach.jpg",
+  "insideBannerImage": "/assets/images/beaches/01/bannerimg.jpg",
+  "color": "#f25135",
   "coordinates": {
     "lat": 18.6423,
     "lng": 72.8715
   },
-  "subtitle": "A perfect blend of sun, sand, and historic charm near Mumbai",
-  "bannerImage": "/assets/images/beaches/alibaug-beach.jpg",
-  "insideBannerImage": "/assets/images/beaches/01/bannerimg.jpg",
-  "color": "#f25135",
-  "overview": [
-    "Alibaug Beach is one of the most popular coastal destinations in Maharashtra, located about 100 kilometers from Mumbai. It offers a wide sandy stretch, coconut groves, and a stunning view of the Arabian Sea.",
-    "This beach is also known for the iconic Kolaba Fort, which can be accessed during low tide by foot or horse cart. The area is famous for its scenic sunsets, beach sports, and local seafood cuisine.",
-    "Being close to Mumbai and accessible by road and ferry, Alibaug is a favored weekend getaway for families, friends, and solo travelers alike."
-  ],
-  "highlights": [
-    {
-      "icon": "fas fa-landmark",
-      "title": "Kolaba Fort",
-      "description": "A historic sea fort accessible during low tide from the beach."
-    },
-    {
-      "icon": "fas fa-sun",
-      "title": "Sunset Views",
-      "description": "Golden hour views over the Arabian Sea make Alibaug a romantic escape."
-    },
-    {
-      "icon": "fas fa-water",
-      "title": "Beach Activities",
-      "description": "Horse cart rides, ATV biking, and parasailing along the beach."
-    },
-    {
-      "icon": "fas fa-ship",
-      "title": "Ferry Access",
-      "description": "Reach Alibaug via Mandwa Jetty and enjoy a scenic boat ride from Mumbai."
-    }
-  ],
-  "geography": {
-    "image": "/assets/images/beaches/01/info2.jpg",
-    "intro": "Alibaug lies in the Raigad district along the western coast of Maharashtra and features several beaches like Varsoli, Kihim, and Nagaon nearby.",
-    
-    "details": [
-      {
-        "icon": "fas fa-map-marker-alt",
-        "label": "Location",
-        "value": "Raigad District, Maharashtra"
-      },
-      {
-        "icon": "fas fa-road",
-        "label": "Distance from Mumbai",
-        "value": "Approx. 100 kilometers"
-      },
-      {
-        "icon": "fas fa-water",
-        "label": "Coastline",
-        "value": "Arabian Sea"
-      },
-      {
-        "icon": "fas fa-tree",
-        "label": "Flora",
-        "value": "Palm trees, coconut groves, and tropical plants"
-      }
-    ],
-    "climate": {
-      "description": "Alibaug enjoys a humid tropical climate. The winters are pleasant and summers are warm with sea breeze.",
-      "seasons": [
-        {
-          "icon": "fas fa-sun",
-          "text": "Best Season: November to February"
-        },
-        {
-          "icon": "fas fa-cloud-rain",
-          "text": "Monsoon: June to September"
-        }
-      ]
-    },
-    "conclusion": "Alibaug is known for its strategic coastal geography, beautiful beaches, and accessibility from Mumbai."
-  },
-  "activities": [
-    {
-      "icon": "fas fa-water",
-      "title": "Water Sports",
-      "description": "Engage in parasailing, jet skiing, and banana boat rides.",
-      "info": [
-        "Operated on Alibaug and Nagaon Beach",
-        "Seasonal availability"
-      ]
-    },
-    {
-      "icon": "fas fa-horse",
-      "title": "Horse Cart Rides",
-      "description": "Traditional horse-drawn cart rides along the shore.",
-      "info": [
-        "Popular among families",
-        "Best during evening time"
-      ]
-    },
-    {
-      "icon": "fas fa-ship",
-      "title": "Ferry Ride",
-      "description": "Take a ferry from Gateway of India to Mandwa Jetty and a short ride to Alibaug.",
-      "info": [
-        "Available year-round",
-        "Quicker than road travel"
-      ]
-    }
-  ],
-  "attractions": [
-    {
-      "image": "/assets/images/beaches/01/img1.jpg",
-      "title": "Kolaba Fort",
-      "description": "Sea fort with historical cannons and panoramic views.",
-      "distance": "1.5 km from beach",
-      "icon": "fas fa-chess-rook",
-      "value": "Historic Island Fort"
-    },
-    {
-      "image": "/assets/images/beaches/01/img2.jpg",
-      "title": "Varsoli Beach",
-      "description": "A quieter beach ideal for swimming and relaxation.",
-      "distance": "2 km from Alibaug Beach",
-      "icon": "fas fa-water",
-      "value": "Quiet Beach"
-    },
-    {
-      "image": "/assets/images/beaches/01/img3.jpg",
-      "title": "Kihim Beach",
-      "description": "Famous for birdwatching, dense flora, and clean sand.",
-      "distance": "12 km north",
-      "icon": "fas fa-binoculars",
-      "value": "Nature Spot"
-    }
-  ],
-  "marineLife": {
-    "intro": "Alibaug Beach supports moderate marine biodiversity due to its clean tidal shores and low industrial activity.",
-    "items": [
-      {
-        "icon": "fas fa-fish",
-        "title": "Crabs & Shells",
-        "description": "Commonly found across the wet sandy zones during low tide."
-      },
-      {
-        "icon": "fas fa-dove",
-        "title": "Bird Species",
-        "description": "Frequent sightings of sea gulls, herons, and other migratory birds."
-      },
-      {
-        "icon": "fas fa-water",
-        "title": "Tide Pools",
-        "description": "Small pools that trap marine organisms offer natural exploration zones."
-      }
-    ],
-    "conclusion": [
-      "Alibaug offers a simple marine experience perfect for kids and casual visitors.",
-      "Clean beaches help promote sustainable beach tourism and local fishing economy."
-    ]
-  },
-  "howToReach": [
-    {
-      "icon": "fas fa-ship",
-      "title": "By Ferry",
-      "details": [
-        "Regular ferries from Gateway of India to Mandwa Jetty",
-        "20-minute bus/cab ride to Alibaug from Mandwa"
-      ]
-    },
-    {
-      "icon": "fas fa-car",
-      "title": "By Road",
-      "details": [
-        "Approx. 3-hour drive from Mumbai via NH66",
-        "Buses and private cabs are easily available"
-      ]
-    },
-    {
-      "icon": "fas fa-train",
-      "title": "By Train",
-      "details": [
-        "Nearest station: Pen (30 km from Alibaug)",
-        "Connects to Mumbai and Konkan Railway routes"
-      ]
-    }
-  ],
   "gallery": [
     {
       "src": "/assets/images/beaches/01/img1.png",
@@ -201,62 +26,103 @@
       "alt": ""
     }
   ],
-  "hotels": [
+  "subtitle": "Separate the Mandwa transfer, beach time and any Kolaba Fort visit.",
+  "overview": [
+    "Alibaug Beach, also written Alibag, is the town beach in Raigad district. The district guide describes a broad, flat shore and specifically notes that incoming water can affect the return across the sands. Plan time by the waterfront without assuming exposed sand stays accessible.",
+    "A Mumbai-to-Mandwa sailing is only one part of a beach outing. You still need to reach Alibaug and return to the correct terminal. Decide whether your priority is a relaxed beach visit or a separate fort excursion before booking a tight return connection."
+  ],
+  "highlights": [
     {
-      "name": "Radisson Blu Resort & Spa",
-      "image": "/assets/images/beaches.jpg",
-      "rating": "4.5",
-      "url": "https://example.com/radisson-alibaug",
-      "facilities": [
-        "wifi",
-        "parking",
-        "ac",
-        "pool"
-      ]
+      "title": "Beach walk",
+      "description": "Choose a walk along the shore with a clear route back. Keep the outing flexible as conditions change; neither a calm appearance nor other visitors entering the water establishes safe swimming."
     },
     {
-      "name": "Outpost@Alibaug",
-      "image": "/assets/images/beaches.jpg",
-      "rating": "4.2",
-      "url": "https://example.com/outpost-alibaug",
-      "facilities": [
-        "wifi",
-        "ac",
-        "parking"
-      ]
-    },
-    {
-      "name": "SaffronStays Aranya",
-      "image": "/assets/images/beaches.jpg",
-      "rating": "4.6",
-      "url": "https://example.com/saffron-alibaug",
-      "facilities": [
-        "wifi",
-        "ac",
-        "pool"
-      ]
+      "title": "Kolaba Fort context",
+      "description": "The Raigad district fort guide identifies Kolaba as a Maratha naval base associated with Kanhoji Angre. Treat a visit as a separate access decision, not an automatic extension of a beach stroll."
     }
   ],
-  "bookingTips": [
+  "geography": {
+    "details": [
+      {
+        "label": "Location",
+        "value": "Alibaug town, Raigad district, on the Maharashtra coast."
+      },
+      {
+        "label": "Arrival distinction",
+        "value": "Mandwa is the ferry arrival area; it is not Alibaug Beach."
+      }
+    ]
+  },
+  "bestTimeToVisit": [
     {
-      "icon": "fas fa-calendar",
-      "description": "Plan 2 weeks ahead during weekends and holidays"
-    },
-    {
-      "icon": "fas fa-sun",
-      "description": "Best time: November to February"
-    },
-    {
-      "icon": "fas fa-ship",
-      "description": "Use ferry services to avoid road traffic"
-    },
-    {
-      "icon": "fas fa-gift",
-      "description": "Look for stay-meal combos with activities"
-    },
-    {
-      "icon": "fas fa-car",
-      "description": "Parking can be limited during peak hours"
+      "title": "Weather and tide before the calendar",
+      "description": "Choose your visit using the forecast, local beach instructions and your operator's service confirmation. Cooler parts of the day may suit a shore walk, but sunset plans still need a workable return transfer."
     }
-  ]
+  ],
+  "activities": [
+    {
+      "title": "Suggested day-trip sequence",
+      "description": "Confirm the return booking, travel to Alibaug, take a shore walk and allow time for a meal. Add another activity only after checking how long it leaves for the transfer back to Mandwa. This is a planning sequence, not a timed ferry itinerary."
+    },
+    {
+      "title": "Fort access decision",
+      "description": "Ask the responsible local staff about current access and the return window before attempting a fort visit. Do not use an old low-tide description as permission to cross, and do not wade through rising water to keep an itinerary."
+    }
+  ],
+  "localTransit": [
+    {
+      "title": "Mumbai to Mandwa",
+      "description": "M2M advertises a Mumbai-Mandwa service. Use the operator's booking information to confirm the exact departure terminal, check-in requirement, vehicle eligibility and return sailing for your date. Do not assume every Mandwa service leaves from the same Mumbai terminal."
+    },
+    {
+      "title": "Mandwa to the beach",
+      "description": "Arrange the onward road transfer and check whether it is included in your ticket. Confirm the return pickup point and leave room for queues and traffic. No fixed transfer duration or inclusive bus service was verified."
+    },
+    {
+      "title": "Road alternative",
+      "description": "Compare a door-to-door road quote with the full ferry-plus-transfer cost. The better option depends on your starting point, group and luggage; this guide does not claim the ferry is always faster."
+    }
+  ],
+  "practicalTips": [
+    {
+      "title": "Water activities",
+      "description": "Check local instructions and operator arrangements on the day. This review did not establish current lifeguard coverage, water-sports availability or swimming conditions. A general tourism listing is not a safety assessment."
+    },
+    {
+      "title": "Return resilience",
+      "description": "Keep the operator's booking details available and check cancellation terms. If conditions change, reassess the return journey before adding a distant stop."
+    }
+  ],
+  "estimatedBudget": {
+    "intro": "No current ferry, parking, fort-admission or activity tariff was verified. Use quotes for the actual date and passenger or vehicle category.",
+    "items": [
+      {
+        "title": "Ferry-day worksheet",
+        "description": "Add both sailings, any vehicle charge, transfers on both shores, meals and optional admission. Check whether each ticket is one-way or return before comparing totals."
+      },
+      {
+        "title": "Avoid double counting",
+        "description": "Ask whether a transfer is included and whether parking is charged separately. If staying overnight, compare the full room price including taxes and confirm how you will reach the property from your arrival point."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Raigad district: Alibag beach and incoming-tide warning",
+      "url": "https://raigad.gov.in/en/tourist-place/famous-beaches-in-raigad/"
+    },
+    {
+      "title": "Raigad district: Kolaba Fort historical context",
+      "url": "https://raigad.gov.in/en/tourist-place/forts-in-raigad/"
+    },
+    {
+      "title": "M2M Ferries: Mumbai-Mandwa operator; confirm date-specific bookings directly",
+      "url": "https://m2mferries.com/"
+    }
+  ],
+  "research": {
+    "checkedAt": "2026-10-12",
+    "method": "Prepared with ChatGPT assistance from the references listed below. This is online source research, not a firsthand visit report or a completed human editorial review.",
+    "limitations": "No sailing was booked and no tide window, safe crossing, lifeguard coverage, local transfer, tariff or activity availability was confirmed. Existing coordinates and image assets were retained, not independently verified. Suggested itineraries and budgeting methods are planning advice, not measured journeys or quoted prices."
+  }
 }

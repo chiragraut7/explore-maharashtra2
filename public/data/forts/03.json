@@ -2,7 +2,6 @@
   "id": "03",
   "urlId": "pratapgad-fort",
   "title": "Pratapgad Fort",
-  "subtitle": "The Fort of Victory and Valor",
   "bannerImage": "/assets/images/forts/03.jpg",
   "insideBannerImage": "/assets/images/forts/03/bannerimg.jpg",
   "color": "#874c1a",
@@ -10,131 +9,6 @@
     "lat": 17.9333,
     "lng": 73.5833
   },
-  "overview": [
-    "Pratapgad Fort, located near Mahabaleshwar in the Satara district, is one of Maharashtra's most iconic hill forts. It gained immense historical importance as the site of the legendary battle between Chhatrapati Shivaji Maharaj and Afzal Khan in 1659.",
-    "Built strategically to guard the Par pass, the fort stands as a symbol of Maratha pride and victory, offering stunning views of the surrounding valleys and forests."
-  ],
-  "highlights": [
-    {
-      "icon": "fa-solid fa-landmark",
-      "title": "Historical Battle Site",
-      "description": "Pratapgad is known for the historic 1659 battle where Shivaji Maharaj defeated Afzal Khan, marking a turning point in Maratha history."
-    },
-    {
-      "icon": "fa-solid fa-mountain",
-      "title": "Scenic Hilltop Location",
-      "description": "Located at 3,500 feet above sea level, the fort provides breathtaking views of the Sahyadri range and lush Konkan valley."
-    }
-  ],
-  "geography": {
-    "image": "/images/forts/pratapgad/pratapgad-geography.jpg",
-    "intro": "Situated about 21 km from Mahabaleshwar, Pratapgad Fort is perched on the crest of a mountain spur that divides the villages of Par and Kinesvar.",
-    "details": [
-      {
-        "icon": "fa-solid fa-location-dot",
-        "label": "Location",
-        "value": "Near Mahabaleshwar, Satara District, Maharashtra"
-      },
-      {
-        "icon": "fa-solid fa-mountain-sun",
-        "label": "Altitude",
-        "value": "3,543 feet above sea level"
-      },
-      {
-        "icon": "fa-solid fa-road",
-        "label": "Nearest Town",
-        "value": "Mahabaleshwar (21 km)"
-      },
-      {
-        "icon": "fa-solid fa-landmark",
-        "label": "Built By",
-        "value": "Chhatrapati Shivaji Maharaj (1656 CE)"
-      },
-      {
-        "icon": "fa-solid fa-calendar",
-        "label": "Construction Period",
-        "value": "Mid 17th Century"
-      }
-    ],
-    "climate": {
-      "description": "Pratapgad enjoys a cool hill climate with misty monsoons and pleasant winters.",
-      "seasons": [
-        {
-          "icon": "fa-solid fa-sun",
-          "text": "Best time to visit: October to February."
-        },
-        {
-          "icon": "fa-solid fa-cloud-showers-heavy",
-          "text": "Monsoon months (June–September) are scenic but foggy."
-        }
-      ]
-    },
-    "conclusion": "The fort’s elevated position and strong fortifications made it an important defense post in the Maratha kingdom."
-  },
-  "activities": [
-    {
-      "icon": "fa-solid fa-person-hiking",
-      "title": "Trekking & Exploration",
-      "description": "A short trek from the base village of Wada to the top provides beautiful valley views and historical sites.",
-      "info": [
-        "Difficulty level: Easy to Moderate.",
-        "Popular among beginners and history enthusiasts."
-      ]
-    },
-    {
-      "icon": "fa-solid fa-camera",
-      "title": "Photography & Sightseeing",
-      "description": "The fort offers panoramic views of the Western Ghats and dense forests.",
-      "info": [
-        "Ideal for sunrise and sunset photography.",
-        "Drone shots (where permitted) capture the full grandeur."
-      ]
-    }
-  ],
-  "attractions": [
-    {
-      "image": "/images/forts/pratapgad/maha-durga.jpg",
-      "title": "Bhavani Mata Temple",
-      "description": "Built by Shivaji Maharaj in honor of Goddess Bhavani, the temple remains an important pilgrimage site.",
-      "distance": "Within fort complex",
-      "icon": "fa-solid fa-church",
-      "value": "Spiritual & Historical Spot"
-    },
-    {
-      "image": "/images/forts/pratapgad/shivaji-statue.jpg",
-      "title": "Statue of Shivaji Maharaj",
-      "description": "A grand bronze statue of Shivaji Maharaj stands proudly on the fort’s top, overlooking the valleys.",
-      "distance": "Fort summit area",
-      "icon": "fa-solid fa-person-military-pointing",
-      "value": "Symbol of Valor"
-    }
-  ],
-  "howToReach": [
-    {
-      "icon": "fa-solid fa-car",
-      "title": "By Road",
-      "details": [
-        "From Mahabaleshwar: 21 km via Poladpur Road.",
-        "Regular buses and private taxis available."
-      ]
-    },
-    {
-      "icon": "fa-solid fa-train",
-      "title": "By Train",
-      "details": [
-        "Nearest railway station: Wathar (60 km) or Satara (85 km).",
-        "From there, hire local transport to Mahabaleshwar."
-      ]
-    },
-    {
-      "icon": "fa-solid fa-plane",
-      "title": "By Air",
-      "details": [
-        "Nearest airport: Pune International Airport (120 km).",
-        "From Pune, take a cab or bus to Mahabaleshwar."
-      ]
-    }
-  ],
   "gallery": [
     {
       "src": "/images/forts/pratapgad/gallery1.jpg",
@@ -152,37 +26,99 @@
       "alt": "Statue of Shivaji Maharaj at the fort top"
     }
   ],
-  "bookingTips": [
+  "subtitle": "A fort outing from Mahabaleshwar with a separate road journey and walking plan.",
+  "overview": [
+    "Pratapgad is associated with the 1659 battle between Shivaji Maharaj and Afzal Khan. Maharashtra Tourism dates its construction to 1656 and places it approximately 24 km from Mahabaleshwar. Its Bhavani Temple and fortifications make it a heritage outing that needs time beyond the road transfer.",
+    "If staying in Mahabaleshwar, decide whether the fort is the main outing or one part of a longer day. A map distance does not account for hill-road travel, parking, steps or time at the monuments. Avoid attaching a tightly timed onward booking to the end of the visit."
+  ],
+  "highlights": [
     {
-      "icon": "fa-solid fa-lightbulb",
-      "description": "Start your visit early to enjoy clear views before the fog sets in."
+      "title": "Bhavani Temple and fortifications",
+      "description": "The state tourism guide identifies the temple and main entrance among the sights. Allow time for the place of worship and follow local instructions about footwear and photography."
     },
     {
-      "icon": "fa-solid fa-umbrella",
-      "description": "Carry rain gear during monsoon; paths can get slippery."
-    },
-    {
-      "icon": "fa-solid fa-bed",
-      "description": "Stay overnight at Mahabaleshwar or nearby resorts for a comfortable trip."
+      "title": "History with context",
+      "description": "Use the 1659 battle as the starting point for understanding the fort. Distinguish documented history from religious tradition when listening to stories or choosing a guide."
     }
   ],
-  "ecology": {
-    "intro": "Though not a coastal fort, Pratapgad’s environment supports rich Sahyadri biodiversity.",
-    "items": [
+  "geography": {
+    "details": [
       {
-        "icon": "fa-solid fa-leaf",
-        "title": "Flora",
-        "description": "Lush evergreen forests, shrubs, and wildflowers surround the fort area."
+        "label": "Location",
+        "value": "Satara district, near Mahabaleshwar."
       },
       {
-        "icon": "fa-solid fa-paw",
-        "title": "Fauna",
-        "description": "Birds like peacocks, bulbuls, and jungle fowls are often spotted."
+        "label": "Distance reference",
+        "value": "Maharashtra Tourism gives about 24 km from Mahabaleshwar; this is not a door-to-door measurement."
       }
-    ],
-    "conclusion": [
-      "A paradise for nature lovers and trekkers alike.",
-      "The fort’s environment remains well-preserved throughout the year."
     ]
+  },
+  "bestTimeToVisit": [
+    {
+      "title": "October to February",
+      "description": "Maharashtra Tourism recommends these months for visiting. Check the forecast for your actual day; seasonal guidance does not guarantee clear views."
+    },
+    {
+      "title": "Wet or hot days",
+      "description": "The same guide notes slippery monsoon paths and summer heat. Reduce the walking circuit when conditions are uncomfortable and leave time to return in daylight."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Suggested half-day allocation",
+      "description": "As a planning allowance from a Mahabaleshwar stay, reserve a half-day block for travel, a measured fort walk and a break. Extend this if your group walks slowly or road conditions require it; the allowance is not a verified trip duration."
+    },
+    {
+      "title": "Combining with Mahabaleshwar",
+      "description": "Make the fort the principal excursion and add a town stop only if time remains. Trying to include every hill-station viewpoint can turn the fort visit into a rushed photo stop."
+    }
+  ],
+  "localTransit": [
+    {
+      "title": "Road transfer from Mahabaleshwar",
+      "description": "Arrange an out-and-back transfer to the fort approach and specify the actual pickup point. Confirm whether the fare includes waiting and parking."
+    },
+    {
+      "title": "Public transport enquiry",
+      "description": "Ask the local depot about the current stop, onward walking distance and return service before relying on a bus. This review did not establish a direct bus schedule; tourism connectivity descriptions are not timetables."
+    }
+  ],
+  "practicalTips": [
+    {
+      "title": "Steps and pacing",
+      "description": "Ask about the accessible route before travelling with someone who has limited mobility. Agree a turnaround point with the group rather than assuming everyone will complete the same circuit."
+    },
+    {
+      "title": "At the fort",
+      "description": "Carry water, use footwear with grip and remain on permitted paths. Check current entry and exit instructions at the site; no fixed opening hours or blanket permit exemption was verified."
+    }
+  ],
+  "estimatedBudget": {
+    "intro": "Use actual quotes for this excursion; current entry and parking charges were not established.",
+    "items": [
+      {
+        "title": "Transport is a separate purchase",
+        "description": "Compare the total return quote, waiting allowance and any extra-distance charges. A cheap one-way fare is not the cost of the outing."
+      },
+      {
+        "title": "Meals and guiding",
+        "description": "Ask for the menu price before ordering and agree a guide's fee, language and scope before starting. Keep these optional costs separate from admission and transport."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Maharashtra Tourism: Pratapgad history, landmarks, season and distance",
+      "url": "https://maharashtratourism.gov.in/fort/pratapgad/"
+    },
+    {
+      "title": "Satara district: Pratapgad and Bhavani Temple listing",
+      "url": "https://www.satara.gov.in/en/places-of-interest/"
+    }
+  ],
+  "research": {
+    "checkedAt": "2026-10-12",
+    "method": "Prepared with ChatGPT assistance from the references listed below. This is online source research, not a firsthand visit report or a completed human editorial review.",
+    "limitations": "No current bus timetable, admission tariff, parking charge, opening-hours notice or on-site mobility assessment was obtained. Existing coordinates and image assets were retained, not independently verified. Suggested itineraries and budgeting methods are planning advice, not measured journeys or quoted prices."
   }
 }

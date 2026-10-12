@@ -125,7 +125,7 @@ const Footer = ({ color = "#efbb69" }) => {
               </ul>
               <div className="mt-4">
                 <p className="small text-secondary mb-1">Direct Correspondence:</p>
-                <p className="small fw-bold text-white">info@goexploremaharashtra.in</p>
+                <a className="small fw-bold text-white" href="mailto:info@goexploremaharashtra.in">info@goexploremaharashtra.in</a>
               </div>
             </div>
           </div>

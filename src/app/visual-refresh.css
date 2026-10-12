@@ -17,7 +17,7 @@ html {
 body {
   background: var(--site-paper);
   color: var(--site-ink);
-  font-family: "Quicksand", sans-serif;
+  font-family: var(--font-quicksand), sans-serif;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
 }
@@ -1374,14 +1374,21 @@ body { line-height: 1.65; }
 }
 
 /* Align hero actions even though the save control has its own status wrapper. */
-.guide-hero-actions { display: flex; align-items: flex-start; flex-wrap: wrap; gap: 12px 24px; }
+.guide-hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 16px; }
 .guide-hero-actions > div { flex: 0 0 auto; }
 .guide-page .guide-hero-actions .guide-save,
 .guide-hero-actions .festival-hero-link { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; box-sizing: border-box; margin: 0; }
-.guide-hero-actions .festival-hero-link { gap: 14px; padding: 12px 0; }
+.guide-page .guide-hero-actions .guide-save,
+.guide-hero-actions .festival-hero-link { gap: 10px; font-size: .875rem; font-weight: 700; line-height: 1.4; }
+.guide-action-icon { width: 18px; height: 18px; flex: 0 0 18px; }
+.guide-hero-actions .festival-hero-link { padding: 12px 18px; border: 1px solid #ffffff70; border-radius: 7px; background: #ffffff0d; text-decoration: none; transition: background-color .2s, border-color .2s; }
+.guide-hero-actions .festival-hero-link:hover { color: #fff; background: #ffffff20; border-color: #fff; }
+.guide-page .guide-hero-actions .guide-save:hover { background: #f6cc89; border-color: #f6cc89; }
+.guide-hero-actions :is(button, a):focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
 @media (max-width: 575px) {
-  .guide-hero-actions { flex-direction: column; align-items: flex-start; gap: 12px; }
-  .guide-hero-actions .festival-hero-link { margin: 0; }
+  .guide-hero-actions { flex-direction: column; align-items: stretch; gap: 12px; }
+  .guide-page .guide-hero-actions .guide-save,
+  .guide-hero-actions .festival-hero-link { width: 100%; margin: 0; }
 }
 
 /* Destination explorer: one design language across all four views. */

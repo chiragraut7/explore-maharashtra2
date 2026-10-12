@@ -20,7 +20,7 @@ export default function AboutPageContent() {
     </div>
     <div className="about-details-grid">
     <section><span className="about-section-number" aria-hidden="true">01 / Using the guide</span><h2>How to read our guides</h2>
-      <p>The Sinhagad and Harihareshwar guides link to the references used for their source-based revision. They distinguish official background information, dated reporting and suggested spending allowances. An allowance helps you plan; it is not a ticket price or a restaurant quote.</p>
+      <p>Our source-reviewed guides include <Link href="/forts/sinhagad-fort">Sinhagad</Link>, <Link href="/beaches/harihareshwar-beach">Harihareshwar</Link>, <Link href="/forts/raigad-fort">Raigad</Link>, <Link href="/forts/pratapgad-fort">Pratapgad</Link>, <Link href="/hills/mahabaleshwar">Mahabaleshwar</Link>, <Link href="/hills/matheran">Matheran</Link> and <Link href="/beaches/alibaug-beach">Alibaug</Link>. Each links to its references and explains the limits of the research. They distinguish source-based facts from suggested itineraries and budgeting advice. A planning allowance is not a ticket price or a restaurant quote.</p>
       <p>Fees, bus departures, access restrictions and sea conditions can change independently of an article update. Check the relevant operator or public authority for your travel date. A reference link does not mean that the organisation endorses this website.</p>
       <p>We are an independent informational website, not MTDC, MSRTC, the Forest Department or a booking service. Our <Link href="/editorial-policy">Editorial &amp; Fact-Checking Policy</Link> describes the evidence required before information can be labelled verified.</p>
     </section>

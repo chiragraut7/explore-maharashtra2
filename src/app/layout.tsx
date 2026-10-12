@@ -1,5 +1,5 @@
 import { ReactNode } from "react";
-import { Quicksand } from "next/font/google";
+import localFont from "next/font/local";
 import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { GoogleTagManager, GoogleAnalytics } from '@next/third-parties/google';
@@ -24,7 +24,12 @@ import AdSenseLoader from "./components/Ads/AdSenseLoader";
 // 🚀 1. Import the new modal component
 // import GreetingModal from "./components/GreetingModal";
 
-const quicksand = Quicksand({ subsets: ["latin"], weight: ["500", "700"], display: "swap" });
+const quicksand = localFont({
+  src: './fonts/Quicksand[wght].ttf',
+  weight: '300 700',
+  display: 'swap',
+  variable: '--font-quicksand',
+});
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
@@ -37,7 +42,7 @@ export const metadata = {
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
-      <body className={quicksand.className}>
+      <body className={`${quicksand.className} ${quicksand.variable}`}>
         <a href="#main-content" className="skip-link">Skip to content</a>
         {/* 🛠️ Modern Tracking & Ads Setup */}
         {process.env.NEXT_PUBLIC_GTM_ID && <GoogleTagManager gtmId={process.env.NEXT_PUBLIC_GTM_ID} />}

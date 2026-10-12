@@ -1,0 +1,1566 @@
+{
+  "base": "https://www.goexploremaharashtra.in",
+  "checkedAt": "2026-10-12T10:56:35.953Z",
+  "checks": [
+    {
+      "name": "/",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/about",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/about",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/beaches",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/beaches",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/beaches/aare-ware-beach",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/beaches/aare-ware-beach",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/beaches/alibaug-beach",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/beaches/alibaug-beach",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/beaches/anjarle-beach",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/beaches/anjarle-beach",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/beaches/arnala-beach",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/beaches/arnala-beach",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/beaches/bordi-beach",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/beaches/bordi-beach",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/beaches/dahanu-beach",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/beaches/dahanu-beach",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/beaches/diveagar-beach",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/beaches/diveagar-beach",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/beaches/ganpatipule-beach",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/beaches/ganpatipule-beach",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/beaches/guhagar-beach",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/beaches/guhagar-beach",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/beaches/harihareshwar-beach",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/beaches/harihareshwar-beach",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/beaches/kashid-beach",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/beaches/kashid-beach",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/beaches/kelshi-beach",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/beaches/kelshi-beach",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/beaches/kelwa-beach",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/beaches/kelwa-beach",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/beaches/malvan-beach",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/beaches/malvan-beach",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/beaches/murud-beach",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/beaches/murud-beach",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/beaches/nagaon-beach",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/beaches/nagaon-beach",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/beaches/shiroda-beach",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/beaches/shiroda-beach",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/beaches/shrivardhan-beach",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/beaches/shrivardhan-beach",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/beaches/tarkarli-beach",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/beaches/tarkarli-beach",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/beaches/velas-beach",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/beaches/velas-beach",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/beaches/velneshwar-beach",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/beaches/velneshwar-beach",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/beaches/vengurla-beach",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/beaches/vengurla-beach",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/contact",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/contact",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/cuisine",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/cuisine",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/culture",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/culture",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/culture/bail-pola-festival",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/culture/bail-pola-festival",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/culture/bharud",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/culture/bharud",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/culture/dahi-handi-festival",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/culture/dahi-handi-festival",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/culture/dashavatar-folk-theatre",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/culture/dashavatar-folk-theatre",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/culture/ganesh-chaturthi",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/culture/ganesh-chaturthi",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/culture/gudi-padwa",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/culture/gudi-padwa",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/culture/jatra-festival",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/culture/jatra-festival",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/culture/kirtan-pravachan",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/culture/kirtan-pravachan",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/culture/lavani-dance",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/culture/lavani-dance",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/culture/lezim-dance",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/culture/lezim-dance",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/culture/nag-panchami",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/culture/nag-panchami",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/culture/palkhi-festival",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/culture/palkhi-festival",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/culture/powada-festival",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/culture/powada-festival",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/culture/tamasha-folk-theatre",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/culture/tamasha-folk-theatre",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/culture/warli-art",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/culture/warli-art",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/editorial-policy",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/editorial-policy",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/forts",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/forts",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/forts/ajinkyatara-fort",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/forts/ajinkyatara-fort",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/forts/anjaneri-fort",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/forts/anjaneri-fort",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/forts/daulatabad-fort",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/forts/daulatabad-fort",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/forts/harishchandragad-fort",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/forts/harishchandragad-fort",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/forts/karnala-fort",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/forts/karnala-fort",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/forts/korigad-fort",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/forts/korigad-fort",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/forts/lohagad-fort",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/forts/lohagad-fort",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/forts/murud-janjira-fort",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/forts/murud-janjira-fort",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/forts/panhala-fort",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/forts/panhala-fort",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/forts/pratapgad-fort",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/forts/pratapgad-fort",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/forts/purandar-fort",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/forts/purandar-fort",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/forts/raigad-fort",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/forts/raigad-fort",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/forts/rajgad-fort",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/forts/rajgad-fort",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/forts/rajmachi-fort",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/forts/rajmachi-fort",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/forts/ratnagiri-fort",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/forts/ratnagiri-fort",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/forts/shivneri-fort",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/forts/shivneri-fort",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/forts/sindhudurg-fort",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/forts/sindhudurg-fort",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/forts/sinhagad-fort",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/forts/sinhagad-fort",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/forts/suvarnadurg-fort",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/forts/suvarnadurg-fort",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/forts/tikona-fort",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/forts/tikona-fort",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/forts/torna-fort",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/forts/torna-fort",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/forts/tung-fort",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/forts/tung-fort",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/forts/vasai-fort",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/forts/vasai-fort",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/forts/vijaydurg-fort",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/forts/vijaydurg-fort",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/forts/visapur-fort",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/forts/visapur-fort",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/hills",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/hills",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/hills/ambaghat-hill-station",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/hills/ambaghat-hill-station",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/hills/amboli-hill-station",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/hills/amboli-hill-station",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/hills/bhandardara",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/hills/bhandardara",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/hills/bhimashankar",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/hills/bhimashankar",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/hills/chikhaldara-hill-station",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/hills/chikhaldara-hill-station",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/hills/dajipur-hill-station",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/hills/dajipur-hill-station",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/hills/igatpuri",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/hills/igatpuri",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/hills/jawhar-hill-station",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/hills/jawhar-hill-station",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/hills/kaas-plateau",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/hills/kaas-plateau",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/hills/khandala",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/hills/khandala",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/hills/lavasa-hill-station",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/hills/lavasa-hill-station",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/hills/lonavala",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/hills/lonavala",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/hills/mahabaleshwar",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/hills/mahabaleshwar",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/hills/malshej-ghat-hill-station",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/hills/malshej-ghat-hill-station",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/hills/matheran",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/hills/matheran",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/hills/mhaismal-hill-station",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/hills/mhaismal-hill-station",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/hills/panchgani",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/hills/panchgani",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/hills/tamhini-ghat",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/hills/tamhini-ghat",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/hills/toranmal-hill-station",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/hills/toranmal-hill-station",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/history",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/history",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/nature",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/nature",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/nature/amboli-ghat",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/nature/amboli-ghat",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/nature/bhandardara",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/nature/bhandardara",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/nature/bhimashankar",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/nature/bhimashankar",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/nature/chandoli-national-park",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/nature/chandoli-national-park",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/nature/chikhaldara",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/nature/chikhaldara",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/nature/dajipur-wildlife-sanctuary",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/nature/dajipur-wildlife-sanctuary",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/nature/devkund-waterfall",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/nature/devkund-waterfall",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/nature/kaas-plateau",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/nature/kaas-plateau",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/nature/karnala-bird-sanctuary",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/nature/karnala-bird-sanctuary",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/nature/koyna-wildlife-sanctuary",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/nature/koyna-wildlife-sanctuary",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/nature/lonar-lake",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/nature/lonar-lake",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/nature/malshej-ghat",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/nature/malshej-ghat",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/nature/matheran-hill-forest",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/nature/matheran-hill-forest",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/nature/melghat-tiger-reserve",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/nature/melghat-tiger-reserve",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/nature/navegaon-national-park",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/nature/navegaon-national-park",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/nature/pench-national-park",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/nature/pench-national-park",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/nature/phansad-wildlife-sanctuary",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/nature/phansad-wildlife-sanctuary",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/nature/radhanagari-wildlife-sanctuary",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/nature/radhanagari-wildlife-sanctuary",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/nature/rajmachi-fort-and-nature-trail",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/nature/rajmachi-fort-and-nature-trail",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/nature/randha-falls",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/nature/randha-falls",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/nature/sagareshwar-wildlife-sanctuary",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/nature/sagareshwar-wildlife-sanctuary",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/nature/tadoba-andhari-tiger-reserve",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/nature/tadoba-andhari-tiger-reserve",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/nature/tamhini-ghat",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/nature/tamhini-ghat",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/nature/thoseghar-waterfall",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/nature/thoseghar-waterfall",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/privacy-policy",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/privacy-policy",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/akkalkot-swami-samarth-temple",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/akkalkot-swami-samarth-temple",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/aundha-nagnath-temple",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/aundha-nagnath-temple",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/balaji-temple-nerul",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/balaji-temple-nerul",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/ballaleshwar-temple-pali",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/ballaleshwar-temple-pali",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/baneshwar-temple-nasrapur",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/baneshwar-temple-nasrapur",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/bhimashankar-temple",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/bhimashankar-temple",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/chintamani-temple-theur",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/chintamani-temple-theur",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/dattatreya-temple-gangapur",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/dattatreya-temple-gangapur",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/ekvira-devi-temple",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/ekvira-devi-temple",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/gajanan-maharaj-temple",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/gajanan-maharaj-temple",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/girijatmaj-temple-lenyadri",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/girijatmaj-temple-lenyadri",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/grishneshwar-temple",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/grishneshwar-temple",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/jejuri-khandoba-temple",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/jejuri-khandoba-temple",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/jyotiba-temple-kolhapur",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/jyotiba-temple-kolhapur",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/kalaram-temple-nashik",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/kalaram-temple-nashik",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/kamakhya-devi-temple-nagthane",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/kamakhya-devi-temple-nagthane",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/kopeshwar-temple-khidrapur",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/kopeshwar-temple-khidrapur",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/kunkeshwar-temple",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/kunkeshwar-temple",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/mahaganapati-temple-ranjangaon",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/mahaganapati-temple-ranjangaon",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/mahalaxmi-temple-kolhapur",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/mahalaxmi-temple-kolhapur",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/mahalaxmi-temple-mumbai",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/mahalaxmi-temple-mumbai",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/mayureshwar-temple-morgaon",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/mayureshwar-temple-morgaon",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/mumbadevi-temple",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/mumbadevi-temple",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/pandharpur-vitthal-rukhmini-temple",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/pandharpur-vitthal-rukhmini-temple",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/parli-vaijnath-temple",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/parli-vaijnath-temple",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/ramtek-temple",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/ramtek-temple",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/renuka-devi-temple",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/renuka-devi-temple",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/sant-dnyaneshwar-temple-alandi",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/sant-dnyaneshwar-temple-alandi",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/sant-tukaram-maharaj-temple-dehu",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/sant-tukaram-maharaj-temple-dehu",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/saptashrungi-temple-vani",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/saptashrungi-temple-vani",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/shani-shingnapur-temple",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/shani-shingnapur-temple",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/shirdi-sai-baba-temple",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/shirdi-sai-baba-temple",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/shri-nrusinha-saraswati-temple-narsobachi-wadi",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/shri-nrusinha-saraswati-temple-narsobachi-wadi",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/siddhivinayak-temple",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/siddhivinayak-temple",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/siddhivinayak-temple-siddhatek",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/siddhivinayak-temple-siddhatek",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/trimbakeshwar-jyotirlinga-temple",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/trimbakeshwar-jyotirlinga-temple",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/tulja-bhavani-temple",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/tulja-bhavani-temple",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/varadvinayak-temple-mahad",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/varadvinayak-temple-mahad",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/vighneshwar-temple-ozar",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/vighneshwar-temple-ozar",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/vitthal-rukhmini-temple-alandi",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/vitthal-rukhmini-temple-alandi",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/vitthal-rukhmini-temple-dehu",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/vitthal-rukhmini-temple-dehu",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/religious/yogeshwari-devi-temple-ambajogai",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/religious/yogeshwari-devi-temple-ambajogai",
+        "noindex": false
+      }
+    },
+    {
+      "name": "/terms",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "canonical": "https://www.goexploremaharashtra.in/terms",
+        "noindex": false
+      }
+    },
+    {
+      "name": "ads.txt matches local publisher record",
+      "passed": true,
+      "detail": 200
+    },
+    {
+      "name": "apex redirects to canonical host",
+      "passed": true,
+      "detail": {
+        "status": 301,
+        "location": "https://www.goexploremaharashtra.in/"
+      }
+    },
+    {
+      "name": "missing page returns 404",
+      "passed": true,
+      "detail": 404
+    },
+    {
+      "name": "redirect /beaches/01",
+      "passed": true,
+      "detail": "/beaches/alibaug-beach"
+    },
+    {
+      "name": "redirect /forts/01",
+      "passed": true,
+      "detail": "/forts/raigad-fort"
+    },
+    {
+      "name": "redirect /forts/03",
+      "passed": true,
+      "detail": "/forts/pratapgad-fort"
+    },
+    {
+      "name": "redirect /hills/01",
+      "passed": true,
+      "detail": "/hills/mahabaleshwar"
+    },
+    {
+      "name": "redirect /hills/05",
+      "passed": true,
+      "detail": "/hills/matheran"
+    },
+    {
+      "name": "robots.txt",
+      "passed": true,
+      "detail": 200
+    },
+    {
+      "name": "sitemap.xml",
+      "passed": true,
+      "detail": "161 URLs"
+    },
+    {
+      "name": "structured data /beaches/alibaug-beach",
+      "passed": true,
+      "detail": [
+        "Article",
+        "BreadcrumbList",
+        "TouristAttraction"
+      ]
+    },
+    {
+      "name": "structured data /forts/pratapgad-fort",
+      "passed": true,
+      "detail": [
+        "Article",
+        "BreadcrumbList",
+        "TouristAttraction"
+      ]
+    },
+    {
+      "name": "structured data /forts/raigad-fort",
+      "passed": true,
+      "detail": [
+        "Article",
+        "BreadcrumbList",
+        "TouristAttraction"
+      ]
+    },
+    {
+      "name": "structured data /hills/mahabaleshwar",
+      "passed": true,
+      "detail": [
+        "Article",
+        "BreadcrumbList",
+        "TouristAttraction"
+      ]
+    },
+    {
+      "name": "structured data /hills/matheran",
+      "passed": true,
+      "detail": [
+        "Article",
+        "BreadcrumbList",
+        "TouristAttraction"
+      ]
+    },
+    {
+      "name": "unique sitemap URLs",
+      "passed": true,
+      "detail": 161
+    }
+  ],
+  "failures": [],
+  "pendingDeployment": [
+    "/forts/raigad-fort",
+    "/forts/pratapgad-fort",
+    "/hills/mahabaleshwar",
+    "/hills/matheran",
+    "/beaches/alibaug-beach"
+  ]
+}
