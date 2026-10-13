@@ -6,6 +6,8 @@ import { notFound } from "next/navigation";
 import { Metadata } from 'next';
 import CategoryPageClient from './CategoryPageClient';
 import { getCategoryItems } from '@/lib/travelData';
+import YouTubeVideoSection from '../components/YouTubeVideoSection';
+import { CATEGORY_VIDEOS, CATEGORY_VIDEO_SUBTITLE } from '@/lib/categoryVideos';
 
 const VALID_CATEGORIES = ['forts', 'beaches', 'hills', 'nature', 'religious', 'culture'];
 const BASE_URL = 'https://www.goexploremaharashtra.in';
@@ -69,5 +71,7 @@ export default async function CategoryPage({
   if (!VALID_CATEGORIES.includes(category)) notFound();
   const items = await getCategoryItems(category);
 
-  return <CategoryPageClient key={category} category={category} initialItems={items} />;
+  const video = CATEGORY_VIDEOS[category];
+  return <CategoryPageClient key={category} category={category} initialItems={items}
+    videoSection={video ? <YouTubeVideoSection {...video} subtitle={CATEGORY_VIDEO_SUBTITLE} /> : undefined} />;
 }

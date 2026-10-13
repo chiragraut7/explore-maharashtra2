@@ -33,13 +33,16 @@ const securityHeaders = [
     img-src 'self' blob: data: https://tile.openstreetmap.org https://www.goexploremaharashtra.in https://*.googleapis.com https://*.gstatic.com https://pagead2.googlesyndication.com https://ad.doubleclick.net https://*.google-analytics.com https://ep1.adtrafficquality.google;
     font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com;
     connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://api.open-meteo.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google;
-    frame-src 'self' https://www.youtube.com https://www.googletagmanager.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com https://ep2.adtrafficquality.google;
+    frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://www.googletagmanager.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com https://ep2.adtrafficquality.google;
     frame-ancestors 'self';
   `.replace(/\s{2,}/g, ' ').trim()
   }
 ];
 
 const nextConfig = {
+  images: {
+    remotePatterns: [{ protocol: 'https' as const, hostname: 'i.ytimg.com', pathname: '/vi/*/hqdefault.jpg', search: '' }],
+  },
   async headers() {
     return [
       {

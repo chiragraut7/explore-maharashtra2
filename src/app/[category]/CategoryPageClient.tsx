@@ -32,12 +32,13 @@ const MapExplorer = dynamic(() => import("../components/MapExplorer"), {
 type ViewMode = 'timeline' | 'grid' | 'list' | 'map';
 
 interface Props {
+  videoSection?: React.ReactNode;
   category: string;
   // ✅ KEY CHANGE: items come in as a prop from the server, not fetched in useEffect
   initialItems: any[];
 }
 
-export default function CategoryPageClient({ category, initialItems }: Props) {
+export default function CategoryPageClient({ category, initialItems, videoSection }: Props) {
   const { language } = useLanguage();
 
   // ✅ Seed state with server-fetched items — no loading flash
@@ -199,6 +200,7 @@ export default function CategoryPageClient({ category, initialItems }: Props) {
             </div>
           </section>
         )}
+        {videoSection}
         <div className="explorer-results-heading"><div><p className="site-eyebrow">{viewMode === 'map' ? 'Find your bearings' : viewMode === 'timeline' ? 'One discovery at a time' : viewMode === 'list' ? 'Compare your next stops' : 'Places worth exploring'}</p><h2>{viewMode === 'map' ? 'Your Maharashtra atlas' : viewMode === 'timeline' ? 'Follow your curiosity' : viewMode === 'list' ? 'A closer look at every place' : 'Find your next escape'}</h2></div><span role="status">{filteredItems.length} {isCulture ? 'guides' : 'destinations'}</span></div>
         <div id="explorer-results">
         {filteredItems.length === 0 ? <div className="empty-results" role="status"><i className="fas fa-compass" aria-hidden="true" /><h2>No destinations found</h2><p>Try another name or browse the full collection.</p><button className="site-button" onClick={() => { setSearchTerm(''); setFavoritesOnly(false); }}>Show all destinations</button></div> : viewMode === 'map' && !isCulture ? (

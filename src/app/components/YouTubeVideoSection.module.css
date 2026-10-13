@@ -1,0 +1,14 @@
+.section { width: 100%; min-width: 0; margin-bottom: clamp(36px, 5vw, 64px); }
+.section .heading { color: var(--site-ink, #243d32); font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.7rem, 3vw, 2.5rem); line-height: 1.2; text-align: left; margin: 0 0 12px; }
+.subtitle { color: #565e58; line-height: 1.75; margin: 0 0 24px; }
+.player { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 20px; background: linear-gradient(135deg, #243d32, #49634d); }
+.thumbnail { object-fit: cover; }
+.overlay { position: absolute; inset: 0; background: #0003; pointer-events: none; }
+.controls { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 16px; }
+.play { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 12px 22px; border: 1px solid #efbb69; border-radius: 100px; background: #efbb69; color: #19392c; font: inherit; font-weight: 700; cursor: pointer; }
+.play:hover { background: #f6cc89; }
+.play:focus-visible { outline: 3px solid white; outline-offset: 5px; }
+.fallback { color: white; text-align: center; font-size: .875rem; margin: 0; max-width: 36ch; }
+.iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.watchLink { display: inline-block; margin-top: 14px; color: var(--site-ink, #243d32); font-size: .875rem; text-underline-offset: 4px; }
+.watchLink:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
