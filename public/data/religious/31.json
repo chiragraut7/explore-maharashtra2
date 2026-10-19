@@ -161,24 +161,5 @@
       "icon": "fas fa-camera",
       "description": "Photography is allowed outside the temple but restricted inside sanctum areas."
     }
-  ],
-  "ecology": {
-    "intro": "Though not coastal, the temple area thrives with spiritual energy and mountain charm.",
-    "items": [
-      {
-        "icon": "fas fa-heart",
-        "title": "Spiritual Energy",
-        "description": "The entire hill radiates devotion and positivity, drawing pilgrims from across India."
-      },
-      {
-        "icon": "fas fa-flag",
-        "title": "Faithful Traditions",
-        "description": "Carrying saffron flags uphill is considered a sacred ritual signifying courage and devotion."
-      }
-    ],
-    "conclusion": [
-      "The Jyotiba Temple stands as a symbol of divine strength and faith.",
-      "Its unique traditions make it one of the most colorful pilgrimages in Maharashtra."
-    ]
-  }
+  ]
 }

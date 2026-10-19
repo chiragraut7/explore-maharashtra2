@@ -2,7 +2,6 @@
   "id": "05",
   "urlId": "trimbakeshwar-jyotirlinga-temple",
   "title": "Trimbakeshwar Jyotirlinga Temple",
-  "subtitle": "One of the twelve sacred Jyotirlingas dedicated to Lord Shiva",
   "bannerImage": "/assets/images/religious/05.jpg",
   "insideBannerImage": "/assets/images/religious/05/bannerimg.jpg",
   "color": "#c9b9a6",
@@ -10,132 +9,6 @@
     "lat": 19.9325,
     "lng": 73.5308
   },
-  "overview": [
-    "Trimbakeshwar Temple, located near Nashik, is one of the holiest shrines dedicated to Lord Shiva and one of the twelve Jyotirlingas in India.",
-    "Nestled at the foothills of the Brahmagiri range, the temple is also the origin of the sacred Godavari River, known as the Ganga of the South. The temple’s unique Shiva Lingam represents Lord Brahma, Vishnu, and Mahesh — symbolizing the trinity of divine forces."
-  ],
-  "highlights": [
-    {
-      "icon": "fas fa-temple-hindu",
-      "title": "Sacred Jyotirlinga",
-      "description": "Houses one of the twelve Jyotirlingas in India — the Trimbakeshwar form of Lord Shiva."
-    },
-    {
-      "icon": "fas fa-tint",
-      "title": "Origin of River Godavari",
-      "description": "The holy Godavari River originates here, enhancing the temple’s spiritual importance."
-    }
-  ],
-  "geography": {
-    "image": "/images/religious/trimbakeshwar/map.jpg",
-    "intro": "Situated at the base of Brahmagiri Hills, Trimbakeshwar is surrounded by lush green forests and scenic mountain terrain.",
-    "details": [
-      {
-        "icon": "fas fa-map-marker-alt",
-        "label": "Location",
-        "value": "Nashik District, Maharashtra"
-      },
-      {
-        "icon": "fas fa-mountain",
-        "label": "Elevation",
-        "value": "732 m above sea level"
-      },
-      {
-        "icon": "fas fa-tree",
-        "label": "Terrain",
-        "value": "Hilly and forested"
-      },
-      {
-        "icon": "fas fa-tint",
-        "label": "River Origin",
-        "value": "Godavari River"
-      },
-      {
-        "icon": "fas fa-city",
-        "label": "Nearest City",
-        "value": "Nashik (28 km)"
-      }
-    ],
-    "climate": {
-      "description": "Trimbakeshwar experiences pleasant weather throughout the year, ideal for temple visits and pilgrimages.",
-      "seasons": [
-        {
-          "icon": "fas fa-sun",
-          "text": "Best time to visit: October to March"
-        },
-        {
-          "icon": "fas fa-cloud-showers-heavy",
-          "text": "Avoid heavy rains during monsoon (June–September)"
-        }
-      ]
-    },
-    "conclusion": "The spiritual and natural aura of Trimbakeshwar makes it a must-visit for seekers of divine energy and peace."
-  },
-  "activities": [
-    {
-      "icon": "fas fa-praying-hands",
-      "title": "Temple Darshan & Abhishek",
-      "description": "Participate in the morning and evening Aartis, and perform Rudrabhishek for spiritual blessings.",
-      "info": [
-        "Devotees can book Abhishek rituals through the official temple trust.",
-        "Special pujas are conducted during Shravan and Maha Shivratri."
-      ]
-    },
-    {
-      "icon": "fas fa-water",
-      "title": "Kusavarta Kund",
-      "description": "A sacred pond considered the symbolic origin of the Godavari River.",
-      "info": [
-        "Devotees take a holy dip here before temple darshan.",
-        "Rituals like Pitru Tarpan and Narayan Nagbali are performed nearby."
-      ]
-    },
-    {
-      "icon": "fas fa-hiking",
-      "title": "Brahmagiri Hill Trek",
-      "description": "A scenic and spiritual trek to the source of the Godavari River atop Brahmagiri Hills.",
-      "info": [
-        "Trek offers panoramic views and numerous small shrines along the way.",
-        "Carry water and comfortable shoes; moderate difficulty level."
-      ]
-    }
-  ],
-  "attractions": [
-    {
-      "image": "/images/religious/trimbakeshwar/godavari-origin.jpg",
-      "title": "Godavari Source Point",
-      "description": "The sacred point where the Godavari River emerges from the Brahmagiri Hills.",
-      "distance": "2 km",
-      "icon": "fas fa-water",
-      "value": "Spiritual Site"
-    },
-    {
-      "image": "/images/religious/trimbakeshwar/nashik-ghat.jpg",
-      "title": "Panchavati (Nashik)",
-      "description": "A major pilgrimage area on the banks of Godavari with temples like Kalaram Mandir.",
-      "distance": "28 km",
-      "icon": "fas fa-om",
-      "value": "Religious Area"
-    }
-  ],
-  "howToReach": [
-    {
-      "icon": "fas fa-car",
-      "title": "By Road",
-      "details": [
-        "Regular bus and taxi services connect Nashik to Trimbakeshwar.",
-        "Mumbai–Trimbakeshwar distance: around 180 km (via NH160)."
-      ]
-    },
-    {
-      "icon": "fas fa-train",
-      "title": "By Rail",
-      "details": [
-        "Nearest railway station: Nashik Road (39 km).",
-        "Frequent trains from Mumbai, Pune, and Aurangabad."
-      ]
-    }
-  ],
   "gallery": [
     {
       "src": "/assets/images/religious/05.jpg",
@@ -143,37 +16,92 @@
       "alt": ""
     }
   ],
-  "bookingTips": [
-    {
-      "icon": "fas fa-calendar-alt",
-      "description": "Visit during Maha Shivratri or Shravan month for major celebrations."
-    },
-    {
-      "icon": "fas fa-clock",
-      "description": "Temple opens from 5:30 AM to 9:00 PM; early morning is ideal for darshan."
-    },
-    {
-      "icon": "fas fa-water-bottle",
-      "description": "Carry water and footwear for the Brahmagiri Hill trek."
-    }
+  "subtitle": "Separate your Nashik transfer, temple visit and any Brahmagiri outing before setting the day's schedule.",
+  "overview": [
+    "Trimbakeshwar is a Jyotirlinga temple near Brahmagiri in Nashik district. The district administration places it about 28 km from Nashik city and attributes the present temple to Peshwa Balaji Bajirao. It identifies Brahmagiri as the mountain from which the Godavari flows; the river source and the temple should not be treated as the same location.",
+    "A useful plan starts with the purpose of the visit: darshan, an arranged religious service or a wider trip around Trimbak. Give the temple visit its own time allowance. Do not assume that a hill outing will fit between arrival and a fixed onward train."
   ],
-  "ecology": {
-    "intro": "Though not coastal, the divine flow of the Godavari River gives Trimbakeshwar a sacred aquatic significance.",
-    "items": [
+  "geography": {
+    "details": [
       {
-        "icon": "fas fa-tint",
-        "title": "Godavari River",
-        "description": "Regarded as a purifying and life-giving force in Hindu mythology."
+        "label": "Location",
+        "value": "Trimbak, Nashik district"
       },
       {
-        "icon": "fas fa-water",
-        "title": "Holy Rituals",
-        "description": "Several important Hindu ceremonies are performed on the riverbanks."
+        "label": "City connection",
+        "value": "Approximately 28-30 km from Nashik, depending on starting point"
+      },
+      {
+        "label": "Rail connection",
+        "value": "Nashik Road station, approximately 40 km away according to the district page"
       }
-    ],
-    "conclusion": [
-      "The sacred connection between water and divinity is evident throughout Trimbakeshwar.",
-      "The temple’s tranquil setting enhances its spiritual energy."
     ]
+  },
+  "highlights": [
+    {
+      "title": "Temple and landscape",
+      "description": "The temple belongs to the Jyotirlinga pilgrimage tradition. Brahmagiri gives the surrounding landscape a separate significance through its association with the Godavari. Plan these interests separately rather than describing the temple itself as the river source."
+    }
+  ],
+  "bestTimeToVisit": {
+    "description": "Select the date around your purpose and the temple's current arrangements. Confirm opening and darshan information directly before departure; this review did not establish a current daily timetable. A regional tourism page cannot predict the queue for your visit."
+  },
+  "activities": [
+    {
+      "title": "A temple-focused day",
+      "description": "Confirm the entrance arrangements on arrival, complete your planned temple visit, then leave space for a meal and the journey back. If travelling with companions, agree a meeting point before joining a queue."
+    },
+    {
+      "title": "A separate Brahmagiri plan",
+      "description": "If you also want to explore Brahmagiri, first establish the permitted route, weather conditions and walking requirements. Keep it optional when the temple visit is your priority. The proximity of the hill does not establish a short or accessible outing."
+    }
+  ],
+  "localTransit": [
+    {
+      "title": "From Nashik city",
+      "description": "The district administration describes state transport bus connectivity. Check the actual boarding stop and return departure for your date. Its approximate road distance does not establish a frequency or guarantee that your hotel is near the departure point."
+    },
+    {
+      "title": "Arriving by train",
+      "description": "Use Nashik Road as the rail arrival point in your journey plan. Compare a direct transfer with a journey through the city, allowing for the extra interchange. Keep the station transfer distinct from the shorter Nashik-city distance."
+    },
+    {
+      "title": "Return pickup",
+      "description": "For a taxi, agree a pickup location that can be reached under that day's traffic arrangements. Ask whether waiting and a changed pickup point cost extra before leaving the vehicle."
+    }
+  ],
+  "practicalTips": [
+    {
+      "title": "Clarify any paid service",
+      "description": "Before paying for a ritual or assistance, establish who provides it, what it includes, how long it takes and whether a receipt is available. Do not assume that a private service includes priority access or is provided by the temple trust."
+    },
+    {
+      "title": "Check visitor arrangements",
+      "description": "Ask the temple about current clothing, belongings, photography and mobility arrangements. Leave time to store items if required. This guide does not claim that a particular entry rule or paid access option is currently available."
+    }
+  ],
+  "estimatedBudget": {
+    "description": "Plan transport, food and any chosen religious service as separate expenses. A current temple tariff was not verified.",
+    "items": [
+      {
+        "title": "Compare the full transfer cost",
+        "description": "Include the return to your hotel or station and any waiting charge. If your arrival and departure points differ, obtain a quote for that exact journey."
+      },
+      {
+        "title": "Keep optional purchases separate",
+        "description": "Decide a budget for offerings or services before accepting them. Ask for the total payable amount and inclusions; a donation, a ritual fee and transport are different costs."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Nashik district: temple history, Brahmagiri, bus connectivity and Nashik Road station",
+      "url": "https://nashik.gov.in/en/tourist-place/trimbakeshwar-temple/"
+    }
+  ],
+  "research": {
+    "checkedAt": "2026-10-19",
+    "method": "Prepared with ChatGPT assistance using the official references below. Route comparisons and visit sequences are planning suggestions, not a firsthand visit report.",
+    "limitations": "Current tariffs, opening hours, transport schedules and access restrictions were not independently confirmed. Existing photographs and map coordinates were retained and were not verified during this source review."
   }
 }

@@ -184,7 +184,7 @@
     }
   ],
   "ecology": {
-    "intro": "Though not coastal, Ramtek’s surroundings host tranquil lakes and lush flora supporting aquatic life.",
+    "intro": "Ramtek’s surroundings host tranquil lakes and lush flora supporting aquatic life.",
     "items": [
       {
         "icon": "fas fa-fish",

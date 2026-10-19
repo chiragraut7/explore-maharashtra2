@@ -156,24 +156,5 @@
       "icon": "fas fa-hand-holding-heart",
       "description": "Participate in Annadan for a complete spiritual experience."
     }
-  ],
-  "ecology": {
-    "intro": "Though not coastal, Akkalkot’s spiritual depth nourishes the soul of every devotee.",
-    "items": [
-      {
-        "icon": "fas fa-dove",
-        "title": "Peace and Faith",
-        "description": "Swami Samarth’s teachings focus on self-realization, faith, and service to humanity."
-      },
-      {
-        "icon": "fas fa-heart",
-        "title": "Divine Grace",
-        "description": "Devotees experience inner peace through meditation and Swami’s eternal presence."
-      }
-    ],
-    "conclusion": [
-      "Akkalkot is not just a place — it’s a living embodiment of devotion and divine blessings.",
-      "Every visit leaves the devotee’s heart filled with calmness and faith."
-    ]
-  }
+  ]
 }

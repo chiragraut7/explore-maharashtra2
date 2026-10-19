@@ -2,136 +2,10 @@
   "id": "15",
   "urlId": "tamasha-folk-theatre",
   "title": "Tamasha Folk Theatre",
-  "subtitle": "Traditional Folk Art of Maharashtra",
+  "subtitle": "Understand the theatre form, then choose a specific performance and organiser.",
   "bannerImage": "/assets/images/culture/15.jpg",
   "insideBannerImage": "/assets/images/culture/15/bannerimg.jpg",
   "color": "#f4b183",
-  "overview": [
-    "Tamasha is a traditional folk theatre form of Maharashtra known for its vibrant music, dance, and humor. Originating in the 16th century, Tamasha blends drama with folk songs (Lavani) and witty dialogues that reflect everyday life and social issues.",
-    "This colorful art form is an integral part of Maharashtra’s rural entertainment and continues to influence Marathi theatre and cinema even today."
-  ],
-  "highlights": [
-    {
-      "icon": "fas fa-masks-theater",
-      "title": "Vibrant Folk Theatre",
-      "description": "Combines music, Lavani dance, and dramatic storytelling to create lively performances that entertain and educate."
-    },
-    {
-      "icon": "fas fa-drum",
-      "title": "Cultural Symbol",
-      "description": "Tamasha represents the spirit of rural Maharashtra, showcasing local dialects, humor, and traditions."
-    }
-  ],
-  "geography": {
-    "image": "/images/cultural/tamasha/geography.jpg",
-    "intro": "Tamasha performances are traditionally popular across rural Maharashtra, particularly in Pune, Satara, Kolhapur, and Solapur districts.",
-    "details": [
-      {
-        "icon": "fas fa-map-marker-alt",
-        "label": "Origin Region",
-        "value": "Western Maharashtra"
-      },
-      {
-        "icon": "fas fa-city",
-        "label": "Major Centres",
-        "value": "Pune, Satara, Kolhapur, Solapur"
-      },
-      {
-        "icon": "fas fa-users",
-        "label": "Performers",
-        "value": "Kolhati and Mahar communities"
-      },
-      {
-        "icon": "fas fa-music",
-        "label": "Main Art Form",
-        "value": "Lavani and Folk Theatre"
-      },
-      {
-        "icon": "fas fa-language",
-        "label": "Language",
-        "value": "Marathi"
-      }
-    ],
-    "climate": {
-      "description": "Tamasha is typically performed during post-harvest seasons and festive occasions, in open-air settings under moderate weather.",
-      "seasons": [
-        {
-          "icon": "fas fa-sun",
-          "text": "Performances peak between November and February."
-        },
-        {
-          "icon": "fas fa-cloud-rain",
-          "text": "Rare during monsoon due to open-air setups."
-        }
-      ]
-    },
-    "conclusion": "Tamasha thrives as a performing art that preserves Marathi culture through entertainment, satire, and music."
-  },
-  "activities": [
-    {
-      "icon": "fas fa-theater-masks",
-      "title": "Watch Live Performances",
-      "description": "Experience the magic of Tamasha troupes performing live during village fairs and cultural events.",
-      "info": [
-        "Common during festivals like Holi and Diwali.",
-        "Night-long performances under decorated tents."
-      ]
-    },
-    {
-      "icon": "fas fa-drum",
-      "title": "Lavani Dance Shows",
-      "description": "Enjoy the energetic Lavani dance that forms the heart of Tamasha, performed to rhythmic dholki beats.",
-      "info": [
-        "Performed by skilled Kolhati artists.",
-        "Known for expressive storytelling and grace."
-      ]
-    },
-    {
-      "icon": "fas fa-graduation-cap",
-      "title": "Cultural Workshops",
-      "description": "Attend folk art workshops that teach Tamasha music, dance, and costume traditions.",
-      "info": [
-        "Organized by cultural academies in Pune and Kolhapur.",
-        "Ideal for students of performing arts."
-      ]
-    }
-  ],
-  "attractions": [
-    {
-      "image": "/images/cultural/tamasha/pune-festival.jpg",
-      "title": "Pune Cultural Festivals",
-      "description": "Tamasha performances are a highlight during Pune’s annual cultural and theatre festivals.",
-      "distance": "City Events",
-      "icon": "fas fa-calendar-alt",
-      "value": "Pune"
-    },
-    {
-      "image": "/images/cultural/tamasha/lavani-artists.jpg",
-      "title": "Lavani Artist Villages",
-      "description": "Visit villages like Kolhapur and Satara where traditional Lavani artists still keep the art alive.",
-      "distance": "Regional",
-      "icon": "fas fa-users",
-      "value": "Western Maharashtra"
-    }
-  ],
-  "howToReach": [
-    {
-      "icon": "fas fa-train",
-      "title": "By Train",
-      "details": [
-        "Nearest railway hubs: Pune and Kolhapur.",
-        "Tamasha events are accessible from these cities via local routes."
-      ]
-    },
-    {
-      "icon": "fas fa-bus",
-      "title": "By Road",
-      "details": [
-        "Frequent state buses connect major cultural centers across Western Maharashtra.",
-        "Local festivals often host dedicated Tamasha nights."
-      ]
-    }
-  ],
   "gallery": [
     {
       "src": "/assets/images/culture/15.jpg",
@@ -139,37 +13,86 @@
       "alt": ""
     }
   ],
-  "bookingTips": [
+  "overview": [
+    "Tamasha is a Marathi theatre tradition combining songs, dance, comic exchange and dramatic storytelling. A Ministry of Culture backgrounder published in 2013 describes variation between regions and explains how different performance segments fit together. It is a useful introduction to the form, not a directory of current shows.",
+    "For a visitor, the first decision is what kind of programme to attend. Ask whether an advertised event is a complete Tamasha production, a Lavani programme or a short cultural presentation. The name of a tradition alone does not establish the programme, venue or length of an event."
+  ],
+  "highlights": [
     {
-      "icon": "fas fa-calendar-check",
-      "description": "Check local event calendars for Tamasha schedules before visiting."
-    },
-    {
-      "icon": "fas fa-camera",
-      "description": "Photography is often allowed; capture moments respectfully."
-    },
-    {
-      "icon": "fas fa-ticket-alt",
-      "description": "Book festival passes early during major cultural events in Pune or Kolhapur."
+      "title": "Tamasha and Lavani are related, not interchangeable",
+      "description": "The Ministry describes Lavani songs within a wider theatrical structure that also includes comedy and a play. An event advertised around Lavani therefore should not automatically be treated as a complete Tamasha performance."
     }
   ],
   "culturalContext": {
-    "intro": "While not coastal, Tamasha flourishes in Maharashtra’s cultural heartland, symbolizing the flow of art and emotion across communities.",
-    "items": [
+    "description": "The 2013 Ministry backgrounder describes an opening section, Poorvaranga, and the dramatic Vaga Natya. It discusses invocation, comic exchanges and sung passages within that framework. Individual productions may differ; use this vocabulary to ask about the programme rather than expecting an identical sequence at every show."
+  },
+  "activities": [
+    {
+      "title": "Listen for changes in the performance",
+      "description": "During a show, notice when the performers move between singing, dialogue and direct engagement with the audience. If you do not understand Marathi, ask the organiser beforehand whether a synopsis or introduction is available. Avoid interrupting the performance for explanations."
+    },
+    {
+      "title": "Choose a programme for your group",
+      "description": "Ask about language, duration and audience guidance before buying tickets. Do not infer suitability for children from a general folk-art label. A programme description is more helpful than a promotional photograph."
+    },
+    {
+      "title": "Keep a useful record of the visit",
+      "description": "Note the troupe, production title, venue and date. When sharing your experience, credit the performers and distinguish what you saw from claims about the entire tradition. Ask permission before photographing or recording."
+    }
+  ],
+  "geography": {
+    "details": [
       {
-        "icon": "fas fa-heart",
-        "title": "Folk Passion",
-        "description": "The performers’ dedication keeps this centuries-old art form vibrant and relevant."
+        "label": "Cultural setting",
+        "value": "Maharashtra; a performing tradition rather than one fixed attraction"
       },
       {
-        "icon": "fas fa-music",
-        "title": "Cultural Rhythm",
-        "description": "Music and rhythm connect the audience to the soul of Maharashtra."
+        "label": "Planning starting point",
+        "value": "A confirmed programme, troupe and venue"
       }
-    ],
-    "conclusion": [
-      "Tamasha embodies Maharashtra’s living cultural heritage.",
-      "It bridges rural traditions with modern performing arts."
     ]
+  },
+  "bestTimeToVisit": {
+    "description": "Plan around a dated announcement from the organiser. Historical descriptions of touring seasons do not establish a current performance calendar. Confirm the start time, expected finish and whether the event has changed before making a long journey."
+  },
+  "localTransit": [
+    {
+      "title": "Travel to the advertised venue",
+      "description": "Use the exact event address rather than a generic map search for Tamasha. Check whether your ticket and announcement name the same venue. Arrange the return around the stated finish time, including any final local transfer."
+    }
+  ],
+  "practicalTips": [
+    {
+      "title": "Questions for the organiser",
+      "description": "Ask for the troupe and programme name, performance language, seating arrangement, duration, audience guidance and recording policy. Clarify whether admission is ticketed or public and whether reservations are required."
+    },
+    {
+      "title": "Respect the work behind the show",
+      "description": "Follow the venue rules, avoid obstructing sightlines with a phone and request permission before publishing recordings. A public performance is not automatic permission to reproduce it."
+    }
+  ],
+  "estimatedBudget": {
+    "description": "No current performance price was verified. Build the outing cost from the specific event rather than a supposed standard price for the art form.",
+    "items": [
+      {
+        "title": "Ticket and journey",
+        "description": "Check whether the price is per person, whether seating is allocated and what the refund terms are. Add the return journey, especially if it requires a separate late pickup."
+      },
+      {
+        "title": "Workshop or private presentation",
+        "description": "For an arranged session, agree duration, group size, language, recording permission and total payment directly with the provider. A show ticket does not establish access to a workshop."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Ministry of Culture, 9 May 2013: Tamasha backgrounder and performance structure",
+      "url": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=3&relid=95857"
+    }
+  ],
+  "research": {
+    "checkedAt": "2026-10-19",
+    "method": "Prepared with ChatGPT assistance from the Ministry of Culture backgrounder linked below. The visit-planning questions are editorial suggestions, not a report of attending a performance.",
+    "limitations": "The source describes the form in 2013. No current troupe schedule, venue, ticket price or performance was verified. Existing image assets were retained and not independently authenticated."
   }
 }

@@ -2,7 +2,6 @@
   "id": "10",
   "urlId": "shivneri-fort",
   "title": "Shivneri Fort",
-  "subtitle": "Birthplace of Chhatrapati Shivaji Maharaj – Symbol of Maratha Pride",
   "bannerImage": "/assets/images/forts/10.jpg",
   "insideBannerImage": "/assets/images/forts/10/bannerimg.jpg",
   "color": "#4b3621",
@@ -10,132 +9,6 @@
     "lat": 19.1983,
     "lng": 73.8617
   },
-  "overview": [
-    "Shivneri Fort, located near Junnar in Pune district, holds immense historical importance as the birthplace of Chhatrapati Shivaji Maharaj in 1630. It stands as a symbol of Maratha pride, courage, and the beginnings of the Swarajya movement.",
-    "The fort, known for its strong defensive architecture and spiritual significance, features several ancient structures, water reservoirs, and scenic views of the surrounding Sahyadri ranges."
-  ],
-  "highlights": [
-    {
-      "icon": "fa-solid fa-baby",
-      "title": "Birthplace of Shivaji Maharaj",
-      "description": "A historic monument marking the birthplace of the founder of the Maratha Empire, Chhatrapati Shivaji Maharaj."
-    },
-    {
-      "icon": "fas fa-chess-rook",
-      "title": "Ancient Fort Architecture",
-      "description": "Famous for its strong walls, seven gates, and rock-cut water tanks, representing classic Maratha military design."
-    }
-  ],
-  "geography": {
-    "image": "/images/forts/shivneri/shivneri-map.jpg",
-    "intro": "Shivneri Fort is situated near Junnar in Pune district, at an elevation of about 1,050 meters above sea level. It overlooks the ancient trade routes and provides a commanding view of the region.",
-    "details": [
-      {
-        "icon": "fa-solid fa-location-dot",
-        "label": "Location",
-        "value": "Junnar, Pune District, Maharashtra"
-      },
-      {
-        "icon": "fa-solid fa-ruler-vertical",
-        "label": "Altitude",
-        "value": "1,050 meters (3,445 ft)"
-      },
-      {
-        "icon": "fa-solid fa-map",
-        "label": "Region",
-        "value": "Sahyadri Ranges, Western Ghats"
-      },
-      {
-        "icon": "fa-solid fa-landmark",
-        "label": "Structure Type",
-        "value": "Hill Fort with 7 fortified gates"
-      },
-      {
-        "icon": "fa-solid fa-city",
-        "label": "Nearest City",
-        "value": "Junnar (2 km), Pune (95 km)"
-      }
-    ],
-    "climate": {
-      "description": "The fort experiences pleasant weather most of the year, though the monsoon season brings misty conditions and lush greenery.",
-      "seasons": [
-        {
-          "icon": "fa-solid fa-cloud-rain",
-          "text": "Monsoon – June to September: Scenic and lush surroundings with moderate rainfall."
-        },
-        {
-          "icon": "fa-solid fa-sun",
-          "text": "Winter – November to February: Cool weather ideal for trekking and sightseeing."
-        }
-      ]
-    },
-    "conclusion": "Shivneri Fort’s serene environment and historical aura make it a must-visit for those interested in Maratha heritage and early Indian fort design."
-  },
-  "activities": [
-    {
-      "icon": "fa-solid fa-person-hiking",
-      "title": "Fort Trekking",
-      "description": "A short and easy trek ideal for beginners and families, offering a historical exploration with scenic Sahyadri views.",
-      "info": [
-        "Approx. trek time: 1.5 hours from base.",
-        "Path is well-paved and maintained."
-      ]
-    },
-    {
-      "icon": "fa-solid fa-landmark",
-      "title": "Historical Exploration",
-      "description": "Discover ancient gates, Shivaji’s birthplace monument, and several water cisterns within the fort complex.",
-      "info": [
-        "Visit Ganga and Yamuna ponds and Shivai Devi Temple.",
-        "Don’t miss the beautiful fort entrance gates."
-      ]
-    },
-    {
-      "icon": "fa-solid fa-camera",
-      "title": "Photography & Heritage Walks",
-      "description": "Capture the essence of Maratha history amidst the stone walls and panoramic views.",
-      "info": [
-        "Perfect for heritage photography enthusiasts.",
-        "Early mornings provide the best light."
-      ]
-    }
-  ],
-  "attractions": [
-    {
-      "image": "/images/forts/shivneri/shivaji-birthplace.jpg",
-      "title": "Birthplace Monument of Shivaji Maharaj",
-      "description": "A beautifully preserved structure marking the room where Chhatrapati Shivaji Maharaj was born in 1630.",
-      "distance": "Inside Fort",
-      "icon": "fa-solid fa-crown",
-      "value": "Major heritage attraction"
-    },
-    {
-      "image": "/images/forts/shivneri/shivai-devi-temple.jpg",
-      "title": "Shivai Devi Temple",
-      "description": "A temple dedicated to Goddess Shivai Devi, after whom Shivaji Maharaj was named.",
-      "distance": "Near entrance gate",
-      "icon": "fa-solid fa-gopuram",
-      "value": "Spiritual significance"
-    }
-  ],
-  "howToReach": [
-    {
-      "icon": "fa-solid fa-road",
-      "title": "By Road",
-      "details": [
-        "Shivneri is 95 km from Pune and 150 km from Mumbai via NH60.",
-        "Buses and private taxis are available till Junnar town."
-      ]
-    },
-    {
-      "icon": "fa-solid fa-train",
-      "title": "By Train & Air",
-      "details": [
-        "Nearest railway station: Pune Junction (95 km).",
-        "Nearest airport: Pune International Airport (100 km)."
-      ]
-    }
-  ],
   "gallery": [
     {
       "src": "/assets/images/forts/10.jpg",
@@ -143,37 +16,100 @@
       "alt": ""
     }
   ],
-  "bookingTips": [
+  "subtitle": "Plan a Junnar heritage visit around the fort walk, your return journey and the birthplace memorial.",
+  "overview": [
+    "Shivneri, near Junnar in Pune district, is the birthplace of Chhatrapati Shivaji Maharaj. The district administration identifies Badami Talav and the statues of Jijabai and young Shivaji among its landmarks. The fort rewards a visit focused on its history rather than a quick viewpoint stop.",
+    "For a day trip, separate the journey to Junnar, the transfer to the fort approach and the walk inside the fort. Arrival in town is not arrival at the memorial. Choose the return transport first, then work backwards to decide how much time your group can spend exploring."
+  ],
+  "highlights": [
     {
-      "icon": "fa-solid fa-lightbulb",
-      "description": "Visit early morning to enjoy peaceful surroundings and soft sunlight for photography."
+      "title": "A heritage walk with three themes",
+      "description": "Use the birthplace memorial, defensive gateways and water storage as the themes for your visit. They help connect the fort to family history, protection and the practical needs of its residents."
     },
     {
-      "icon": "fa-solid fa-water-bottle",
-      "description": "Carry water and snacks; limited facilities near the fort."
-    },
-    {
-      "icon": "fa-solid fa-shoe-prints",
-      "description": "Wear comfortable shoes for climbing the stone steps leading up to the fort."
+      "title": "Look beyond the viewpoint",
+      "description": "Pause at Badami Talav and the Jijabai and Shivaji statues. Keep photographs of site interpretation panels so you can distinguish an inscription from a story heard during the visit."
     }
   ],
-  "ecology": {
-    "intro": "While not coastal, Shivneri Fort’s ecosystem includes dry deciduous vegetation and occasional sightings of birds and small animals.",
-    "items": [
+  "geography": {
+    "details": [
       {
-        "icon": "fa-solid fa-dove",
-        "title": "Birdlife",
-        "description": "Commonly spotted species include mynas, bulbuls, and eagles."
+        "label": "Base town",
+        "value": "Junnar, Pune district"
       },
       {
-        "icon": "fa-solid fa-leaf",
-        "title": "Fort Vegetation",
-        "description": "Sparse dry shrubs and grasses typical of the Deccan plateau."
+        "label": "Visit type",
+        "value": "Hill fort and birthplace memorial"
+      },
+      {
+        "label": "Approach",
+        "value": "Road journey followed by a fort walk"
       }
-    ],
-    "conclusion": [
-      "The natural environment around Shivneri adds to the beauty of the fort.",
-      "Visitors are encouraged to keep the fort premises clean."
     ]
+  },
+  "bestTimeToVisit": {
+    "description": "Maharashtra Tourism favours October to February for walking and notes slippery trails in the monsoon. This is seasonal guidance, not confirmation that the fort is open on a particular day. Choose your travel date around the forecast and current local access instructions."
+  },
+  "activities": [
+    {
+      "title": "Suggested visit sequence",
+      "description": "At the entrance, check the permitted circuit and closing arrangements. Walk through the gateways at a comfortable pace, prioritise the birthplace memorial, then add the water features and viewpoints if time allows. This is a suggested sequence, not a measured itinerary."
+    },
+    {
+      "title": "Decide whether to add another stop",
+      "description": "A second attraction makes sense only after accounting for the descent and the return drive. For a mixed-age group, a meal and rest in Junnar may be more useful than fitting another climb into the same day."
+    }
+  ],
+  "localTransit": [
+    {
+      "title": "From Pune: compare starting points",
+      "description": "The Pune district page gives about 100 km from Pune railway station; the tourism page describes about 90 km from Pune. These are approximate distances from different starting points. Calculate your own pickup-to-entrance route instead of treating either number as a journey time."
+    },
+    {
+      "title": "Using public transport",
+      "description": "The tourism department describes state transport access to Junnar. Confirm your boarding point, service day and last return with the operating depot. Arrange the Junnar-to-fort leg separately; a bus to town does not establish transport to the entrance."
+    },
+    {
+      "title": "Hiring a vehicle",
+      "description": "Ask for a return quote with the exact fort drop-off and pickup points, waiting time and parking treatment. Save the driver contact before starting the walk and agree what happens if the group returns late."
+    }
+  ],
+  "practicalTips": [
+    {
+      "title": "Assess the walk for your group",
+      "description": "The route involves an ascent and uneven surfaces. Ask about the current approach before travelling with someone who needs step-free access. Do not use a generic beginner rating as proof that every member of the group can complete it."
+    },
+    {
+      "title": "Use the reservoirs as heritage features",
+      "description": "Bring drinking water. A historic spring or tank is not evidence of a treated drinking supply. View the water structures from permitted paths and keep the route clear when stopping for photographs."
+    }
+  ],
+  "estimatedBudget": {
+    "description": "Build the day cost from a return transport quote, meals and any confirmed site charges. No current admission or parking tariff was established in this review.",
+    "items": [
+      {
+        "title": "Car versus bus",
+        "description": "For a shared car, divide the full return quote by the number of paying travellers. For a bus journey, add both intercity legs and both local transfers before comparing costs."
+      },
+      {
+        "title": "Optional guiding",
+        "description": "Agree the guide language, duration, route and total price before starting. Ask whether the quoted fee is for the group or each person."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Pune district: Shivneri landmarks and distance from Pune station",
+      "url": "https://pune.gov.in/en/tourist-place/shivneri/"
+    },
+    {
+      "title": "Maharashtra Tourism: Shivneri access, fortifications and seasonal guidance",
+      "url": "https://maharashtratourism.gov.in/fort/shivneri/"
+    }
+  ],
+  "research": {
+    "checkedAt": "2026-10-19",
+    "method": "Prepared with ChatGPT assistance using the official references below. Route comparisons and visit sequences are planning suggestions, not a firsthand visit report.",
+    "limitations": "Current tariffs, opening hours, transport schedules and access restrictions were not independently confirmed. Existing photographs and map coordinates were retained and were not verified during this source review."
   }
 }
