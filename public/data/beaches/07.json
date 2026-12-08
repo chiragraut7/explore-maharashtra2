@@ -3,12 +3,13 @@
   "urlId": "bordi-beach",
   "title": "Bordi Beach",
   "subtitle": "Tranquil shores, chikoo orchards, and cultural heritage",
+  "needsExpansion": true,
   "bannerImage": "/assets/images/beaches/bordi-beach.jpg",
   "insideBannerImage": "/assets/images/beaches/07/bannerImg.jpg",
   "color": "#09a5cf",
   "coordinates": {
     "lat": 20.1164,
-    "lng": 72.7400
+    "lng": 72.74
   },
   "overview": [
     "Bordi Beach is a tranquil and lesser-known coastal destination located in the Dahanu region of Maharashtra, near the Gujarat border. It features a long, clean shoreline lined with chikoo orchards and is known for its peaceful and unspoiled charm.",

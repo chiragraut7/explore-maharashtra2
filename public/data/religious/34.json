@@ -6,6 +6,10 @@
   "bannerImage": "/assets/images/religious/34.jpg",
   "insideBannerImage": "/assets/images/religious/34/bannerimg.jpg",
   "color": "#a65c2b",
+  "coordinates": {
+    "lat": 18.6758,
+    "lng": 73.8906
+  },
   "overview": [
     "Alandi, located on the banks of the Indrayani River near Pune, is one of the most revered pilgrimage towns in Maharashtra.",
     "It is best known for the temple and Samadhi of Sant Dnyaneshwar Maharaj, the 13th-century saint, philosopher, and author of the revered ‘Dnyaneshwari’.",

@@ -3,6 +3,7 @@
   "urlId": "rajgad-fort",
   "title": "Rajgad Fort",
   "subtitle": "The Royal Capital Before Raigad",
+  "needsExpansion": true,
   "bannerImage": "/assets/images/forts/02.jpg",
   "insideBannerImage": "/assets/images/forts/02/bannerimg.jpg",
   "color": "#a05b2b",

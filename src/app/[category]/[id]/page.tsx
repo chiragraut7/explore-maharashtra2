@@ -26,6 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${guide.title}, Maharashtra`, description,
     alternates: { canonical: url },
+    ...(guide.needsExpansion ? { robots: { index: false, follow: true } } : {}),
     openGraph: { title: guide.title, description, url, type: 'article',
       ...(guide.image ? { images: [{ url: new URL(guide.image, SITE_URL).href, alt: guide.title }] } : {}),
       ...(guide.publishedAt ? { publishedTime: guide.publishedAt } : {}),

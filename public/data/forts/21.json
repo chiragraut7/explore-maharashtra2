@@ -3,6 +3,7 @@
   "urlId": "ajinkyatara-fort",
   "title": "Ajinkyatara Fort",
   "subtitle": "The Sentinel Fort Overlooking Satara City",
+  "needsExpansion": true,
   "bannerImage": "/assets/images/forts/21.jpg",
   "insideBannerImage": "/assets/images/forts/21/bannerimg.jpg",
   "color": "#b87333",

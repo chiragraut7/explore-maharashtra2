@@ -14,6 +14,7 @@ const Footer = ({ color = "#efbb69" }) => {
     { label: "Culture", href: "/culture" },
     { label: "History", href: "/history" },
     { label: "Cuisine", href: "/cuisine" },
+    { label: "Distance Planner", href: "/distances" },
   ];
 
   // Essential for AdSense Approval

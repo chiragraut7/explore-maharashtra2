@@ -117,6 +117,14 @@
       "distance": "45 km from Dajipur",
       "icon": "fas fa-landmark",
       "value": "Historical Site"
+    },
+    {
+      "image": "/assets/images/hills/11/img2.jpg",
+      "title": "Kalammawadi Dam",
+      "description": "A serene dam located nearby offering calm waters, boating, and beautiful sunset views.",
+      "distance": "25 km",
+      "icon": "fa-solid fa-umbrella-beach",
+      "value": "Ideal for photography and relaxation."
     }
   ],
   "howToReach": [

@@ -1637,3 +1637,17 @@ body { line-height: 1.65; }
 }
 @media (max-width: 575px) { .kitchen-grid { grid-template-columns: 1fr; gap: 20px; } }
 .recipe-dialog .recipe-footer { background: #f1ecdf; color: #52664b; }
+
+/* Distance planner */
+.distance-summary { font-size: 1.05rem; line-height: 1.8; margin: 28px 0; }
+.distance-table-wrap { overflow-x: auto; margin-top: 16px; }
+.distance-table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.distance-table th, .distance-table td { padding: 10px 12px; border-bottom: 1px solid var(--site-line); text-align: left; vertical-align: top; }
+.distance-table thead th { font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: #5b6b60; border-bottom: 2px solid var(--site-line); white-space: nowrap; }
+.distance-table tbody th { font-weight: 600; }
+.distance-table td:nth-child(3) { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.distance-table a { color: var(--site-ink); text-decoration-color: var(--site-accent); text-underline-offset: 3px; }
+.distance-page > nav ul { flex-wrap: wrap; }
+.guide-distances { margin: 32px 0 8px; padding: 16px 20px; border: 1px solid var(--site-line); border-radius: 14px; background: var(--site-surface); line-height: 1.8; }
+.guide-distances a { color: var(--site-ink); text-underline-offset: 3px; }
+@media (max-width: 575px) { .distance-table th, .distance-table td { padding: 8px 6px; } .distance-table td:nth-child(2) { font-size: .85rem; } }

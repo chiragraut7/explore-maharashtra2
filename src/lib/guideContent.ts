@@ -19,7 +19,10 @@ export interface Guide {
   authorId?: string;
   publishedAt?: string;
   updatedAt?: string;
-  research?: { checkedAt?: string; method: string; limitations: string };
+  research?: { checkedAt?: string; method: string; limitations: string; reviewedBy?: string; reviewedOn?: string };
+  visitedOn?: string;
+  // Thin guide awaiting real expansion: visible to readers, kept out of search indexes and the sitemap.
+  needsExpansion?: boolean;
   sections: GuideSection[];
   sources: GuideSource[];
   coordinates?: { lat: number; lng: number };
@@ -51,6 +54,40 @@ export function validDate(value: unknown): string | undefined {
   const calendarDay = new Date(`${text.slice(0, 10)}T00:00:00Z`);
   if (Number.isNaN(calendarDay.getTime()) || calendarDay.toISOString().slice(0, 10) !== text.slice(0, 10)) return undefined;
   return Number.isNaN(Date.parse(text)) ? undefined : text;
+}
+
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+
+// First-hand notes need a real visit month (YYYY-MM or YYYY-MM-DD); undated claims are dropped.
+export function visitDate(value: unknown): string | undefined {
+  const text = cleanText(value);
+  const match = /^(\d{4})-(\d{2})(?:-\d{2})?$/.exec(text);
+  if (!match || Number(match[2]) < 1 || Number(match[2]) > 12) return undefined;
+  if (text.length > 7 && !validDate(text)) return undefined;
+  return text;
+}
+
+export function formatVisitDate(value: string): string {
+  return `${MONTHS[Number(value.slice(5, 7)) - 1]} ${value.slice(0, 4)}`;
+}
+
+function fieldNotesSection(value: unknown): GuideSection | undefined {
+  const notes = record(value);
+  const visitedOn = visitDate(notes.visitedOn);
+  if (!visitedOn) return undefined;
+  const section: GuideSection = {
+    id: 'field-notes', title: 'From our visit',
+    paragraphs: paragraphs(notes.summary),
+    cards: [
+      { title: 'What we noticed', paragraphs: [], details: paragraphs(notes.observations) },
+      { title: 'What we would do differently', paragraphs: [], details: paragraphs(notes.tips) },
+      { title: 'What it cost us', paragraphs: [], details: paragraphs(notes.costs) },
+    ].filter(card => card.details.length),
+    facts: [],
+  };
+  if (!hasSectionContent(section)) return undefined;
+  section.paragraphs.unshift(`Visited ${formatVisitDate(visitedOn)}.`);
+  return section;
 }
 
 export function safeUrl(value: unknown): string {
@@ -101,8 +138,10 @@ export function buildGuide(raw: unknown, category: string): Guide {
   const routes = transport.filter(item => !timing.includes(item));
   const overview = record(data.overview);
   const overviewLines = paragraphs(typeof data.overview === 'object' && !Array.isArray(data.overview) ? overview.description : data.overview);
+  const fieldNotes = fieldNotesSection(data.fieldNotes);
   const sections: GuideSection[] = [
     { ...buildSection('overview', 'Overview', undefined), paragraphs: overviewLines },
+    ...(fieldNotes ? [fieldNotes] : []),
     buildSection('history', 'History & heritage', data.history),
     buildSection('highlights', category === 'culture' ? 'Why it matters' : 'Highlights', data.highlights),
     buildSection('context', 'Cultural context', data.culturalContext),
@@ -132,7 +171,13 @@ export function buildGuide(raw: unknown, category: string): Guide {
     title: cleanText(data.title), subtitle: cleanText(data.subtitle), slug: cleanText(data.urlId) || cleanText(data.id), category,
     image: safeUrl(data.bannerImage), authorId: cleanText(data.authorId) || undefined,
     publishedAt: validDate(data.publishedAt), updatedAt: validDate(data.updatedAt),
-    ...(cleanText(research.method) ? { research: { checkedAt: validDate(research.checkedAt), method: cleanText(research.method), limitations: cleanText(research.limitations) } } : {}),
+    ...(data.needsExpansion === true ? { needsExpansion: true } : {}),
+    ...(fieldNotes ? { visitedOn: visitDate(record(data.fieldNotes).visitedOn) } : {}),
+    ...(cleanText(research.method) ? { research: {
+      checkedAt: validDate(research.checkedAt), method: cleanText(research.method), limitations: cleanText(research.limitations),
+      // A review counts only with both a named reviewer and a real date.
+      ...(cleanText(research.reviewedBy) && validDate(research.reviewedOn) ? { reviewedBy: cleanText(research.reviewedBy), reviewedOn: validDate(research.reviewedOn) } : {}),
+    } } : {}),
     sections, sources,
     ...(typeof lat === 'number' && Number.isFinite(lat) && Math.abs(lat) <= 90 && typeof lng === 'number' && Number.isFinite(lng) && Math.abs(lng) <= 180
       ? { coordinates: { lat, lng } } : {}),

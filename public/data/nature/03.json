@@ -117,6 +117,14 @@
       "distance": "3 km forest trail",
       "icon": "fas fa-water",
       "value": "Hidden Natural Spot"
+    },
+    {
+      "image": "/assets/images/hills/18/img2.jpg",
+      "title": "Hanuman Lake",
+      "description": "A calm lake near the temple surrounded by forest trails and monkeys — ideal for short nature walks.",
+      "distance": "1 km",
+      "icon": "fa-solid fa-water",
+      "value": "A peaceful lakeside spot for visitors."
     }
   ],
   "howToReach": [

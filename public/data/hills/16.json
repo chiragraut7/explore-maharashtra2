@@ -138,6 +138,20 @@
       "distance": "1.5 km from town",
       "icon": "fa-solid fa-mountain-sun",
       "value": "Popular viewpoint"
+    },
+    {
+      "title": "Gavilgad Fort",
+      "description": "An ancient hill fort offering panoramic views of the surrounding forest and valleys.",
+      "distance": "3 km from Chikhaldara town",
+      "icon": "fas fa-chess-rook",
+      "value": "Historic fort and scenic viewpoint"
+    },
+    {
+      "title": "Panchbol Point",
+      "description": "A natural acoustic wonder where sounds echo five times — a fascinating natural phenomenon.",
+      "distance": "4 km from main town",
+      "icon": "fa-solid fa-soundcloud",
+      "value": "Echo point and viewpoint"
     }
   ],
   "howToReach": [

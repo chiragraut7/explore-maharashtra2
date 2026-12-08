@@ -103,5 +103,23 @@
     "checkedAt": "2026-10-19",
     "method": "Prepared with ChatGPT assistance using the official references below. Route comparisons and visit sequences are planning suggestions, not a firsthand visit report.",
     "limitations": "Current tariffs, opening hours, transport schedules and access restrictions were not independently confirmed. Existing photographs and map coordinates were retained and were not verified during this source review."
-  }
+  },
+  "attractions": [
+    {
+      "image": "/assets/images/hills/13/img1.jpg",
+      "title": "Kaas Lake",
+      "description": "A calm lake beside the plateau, surrounded by hills and lush greenery.",
+      "distance": "1 km",
+      "icon": "fa-solid fa-water",
+      "value": "Tranquil natural beauty ideal for peaceful moments."
+    },
+    {
+      "image": "/assets/images/hills/13/img2.jpg",
+      "title": "Kanher Dam",
+      "description": "A large dam offering boating and panoramic views of the Western Ghats.",
+      "distance": "15 km",
+      "icon": "fa-solid fa-ship",
+      "value": "Ideal for short excursions and nature photography."
+    }
+  ]
 }

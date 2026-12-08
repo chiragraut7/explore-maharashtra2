@@ -17,6 +17,31 @@ function destinationRedirects() {
   });
 }
 
+// Duplicate guides merged on 2026-12-08: the same place had a guide in two categories.
+// The kept guide absorbed any attractions the duplicate covered; old URLs redirect permanently.
+const mergedDuplicateGuides: [string, string][] = [
+  ['/nature/rajmachi-fort-and-nature-trail', '/forts/rajmachi-fort'],
+  ['/nature/11', '/forts/rajmachi-fort'],
+  ['/nature/matheran-hill-forest', '/hills/matheran'],
+  ['/nature/23', '/hills/matheran'],
+  ['/hills/bhandardara', '/nature/bhandardara'],
+  ['/hills/06', '/nature/bhandardara'],
+  ['/nature/amboli-ghat', '/hills/amboli-hill-station'],
+  ['/nature/01', '/hills/amboli-hill-station'],
+  ['/hills/dajipur-hill-station', '/nature/dajipur-wildlife-sanctuary'],
+  ['/hills/11', '/nature/dajipur-wildlife-sanctuary'],
+  ['/hills/kaas-plateau', '/nature/kaas-plateau'],
+  ['/hills/13', '/nature/kaas-plateau'],
+  ['/nature/chikhaldara', '/hills/chikhaldara-hill-station'],
+  ['/nature/06', '/hills/chikhaldara-hill-station'],
+  ['/nature/malshej-ghat', '/hills/malshej-ghat-hill-station'],
+  ['/nature/07', '/hills/malshej-ghat-hill-station'],
+  ['/hills/bhimashankar', '/nature/bhimashankar'],
+  ['/hills/18', '/nature/bhimashankar'],
+  ['/nature/tamhini-ghat', '/hills/tamhini-ghat'],
+  ['/nature/04', '/hills/tamhini-ghat'],
+];
+
 const securityHeaders = [
   { key: 'X-DNS-Prefetch-Control', value: 'on' },
   { key: 'Strict-Transport-Security', value: 'max-age=63072000; includeSubDomains; preload' },
@@ -81,6 +106,7 @@ const nextConfig = {
         destination: 'https://www.goexploremaharashtra.in/:path*',
         permanent: true,
       },
+      ...mergedDuplicateGuides.map(([source, destination]) => ({ source, destination, permanent: true })),
       ...destinationRedirects(),
     ];
   },

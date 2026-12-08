@@ -3,6 +3,7 @@
   "urlId": "igatpuri",
   "title": "Igatpuri",
   "subtitle": "Gateway to the Sahyadris and the Monsoon Haven",
+  "needsExpansion": true,
   "bannerImage": "/assets/images/hills/07.jpg",
   "insideBannerImage": "/assets/images/hills/07/bannerimg.jpg",
   "color": "#38664a",

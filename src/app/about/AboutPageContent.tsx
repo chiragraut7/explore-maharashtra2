@@ -25,8 +25,13 @@ export default function AboutPageContent() {
       <p>We are an independent informational website, not MTDC, MSRTC, the Forest Department or a booking service. Our <Link href="/editorial-policy">Editorial &amp; Fact-Checking Policy</Link> describes the evidence required before information can be labelled verified.</p>
     </section>
     <section><span className="about-section-number" aria-hidden="true">02 / The people behind it</span><h2>Publisher and contributors</h2>
-      <p>Explore Maharashtra is the website's publishing identity. We have not published a founder biography or claimed a lead traveller's field experience because no verifiable personal profile has been supplied. The current content must not be read as a named expert's firsthand account.</p>
-      <p>Future contributor profiles should identify the person, their role, the places and dates relevant to their experience, and public links they have approved. We do not use invented names, qualifications or travel histories to support a guide.</p>
+      {AUTHORS.length > 0 ? <>
+        <p>Explore Maharashtra is written and edited by {AUTHORS.map((author, index) => <span key={author.id}>{index > 0 && (index === AUTHORS.length - 1 ? ' and ' : ', ')}<a href={`#author-${author.id}`}>{author.name}</a></span>)}. Guides with a <strong>From our visit</strong> section include notes from a dated trip. Other guides are research summaries; where a guide was checked against published sources, they are listed on the page.</p>
+        <p>Every contributor profile below identifies a real person and their role. We do not use invented names, qualifications or travel histories to support a guide.</p>
+      </> : <>
+        <p>Explore Maharashtra is the website's publishing identity. We have not published a founder biography or claimed a lead traveller's field experience because no verifiable personal profile has been supplied. The current content must not be read as a named expert's firsthand account.</p>
+        <p>Future contributor profiles should identify the person, their role, the places and dates relevant to their experience, and public links they have approved. We do not use invented names, qualifications or travel histories to support a guide.</p>
+      </>}
     </section>
     </div>
     {AUTHORS.map(author => <section id={`author-${author.id}`} key={author.id}><h2>{author.name}</h2>{author.role && <p>{author.role}</p>}<p>{author.biography}</p>{author.travelExperience && <p>{author.travelExperience}</p>}{author.socialLinks?.some(link => /^https?:/.test(safeUrl(link.url))) && <ul>{author.socialLinks.filter(link => /^https?:/.test(safeUrl(link.url))).map(link => <li key={link.url}><a href={safeUrl(link.url)} rel="me">{link.label}</a></li>)}</ul>}</section>)}

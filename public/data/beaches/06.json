@@ -3,6 +3,7 @@
   "urlId": "arnala-beach",
   "title": "Arnala Beach",
   "subtitle": "A Serene Coastal Escape in Vasai–Virar",
+  "needsExpansion": true,
   "bannerImage": "/assets/images/beaches/arnala-banner.jpg",
   "insideBannerImage": "/assets/images/beaches/06/bannerImg.jpg",
   "color": "#007B84",
@@ -27,15 +28,33 @@
     "image": "/assets/images/beaches/06/info3.jpg",
     "intro": "Arnala Beach lies around 8 km from Virar and is part of the Vasai-Virar coastal belt in Palghar district.",
     "details": [
-      { "icon": "fa-solid fa-location-dot", "label": "Location", "value": "Palghar District, Maharashtra" },
-      { "icon": "fa-solid fa-water", "label": "Coastline", "value": "Arabian Sea" },
-      { "icon": "fa-solid fa-tree", "label": "Surroundings", "value": "Coconut plantations and coastal villages" }
+      {
+        "icon": "fa-solid fa-location-dot",
+        "label": "Location",
+        "value": "Palghar District, Maharashtra"
+      },
+      {
+        "icon": "fa-solid fa-water",
+        "label": "Coastline",
+        "value": "Arabian Sea"
+      },
+      {
+        "icon": "fa-solid fa-tree",
+        "label": "Surroundings",
+        "value": "Coconut plantations and coastal villages"
+      }
     ],
     "climate": {
       "description": "The beach enjoys a humid tropical climate, with heavy rains during the monsoon and pleasant evenings during winter.",
       "seasons": [
-        { "icon": "fa-solid fa-sun", "text": "Best Season: October to March" },
-        { "icon": "fa-solid fa-cloud-rain", "text": "Monsoon: June to September" }
+        {
+          "icon": "fa-solid fa-sun",
+          "text": "Best Season: October to March"
+        },
+        {
+          "icon": "fa-solid fa-cloud-rain",
+          "text": "Monsoon: June to September"
+        }
       ]
     },
     "conclusion": "Its proximity to the railway line and peaceful shoreline makes it a top choice for day-trippers from Mumbai."
@@ -45,13 +64,19 @@
       "icon": "fa-solid fa-ship",
       "title": "Arnala Fort Visit",
       "description": "Take a short boat ride from the shore to explore the historic Arnala Fort.",
-      "info": ["Boat services run based on tides", "Explore the old watchtowers and water tanks"]
+      "info": [
+        "Boat services run based on tides",
+        "Explore the old watchtowers and water tanks"
+      ]
     },
     {
       "icon": "fa-solid fa-horse",
       "title": "Beach Rides",
       "description": "Enjoy traditional horse and camel rides along the sandy stretches of the beach.",
-      "info": ["Popular during weekends", "Managed by local operators"]
+      "info": [
+        "Popular during weekends",
+        "Managed by local operators"
+      ]
     }
   ],
   "attractions": [
@@ -67,8 +92,16 @@
   "marineLife": {
     "intro": "The waters around Arnala are rich in local fish species and support a thriving traditional fishing community.",
     "items": [
-      { "icon": "fa-solid fa-fish", "title": "Local Catch", "description": "Common sightings of Pomfret, Bombay Duck, and Mackerel at the local landing sites." },
-      { "icon": "fa-solid fa-water", "title": "Tidal Life", "description": "Shellfish, crabs, and small mollusks can often be spotted near the rocks." }
+      {
+        "icon": "fa-solid fa-fish",
+        "title": "Local Catch",
+        "description": "Common sightings of Pomfret, Bombay Duck, and Mackerel at the local landing sites."
+      },
+      {
+        "icon": "fa-solid fa-water",
+        "title": "Tidal Life",
+        "description": "Shellfish, crabs, and small mollusks can often be spotted near the rocks."
+      }
     ],
     "conclusion": [
       "Fishing remains an integral part of local livelihood.",
@@ -94,11 +127,22 @@
     }
   ],
   "gallery": [
-    { "src": "/assets/images/beaches/06/img2.jpg", "thumb": "/assets/images/beaches/06/img2.jpg", "alt": "Arnala Beach sunset view" },
-    { "src": "/assets/images/beaches/06/img3.jpg", "thumb": "/assets/images/beaches/06/img3.jpg", "alt": "Arnala Fort boat ride" }
+    {
+      "src": "/assets/images/beaches/06/img2.jpg",
+      "thumb": "/assets/images/beaches/06/img2.jpg",
+      "alt": "Arnala Beach sunset view"
+    },
+    {
+      "src": "/assets/images/beaches/06/img3.jpg",
+      "thumb": "/assets/images/beaches/06/img3.jpg",
+      "alt": "Arnala Fort boat ride"
+    }
   ],
   "bookingTips": [
-    { "icon": "fa-solid fa-hotel", "description": "Resorts are available for day-use and overnight stays; book in advance for weekends." }
+    {
+      "icon": "fa-solid fa-hotel",
+      "description": "Resorts are available for day-use and overnight stays; book in advance for weekends."
+    }
   ],
   "coordinates": {
     "lat": 19.4528,

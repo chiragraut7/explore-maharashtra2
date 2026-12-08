@@ -1,4 +1,4 @@
-export const EDITORIAL_DISCLOSURE = 'This website uses ChatGPT-assisted content. A guide is not a firsthand visit report unless it identifies a real contributor and a dated visit. Sources and research notes are shown where available; the remaining catalogue has not received the same source review.';
+export const EDITORIAL_DISCLOSURE = 'Explore Maharashtra is published by Chirag Gajanan Raut. Guides are drafted with ChatGPT assistance. A guide is a firsthand report only where it has a dated “From our visit” section, and it has had a human check only where it shows a “Reviewed by” date. Sources and research notes are shown where available.';
 
 export const EDITORIAL_POLICY = [
   {
@@ -33,7 +33,7 @@ export const EDITORIAL_POLICY = [
     id: 'authorship', title: 'Authorship, experience and AI assistance',
     paragraphs: [
       'Publish a personal byline only for an identifiable contributor who accepts responsibility for that article. Publish travel experience, qualifications, photographs and social profiles only when the contributor supplies authentic supporting information. Research from home must not be written as a visit, a local interview or a meal personally purchased.',
-      'Our current guides include ChatGPT-generated material. The researched flagship guides identify source-based information and planning suggestions; they do not claim a field visit or a completed human editorial review. No fictional founder, local expert or lead traveller is credited. Publisher information identifies the website, not a person’s travel credentials.',
+      'Our guides are drafted with ChatGPT assistance. A guide shows “Reviewed by” and a date only after the named reviewer has read it against its sources and accepted responsibility for it. A “From our visit” section appears only with a real, dated trip. No fictional founder, local expert or lead traveller is credited.',
     ],
   },
   {

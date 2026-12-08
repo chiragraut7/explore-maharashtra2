@@ -11,6 +11,7 @@ const destinations = [
   { title: 'Beaches', href: '/beaches' }, { title: 'Hill stations', href: '/hills' },
   { title: 'Forts', href: '/forts' }, { title: 'Nature', href: '/nature' },
   { title: 'Religious', href: '/religious' }, { title: 'Culture', href: '/culture' }, { title: 'Cuisine', href: '/cuisine' },
+  { title: 'Distances', href: '/distances' },
 ];
 const information = [
   { title: 'History of Maharashtra', href: '/history' },

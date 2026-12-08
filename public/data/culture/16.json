@@ -3,6 +3,7 @@
   "urlId": "warli-art",
   "title": "Warli Art",
   "subtitle": "A Tribal Expression of Life and Nature",
+  "needsExpansion": true,
   "bannerImage": "/assets/images/culture/16.jpg",
   "insideBannerImage": "/assets/images/culture/16/bannerimg.jpg",
   "color": "#cda77f",

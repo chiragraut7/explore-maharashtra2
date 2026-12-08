@@ -3,6 +3,7 @@
   "urlId": "lavani-dance",
   "title": "Lavani Dance",
   "subtitle": "The Soulful Rhythm of Maharashtra",
+  "needsExpansion": true,
   "bannerImage": "/assets/images/culture/08.jpg",
   "insideBannerImage": "/assets/images/culture/08/bannerimg.jpg",
   "color": "#f6b2c2",
